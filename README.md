@@ -9,7 +9,7 @@
 - **完整题面**：题干、示例、约束、提示；
 - **思考过程**：从第一反应到不变量；
 - **数学模型**：状态、转移、单调性、复杂度；
-- **AC 代码**：Python 3 为主，另含 JavaScript / Bash / MySQL / C++；
+- **AC 代码**：Python 3 为主，另含 JavaScript / Bash / MySQL；
 - **代码解析**：入口、循环、分支、数据结构、返回位置；
 - **正确性论证**：初始状态 → 转移保持 → 终止结论；
 - **算法地图**：Mermaid 思维流程；
@@ -18,14 +18,21 @@
 ## 站点结构
 
 ```text
-posts/                 # 3724 篇 Markdown
-code/                  # 生成器与语料
+posts/                 # 3724 篇 Markdown（构建时生成）
+docs/                  # GitHub Pages 静态站
+docs/problems/         # 每题独立 HTML
+docs/md/               # 网页可访问的 Markdown 副本
+docs/data/index.json   # 搜索索引
+generate.py            # Markdown + HTML 生成器
+scripts/assemble_data.py
+data/chunks/           # 压缩语料分片（Base64）
 ```
 
 ## 构建
 
 ```bash
-pip install -r requirements.txt
+pip install beautifulsoup4 markdown
+python scripts/assemble_data.py
 python generate.py --data data/corpus.json --out docs --posts posts
 ```
 

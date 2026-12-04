@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="Shell · 流式文本处理">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#4b4237"/></marker>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#e9dfcc" stroke-width="0.7"/></pattern>
+</defs>
+<rect width="920" height="320" fill="#f7f1e3"/>
+<rect width="920" height="320" fill="url(#grid)" opacity="0.55"/>
+<rect x="18" y="18" width="884" height="284" fill="none" stroke="#d8cbb4" stroke-width="1.2"/>
+<text x="42" y="55" font-family="Georgia,serif" font-size="22" fill="#2c251d" font-weight="bold">Shell · 流式文本处理</text>
+<text x="42" y="80" font-family="system-ui,sans-serif" font-size="12" fill="#8a8172">逐行扫描与关联数组累计</text>
+<text x="878" y="55" text-anchor="end" font-family="system-ui,sans-serif" font-size="10" fill="#8a8172" letter-spacing="1.5">LEETCODE ARCHIVE</text>
+<rect x="90" y="120" width="740" height="130" rx="6" fill="#241f1a"/><text x="112" y="152" font-family="ui-monospace,monospace" font-size="13" fill="#e9dfcc">$ awk -F, '{ sum[$1] += $2 }'</text><text x="112" y="182" font-family="ui-monospace,monospace" font-size="13" fill="#e9dfcc">       END { for (k in sum) print k, sum[k] }' data.csv</text><text x="112" y="212" font-family="ui-monospace,monospace" font-size="13" fill="#e9dfcc">&gt; 输出按 key 汇总后的结果</text><text x="90" y="278" text-anchor="start" font-family="system-ui,sans-serif" font-size="11" fill="#6f6558" font-weight="normal">逐行读入 → 切分字段 → 关联数组累计 → 排序输出</text>
+<text x="42" y="284" font-family="system-ui,sans-serif" font-size="11" fill="#6f6558">流式扫描，不在内存中保存整张表。</text>
+</svg>
