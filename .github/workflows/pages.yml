@@ -1,0 +1,71 @@
+name: Build and deploy LeetCode archive
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      SITE_ARCHIVE_URL: "https://prod-files-secure.s3.us-west-2.amazonaws.com/6032e33d-06cc-4f84-b888-9c2df0b1f969/da53a24c-4fb0-49c8-9e08-bccda00788b8/leetcode-site-full.tar.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466TZIAUK2E%2F20261204%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261204T032004Z&X-Amz-Expires=300&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEKr%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIGGbS4wNZpTqs6%2Biyc9Yab0oACdM98rmO3eYjRzPJF0aAiEA74wiSQrviUUlduMH34Sk6KRjHNtYcR9lUaN38bK7tKkq%2FwMIcxAAGgw2Mzc0MjMxODM4MDUiDDZPN0qZtEfkt27XuyrcA2ld%2FO2LQB5%2B9zdufXjvS4WTaM%2B8wAh6VrgzOBPA9rJEzA7Bk3SNqqxf8s0jRk5Bq%2BbBzXFbpavzSUeeK%2BD1TQmQGgSSrP6U8ZfX6ve8exkdM3FfhfqxNSDnQCnq4iTI8n5YFzqFKn3gzYxtkgnoHB5Td%2F0UYVpHzctyvMxti9Z0L%2Br2jei92XeLo7Xym3tKpC6Cz%2FoGK44zACtg%2Bv77hZYeNBksePkAL9CCOijAkasXdqwbTc%2BGH1HlQt%2FXtt%2F65o30ZlsxWJyHHj%2BWHwDznN7732mzUdsDHl27%2FjZKCzHyVvT7ven5fXkGy4u8KPcosDSjjK8EIzLe8q9RmNhQxxbaa03b1QZjCCp5MXlBUf%2FJnnmBP1DSxPDACAQBX1TX1sZnRgZ2HOv2xwH%2BgfPAvc7JLirRCtX2j0girGD4KaRH04cvmb7UfuJtkBAz1vBqFSKAvmsfBwH94WZo91LkjIzxRhEga185HFH%2FSQRgPC6UnISPZoJ7X7fLx80KqVv0g63YadFVLVaBzl7wczQ9UvvPfr5GFr4Nj0thUzv5cYOrxAPuDI7CInFTZaJr%2BexEThFU1bPyMQOEy6bp0CpMtEUH5hVf3T2bSHxiYpajYgiDIujBfmeTF0q6LjySMP67yNgGOqUBaak7YbDC4ANK98z6kFJtPnWD23AL%2F4PWqlrD2e6BRyQLTD0WuIZ8dfO4tIt6vdfiV9XXQ1EYAzG%2BuZY%2FJ%2FddAQ6kr2w4fXLJpQJ6GW%2BM3tj7M72XpwPnAMMI0PyRpPRdk5tyoyybaxpphxf8n4RdBja1N2EeGjlLAcsb1zbed1iB%2BCIDrVlhLjyQvUKtpe0Gcr09hMg4W0k%2BT0ZTXjpFeEl9Y%2BwJ&X-Amz-Signature=ce7aeef8ef42f8f8b0c2fbe84c3081f556fa08ba70d5557bd2e45bf94e56e4a0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Bootstrap content on first run
+        run: |
+          if [ ! -f data/corpus.json ]; then
+            curl -fsSL "$SITE_ARCHIVE_URL" -o /tmp/site.tar.gz
+            tar xzf /tmp/site.tar.gz
+          fi
+      - name: Rebuild pages if source changed
+        run: |
+          pip install -r requirements.txt
+          if [ ! -f docs/index.html ]; then
+            python generate.py --data data/corpus.json --out docs --posts posts
+          fi
+      - name: Commit Markdown and source
+        run: |
+          git config user.name "leetcode-archive-bot"
+          git config user.email "leetcode-archive-bot@users.noreply.github.com"
+          git config http.postBuffer 524288000
+          git add README.md requirements.txt generate.py assets scripts posts
+          git add -f data/corpus.json
+          if git diff --cached --quiet; then
+            echo "No content changes"
+          else
+            git commit -m "chore: add 3724 markdown and corpus [skip ci]"
+            git push
+          fi
+      - name: Add .nojekyll
+        run: touch docs/.nojekyll
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
