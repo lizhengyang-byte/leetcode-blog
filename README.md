@@ -15,32 +15,33 @@
 - **算法地图**：Mermaid 思维流程；
 - **分层深读**：每个主题挑选代表题目增加深读章节。
 
-## 站点结构
+## 仓库结构
 
 ```text
-posts/                 # 3724 篇 Markdown（构建时生成）
-docs/                  # GitHub Pages 静态站
-docs/problems/         # 每题独立 HTML
-docs/md/               # 网页可访问的 Markdown 副本
-docs/data/index.json   # 搜索索引
-generate.py            # Markdown + HTML 生成器
-scripts/assemble_data.py
-data/chunks/           # 压缩语料分片（Base64）
+posts/                  # 3724 篇 Markdown
+docs/                   # 构建产物（部署时生成，不提交 main）
+.github/workflows/pages.yml  # 构建并发布 gh-pages 分支
+generate.py             # Markdown + HTML 生成器
+assets/                 # 样式、脚本、18 张分类示意图
+scripts/                # 语料打包与示意图生成
 ```
 
 ## 构建
 
 ```bash
-pip install beautifulsoup4 markdown
-python scripts/assemble_data.py
+pip install -r requirements.txt
 python generate.py --data data/corpus.json --out docs --posts posts
 ```
 
-推送 `main` 后，GitHub Actions 会自动重建并部署 Pages。站点同时保留 Markdown 副本：`/md/<题号>-<slug>.md`。
+## 站点发布
+
+`main` 每次推送后，GitHub Actions 会重新构建并强制发布到 `gh-pages` 分支。首次创建时，GitHub Pages 需要仓库管理员在 **Settings → Pages** 中把 Source 设为 **Deploy from a branch**，分支选 **gh-pages**，目录选 **/(root)**；此设置只需一次，之后每次推送自动更新。
+
+站点地址：<https://lizhengyang-byte.github.io/leetcode-blog/>
 
 ## 范围
 
-- LeetCode 中国站全部 **3724 道免费题**；不含 793 道会员专享题。
+- LeetCode 中国站全部 **3724 道免费题**；不含会员专享题。
 - 代码来源于本账号的历史 AC 提交，按题落盘。
 - 题目描述与示例版权归 LeetCode 所有；题解内容仅供学习交流。
 
