@@ -136,7 +136,7 @@ John 参加了数学、物理、编程测试各 1 次。
 本题归入 **数据库**。形式化建模如下：
 
 把查询写成关系代数：选择 $\sigma$、投影 $\pi$、连接 $\bowtie$、分组聚合 $\gamma$。窗口函数在分区 $P$ 内按序 $O$ 编号：
-$$rank_i=1+\#\{j\in P: o_j\prec o_i\}.$$
+$$rank_i=1+\#\lbrace j\in P: o_j\prec o_i\rbrace.$$
 它避免自连接，把组内排名降到一次排序。
 
 ![数据库结构示意图](../assets/diagrams/database.svg)

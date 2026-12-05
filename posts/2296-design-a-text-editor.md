@@ -98,7 +98,7 @@ textEditor.cursorRight(6); // 返回 "practi"
 本题归入 **字符串**。形式化建模如下：
 
 字符串 $s=s_0s_1\cdots s_{n-1}$ 的前缀函数定义为
-$$\pi[i]=\max\{k<i: s[0..k-1]=s[i-k+1..i]\}.$$
+$$\pi[i]=\max\lbrace k<i: s[0..k-1]=s[i-k+1..i]\rbrace.$$
 它刻画“既是前缀又是后缀”的最长长度，使模式匹配在均摊 $O(n)$ 内完成。
 
 ![字符串结构示意图](../assets/diagrams/string.svg)

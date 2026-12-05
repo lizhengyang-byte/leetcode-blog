@@ -88,7 +88,7 @@ generated: "2026-12-05"
 本题归入 **动态规划**。形式化建模如下：
 
 设状态集合为 $S$，$dp[s]$ 表示到达状态 $s$ 的最优值或方案数。转移写作
-$$dp[s]=\operatorname*{opt}_{t\in \operatorname{pre}(s)}\{dp[t]\oplus w(t,s)\},$$
+$$dp[s]=\operatorname*{opt}_{t\in \operatorname{pre}(s)}\lbrace dp[t]\oplus w(t,s)\rbrace,$$
 其中 $\operatorname{pre}(s)$ 是前驱集合，$\oplus$ 依题意取加、取最小或计数相加。初始状态满足 $dp[s_0]=base$，最终答案是目标状态的值。
 
 ![动态规划结构示意图](../assets/diagrams/dp.svg)

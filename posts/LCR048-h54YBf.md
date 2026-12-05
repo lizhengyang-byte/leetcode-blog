@@ -52,7 +52,7 @@ generated: "2026-12-05"
 
 <strong>提示：</strong>
 
-- 输入输出格式与 LeetCode 目前使用的方式一致，详情请参阅 [LeetCode 序列化二叉树的格式](/faq/#binary-tree)。你并非必须采取这种方式，也可以采用其他的方法解决这个问题。
+- 输入输出格式与 LeetCode 目前使用的方式一致，详情请参阅 [LeetCode 序列化二叉树的格式](https://leetcode.cn/faq/#binary-tree)。你并非必须采取这种方式，也可以采用其他的方法解决这个问题。
 
 - 树中结点数在范围 `[0, 10⁴]` 内
 
