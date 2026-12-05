@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LCR 193. 二叉搜索树的最近公共祖先 · LeetCode 全解档案</title>
+<meta name="description" content="LCR 193. 二叉搜索树的最近公共祖先 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/LCR193-er-cha-sou-suo-shu-de-zui-jin-gong-gong-zu-xian-lcof.html">
+<meta property="og:title" content="LCR 193. 二叉搜索树的最近公共祖先">
+<meta property="og:description" content="LCR 193. 二叉搜索树的最近公共祖先 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/LCR193-er-cha-sou-suo-shu-de-zui-jin-gong-gong-zu-xian-lcof.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat06">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 简单">简单</span><span class="chip cat">树与递归</span></div>
+<h1>LCR 193. 二叉搜索树的最近公共祖先</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=树">树</a><a class="chip" href="../index.html?tag=深度优先搜索">深度优先搜索</a><a class="chip" href="../index.html?tag=Binary Search Tree">Binary Search Tree</a><a class="chip" href="../index.html?tag=二叉树">二叉树</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/er-cha-sou-suo-shu-de-zui-jin-gong-gong-zu-xian-lcof/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：简单　<strong>主题</strong>：树 · 深度优先搜索 · Binary Search Tree · 二叉树　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/er-cha-sou-suo-shu-de-zui-jin-gong-gong-zu-xian-lcof/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给定一个二叉搜索树, 找到该树中两个指定节点的最近公共祖先。</p>
+<p><a href="https://baike.baidu.com/item/%E6%9C%80%E8%BF%91%E5%85%AC%E5%85%B1%E7%A5%96%E5%85%88/8918834?fr=aladdin">百度百科</a>中最近公共祖先的定义为：“对于有根树 T 的两个结点 p、q，最近公共祖先表示为一个结点 x，满足 x 是 p、q 的祖先且 x 的深度尽可能大（<strong>一个节点也可以是它自己的祖先</strong>）。”</p>
+<p>例如，给定如下二叉搜索树: root = [6,2,8,0,4,7,9,null,null,3,5]</p>
+<p><img alt="题面示意图" src="https://assets.leetcode.cn/aliyun-lc-upload/uploads/2018/12/14/binarysearchtree_improved.png" /></p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：root = [6,2,8,0,4,7,9,null,null,3,5], p = 2, q = 8
+输出：6 
+解释：节点 2 和节点 8 的最近公共祖先是 6。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：root = [6,2,8,0,4,7,9,null,null,3,5], p = 2, q = 4
+输出：2
+解释：节点 2 和节点 4 的最近公共祖先是 2, 因为根据定义最近公共祖先节点可以为节点本身。
+</code></pre>
+<p><strong>说明：</strong></p>
+<ul>
+<li>
+<p>所有节点的值都是唯一的。</p>
+</li>
+<li>
+<p>p、q 为不同节点且均存在于给定的二叉搜索树中。</p>
+</li>
+</ul>
+<p>注意：本题与主站 235 题相同：<a href="https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-search-tree/">https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-search-tree/</a></p>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>二叉搜索树的最近公共祖先</strong>。它被标记为「树、深度优先搜索、Binary Search Tree、二叉树」，难度为「简单」。</p>
+<p>第一层思考：树的结构天然递归：整棵树的答案由若干子树的答案组合而成。先定义子问题返回什么，再决定先序、后序或层序合并。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>树与递归</strong>。形式化建模如下：</p>
+<p>以 $u$ 为根的子树记为 $T(u)$。若子问题的解为 $F(u)$，常见合并式为
+$$F(u)=\bigoplus_{v\in child(u)} F(v)\ \oplus\ val(u),$$
+其中 $\oplus$ 依题意取和、最值或计数。递归深度等于树高 $h$，最坏 $h=n$。</p>
+<p><img alt="树与递归结构示意图" src="../assets/diagrams/tree.svg" /></p>
+<p><em>图：子树分解：递归返回值合并为父节点答案。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>定义递归函数返回值</li>
+<li>处理空节点</li>
+<li>递归子树并合并</li>
+<li>返回当前子树答案</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def lowestCommonAncestor(self, root, p, q):
+        cur = root
+        while cur:
+            if cur.val &lt; p.val and cur.val &lt; q.val: cur = cur.right
+            elif cur.val &gt; p.val and cur.val &gt; q.val: cur = cur.left
+            else: return cur
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>1 处循环；首个循环在第 4 行：<code>while cur:</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>3 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>以输入容器和少量临时变量为主</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 7 行 <code>else: return cur</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 树与递归 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>对树高归纳：叶子直接成立；若所有子树答案正确，则父节点按定义合并后正确。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(n)（每个节点访问常数次）或 O(n log n)</li>
+<li><strong>空间</strong>：O(h) 递归栈，h 为树高</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>空节点</li>
+<li>单节点</li>
+<li>递归深度与栈溢出</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：二叉搜索树的最近公共祖先&quot;] --&gt; B[&quot;抽象：树与递归&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>树与递归</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="LCR192-ba-zi-fu-chuan-zhuan-huan-cheng-zheng-shu-lcof.html"><small>← 上一题</small><strong>LCR 192. 把字符串转换成整数 (atoi)</strong></a><a class="article-nav-link" href="LCR194-er-cha-shu-de-zui-jin-gong-gong-zu-xian-lcof.html"><small>下一题 →</small><strong>LCR 194. 二叉树的最近公共祖先</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

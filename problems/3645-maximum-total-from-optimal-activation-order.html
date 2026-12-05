@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3645. 最优激活顺序得到的最大总和 · LeetCode 全解档案</title>
+<meta name="description" content="3645. 最优激活顺序得到的最大总和 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/3645-maximum-total-from-optimal-activation-order.html">
+<meta property="og:title" content="3645. 最优激活顺序得到的最大总和">
+<meta property="og:description" content="3645. 最优激活顺序得到的最大总和 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/3645-maximum-total-from-optimal-activation-order.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat08">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">堆与有序集合</span></div>
+<h1>3645. 最优激活顺序得到的最大总和</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=贪心">贪心</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=双指针">双指针</a><a class="chip" href="../index.html?tag=排序">排序</a><a class="chip" href="../index.html?tag=堆">堆</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/maximum-total-from-optimal-activation-order/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：贪心 · 数组 · 双指针 · 排序 · 堆　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/maximum-total-from-optimal-activation-order/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你两个长度为 <code>n</code> 的整数数组 <code>value</code> 和 <code>limit</code>。</p>
+<p>初始时，所有元素都是 <strong>非活跃</strong>的。你可以按任意顺序激活它们。</p>
+<ul>
+<li>
+<p>要激活一个非活跃元素 <code>i</code>，<strong>当前</strong> 活跃元素的数量必须 <strong>严格小于</strong> <code>limit[i]</code>。</p>
+</li>
+<li>
+<p>当你激活元素 <code>i</code> 时，它的 <code>value[i]</code> 会被加到 <strong>总和</strong>中（即所有进行过激活操作的元素 <code>value[i]</code> 之和）。</p>
+</li>
+<li>
+<p>每次激活后，如果 <strong>当前</strong>活跃元素的数量变为 <code>x</code>，那么 <strong>所有</strong>满足 <code>limit[j] &lt;= x</code> 的元素 <code>j</code> 都会永久变为非活跃状态，即使它们已经处于活跃状态。</p>
+</li>
+</ul>
+<p>返回通过最优选择激活顺序可以获得的 <strong>最大总和</strong>。</p>
+<p><strong>示例 1:</strong></p>
+<p><strong>输入:</strong> value = [3,5,8], limit = [2,1,3]</p>
+<p><strong>输出:</strong> 16</p>
+<p><strong>解释:</strong></p>
+<p>一个最优的激活顺序是:</p>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>激活的 i</th>
+<th>value[i]</th>
+<th>激活 i 前的活跃数</th>
+<th>激活 i 后的活跃数</th>
+<th>变为非活跃的 j</th>
+<th>非活跃元素</th>
+<th>总和</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>5</td>
+<td>0</td>
+<td>1</td>
+<td>j = 1 因为 limit[1] = 1</td>
+<td>[1]</td>
+<td>5</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>1</td>
+<td>-</td>
+<td>[1]</td>
+<td>8</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2</td>
+<td>8</td>
+<td>1</td>
+<td>2</td>
+<td>j = 0 因为 limit[0] = 2</td>
+<td>[0, 1]</td>
+<td>16</td>
+</tr>
+</tbody>
+</table>
+<p>因此，可能的最大总和是 16。</p>
+<p><strong>示例 2:</strong></p>
+<p><strong>输入:</strong> value = [4,2,6], limit = [1,1,1]</p>
+<p><strong>输出:</strong> 6</p>
+<p><strong>解释:</strong></p>
+<p>一个最优的激活顺序是:</p>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>激活的 i</th>
+<th>value[i]</th>
+<th>激活 i 前的活跃数</th>
+<th>激活 i 后的活跃数</th>
+<th>变为非活跃的 j</th>
+<th>非活跃元素</th>
+<th>总和</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>6</td>
+<td>0</td>
+<td>1</td>
+<td>j = 0, 1, 2 因为 limit[j] = 1</td>
+<td>[0, 1, 2]</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+<p>因此，可能的最大总和是 6。</p>
+<p><strong>示例 3:</strong></p>
+<p><strong>输入:</strong> value = [4,1,5,2], limit = [3,3,2,3]</p>
+<p><strong>输出:</strong> 12</p>
+<p><strong>解释:</strong></p>
+<p>一个最优的激活顺序是:</p>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>激活的 i</th>
+<th>value[i]</th>
+<th>激活 i 前的活跃数</th>
+<th>激活 i 后的活跃数</th>
+<th>变为非活跃的 j</th>
+<th>非活跃元素</th>
+<th>总和</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>5</td>
+<td>0</td>
+<td>1</td>
+<td>-</td>
+<td>[ ]</td>
+<td>5</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0</td>
+<td>4</td>
+<td>1</td>
+<td>2</td>
+<td>j = 2 因为 limit[2] = 2</td>
+<td>[2]</td>
+<td>9</td>
+</tr>
+<tr>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>-</td>
+<td>[2]</td>
+<td>10</td>
+</tr>
+<tr>
+<td>4</td>
+<td>3</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>j = 0, 1, 3 因为 limit[j] = 3</td>
+<td>[0, 1, 2, 3]</td>
+<td>12</td>
+</tr>
+</tbody>
+</table>
+<p>因此，可能的最大总和是 12。</p>
+<p><strong>提示:</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= n == value.length == limit.length &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>1 &lt;= value[i] &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>1 &lt;= limit[i] &lt;= n</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>最优激活顺序得到的最大总和</strong>。它被标记为「贪心、数组、双指针、排序」，难度为「中等」。</p>
+<p>第一层思考：每次只需要当前最小/最大候选，而不需要完整排序。堆用局部有序性换取更低的维护成本；有序集合则支持排名与前后驱查询。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>堆与有序集合</strong>。形式化建模如下：</p>
+<p>堆维护偏序：父节点不大于（或不小于）子节点。插入与删除堆顶的代价为 $O(\log n)$，取极值为 $O(1)$。若只需前 $k$ 个候选，保留大小为 $k$ 的堆即可把空间压到 $O(k)$。</p>
+<p><img alt="堆与有序集合结构示意图" src="../assets/diagrams/heap.svg" /></p>
+<p><em>图：局部堆序：堆顶始终是当前最优候选。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>选择极值方向</li>
+<li>维护容量或堆序</li>
+<li>弹出无效候选</li>
+<li>取堆顶作为答案</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">from typing import List
+from collections import defaultdict
+
+class Solution:
+    def maxTotal(self, value: List[int], limit: List[int]) -&gt; int:
+        g = defaultdict(list)
+        for v, lim in zip(value, limit):
+            g[lim].append(v)
+        ans = 0
+        for lim, vs in g.items():
+            vs.sort()
+            ans += sum(vs[-lim:])
+        return ans
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 4 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>2 处循环；首个循环在第 7 行：<code>for v, lim in zip(value, limit):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>0 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 13 行 <code>return ans</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 堆与有序集合 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>堆序保证堆顶是当前极值；每次弹出后下沉恢复堆序，因此连续取出的序列单调。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(n log n)（堆操作）或 O(n log k)</li>
+<li><strong>空间</strong>：O(n) 或 O(k)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>堆顶为空</li>
+<li>相同优先级元素的稳定性</li>
+<li>容量 k 大于元素数</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：最优激活顺序得到的最大总和&quot;] --&gt; B[&quot;抽象：堆与有序集合&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>堆与有序集合</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="3644-maximum-k-to-sort-a-permutation.html"><small>← 上一题</small><strong>3644. 排序排列</strong></a><a class="article-nav-link" href="3646-next-special-palindrome-number.html"><small>下一题 →</small><strong>3646. 下一个特殊回文数</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2408. 设计 SQL · LeetCode 全解档案</title>
+<meta name="description" content="2408. 设计 SQL 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/2408-design-sql.html">
+<meta property="og:title" content="2408. 设计 SQL">
+<meta property="og:description" content="2408. 设计 SQL 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/2408-design-sql.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat05">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">哈希表</span></div>
+<h1>2408. 设计 SQL</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=设计">设计</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=哈希表">哈希表</a><a class="chip" href="../index.html?tag=字符串">字符串</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/design-sql/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：设计 · 数组 · 哈希表 · 字符串　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/design-sql/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给定两个字符串数组 <code>names</code> 和 <code>columns</code>，大小都为 <code>n</code>。其中 <code>names[i]</code> 是第 <code>i</code> 个表的名称，<code>columns[i]</code> 是第 <code>i</code> 个表的列数。</p>
+<p>您需要实现一个支持以下 <strong>操作</strong>的类：</p>
+<ul>
+<li>
+<p>在特定的表中 <strong>插入</strong>一行。插入的每一行都有一个 id。id 是使用自动递增方法分配的，其中第一个插入行的 id 为 1，同一个表中的后续其他行的 id 为上一个插入行的 id (即使它已被删除) 加 1。</p>
+</li>
+<li>
+<p>从指定表中 <strong>删除</strong>一行。<strong>注意</strong>，删除一行 <strong>不会</strong> 影响下一个插入行的 id。</p>
+</li>
+<li>
+<p>从任何表中 <strong>查询</strong>一个特定的单元格并返回其值。</p>
+</li>
+<li>
+<p>从任何表以 csv 格式 <strong>导出</strong> 所有行。</p>
+</li>
+</ul>
+<p>实现 <code>SQL</code> 类:</p>
+<ul>
+<li>
+<p><code>SQL(String[] names, int[] columns)</code></p>
+</li>
+<li>
+<p>创建 <code>n</code> 个表。</p>
+</li>
+<li>
+<p><code>bool ins(String name, String[] row)</code></p>
+</li>
+<li>
+<p>将 <code>row</code> 插入表 <code>name</code> 中并返回 <code>true</code>。</p>
+</li>
+<li>
+<p>如果 <code>row.length</code> <strong>不</strong> 匹配列的预期数量，或者 <code>name</code> <strong>不是</strong> 一个合法的表，不进行任何插入并返回 <code>false</code>。</p>
+</li>
+<li>
+<p><code>void rmv(String name, int rowId, int columnId)</code></p>
+</li>
+<li>
+<p>从表 <code>name</code> 中移除行 <code>rowId</code>。</p>
+</li>
+<li>
+<p>如果 <code>name</code> <strong>不是</strong> 一个合法的表或者没有 id 为 <code>rowId</code> 的行，不进行删除。</p>
+</li>
+<li>
+<p><code>String sel(String name, int rowId, int columnId)</code></p>
+</li>
+<li>
+<p>返回表 <code>name</code> 中位于特定的 <code>rowId</code> 和 <code>columnId</code> 的单元格的值。</p>
+</li>
+<li>
+<p>如果 name <strong>不是</strong>一个合法的表，或者单元格 <code>(rowId, columnId)</code> <strong>不合法</strong>，返回 <code>"&lt;null&gt;"</code>。</p>
+</li>
+<li>
+<p><code>String[] exp(String name)</code></p>
+</li>
+<li>
+<p>返回表 <code>name</code> 中出现的行。</p>
+</li>
+<li>
+<p>如果 <code>name</code> <strong>不是</strong> 一个合法的表，返回一个空数组。每一行以字符串表示，每个单元格的值（<strong>包括</strong> 行的 id）以 <code>","</code> 分隔。</p>
+</li>
+</ul>
+<p><strong>示例 1：</strong></p>
+<p><strong>输入：</strong></p>
+<pre><code>[&quot;SQL&quot;,&quot;ins&quot;,&quot;sel&quot;,&quot;ins&quot;,&quot;exp&quot;,&quot;rmv&quot;,&quot;sel&quot;,&quot;exp&quot;]
+[[[&quot;one&quot;,&quot;two&quot;,&quot;three&quot;],[2,3,1]],[&quot;two&quot;,[&quot;first&quot;,&quot;second&quot;,&quot;third&quot;]],[&quot;two&quot;,1,3],[&quot;two&quot;,[&quot;fourth&quot;,&quot;fifth&quot;,&quot;sixth&quot;]],[&quot;two&quot;],[&quot;two&quot;,1],[&quot;two&quot;,2,2],[&quot;two&quot;]]
+</code></pre>
+<p><strong>输出：</strong></p>
+<pre><code>[null,true,&quot;third&quot;,true,[&quot;1,first,second,third&quot;,&quot;2,fourth,fifth,sixth&quot;],null,&quot;fifth&quot;,[&quot;2,fourth,fifth,sixth&quot;]]
+</code></pre>
+<p><strong>解释：</strong></p>
+<pre><code>// 创建 3 张表。
+SQL sql = new SQL([&quot;one&quot;, &quot;two&quot;, &quot;three&quot;], [2, 3, 1]);
+
+// 将 id 为 1 的行添加到表 &quot;two&quot;。返回 True。
+sql.ins(&quot;two&quot;, [&quot;first&quot;, &quot;second&quot;, &quot;third&quot;]);
+
+// 从表 &quot;two&quot; 中 id 为 1 的行 
+// 其中第 3 列返回值 &quot;third&quot;。
+sql.sel(&quot;two&quot;, 1, 3);
+
+// 将另外一个 id 为 2 的行添加到表 &quot;two&quot;。返回 True。
+sql.ins(&quot;two&quot;, [&quot;fourth&quot;, &quot;fifth&quot;, &quot;sixth&quot;]);
+
+// 导出表 &quot;two&quot; 的行。
+// 目前表中有两行 id 为 1 和 2 。
+sql.exp(&quot;two&quot;);
+
+// 删除表 &quot;two&quot; 当中的第一行。注意第二行的 id
+// 依然为 2。
+sql.rmv(&quot;two&quot;, 1);
+
+// 从表 &quot;two&quot; 中 id 为 2 的行
+// 其中第 2 列返回值 &quot;fifth&quot;。
+sql.sel(&quot;two&quot;, 2, 2);
+
+// 导出表 &quot;two&quot; 的行。
+// 目前表中有一行 id 为 2。
+sql.exp(&quot;two&quot;);
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<p><strong>输入：</strong></p>
+<pre><code>[&quot;SQL&quot;,&quot;ins&quot;,&quot;sel&quot;,&quot;ins&quot;,&quot;exp&quot;,&quot;rmv&quot;,&quot;sel&quot;,&quot;exp&quot;]
+[[[&quot;one&quot;,&quot;two&quot;,&quot;three&quot;],[2,3,1]],[&quot;two&quot;,[&quot;first&quot;,&quot;second&quot;,&quot;third&quot;]],[&quot;two&quot;,1,3],[&quot;two&quot;,[&quot;fourth&quot;,&quot;fifth&quot;,&quot;sixth&quot;]],[&quot;two&quot;],[&quot;two&quot;,1],[&quot;two&quot;,2,2],[&quot;two&quot;]]
+</code></pre>
+<p><strong>输出：</strong></p>
+<pre><code>[null,true,&quot;third&quot;,true,[&quot;1,first,second,third&quot;,&quot;2,fourth,fifth,sixth&quot;],null,&quot;fifth&quot;,[&quot;2,fourth,fifth,sixth&quot;]]
+</code></pre>
+<p><strong>解释：</strong></p>
+<pre><code>// 创建 3 张表
+SQL sQL = new SQL([&quot;one&quot;, &quot;two&quot;, &quot;three&quot;], [2, 3, 1]); 
+
+// 将 id 为 1 的行添加到表 &quot;two&quot;。返回 True。
+sQL.ins(&quot;two&quot;, [&quot;first&quot;, &quot;second&quot;, &quot;third&quot;]); 
+
+// 从表 &quot;two&quot; 中 id 为 1 的行
+// 其中第 3 列返回值 &quot;third&quot;。
+sQL.sel(&quot;two&quot;, 1, 3); 
+
+// 删除表 &quot;two&quot; 的第一行。
+sQL.rmv(&quot;two&quot;, 1); 
+
+// 返回 &quot;&lt;null&gt;&quot; 因为 id 为 1 的单元格
+// 已经从表 &quot;two&quot; 中删除。
+sQL.sel(&quot;two&quot;, 1, 2); 
+
+// 返回 False 因为列的数量不正确。
+sQL.ins(&quot;two&quot;, [&quot;fourth&quot;, &quot;fifth&quot;]); 
+
+// 将 id 为 2 的行添加到表 &quot;two&quot;。返回 True。
+sQL.ins(&quot;two&quot;, [&quot;fourth&quot;, &quot;fifth&quot;, &quot;sixth&quot;]); 
+</code></pre>
+<p><strong>提示:</strong></p>
+<ul>
+<li>
+<p><code>n == names.length == columns.length</code></p>
+</li>
+<li>
+<p><code>1 &lt;= n &lt;= 10⁴</code></p>
+</li>
+<li>
+<p><code>1 &lt;= names[i].length, row[i].length, name.length &lt;= 10</code></p>
+</li>
+<li>
+<p><code>names[i]</code>, <code>row[i]</code>, <code>name</code> 由小写英文字母组成。</p>
+</li>
+<li>
+<p><code>1 &lt;= columns[i] &lt;= 10</code></p>
+</li>
+<li>
+<p><code>1 &lt;= row.length &lt;= 10</code></p>
+</li>
+<li>
+<p>所有的 <code>names[i]</code> 都是 <strong>不同</strong>的。</p>
+</li>
+<li>
+<p>最多调用 <code>ins</code> 和 <code>rmv</code> <code>2000</code> 次。</p>
+</li>
+<li>
+<p>最多调用 <code>sel</code> <code>10⁴</code> 次。</p>
+</li>
+<li>
+<p>最多调用 <code>exp</code> <code>500</code> 次。</p>
+</li>
+</ul>
+<p><strong>进阶：</strong>如果表因多次删除而变得稀疏，您会选择哪种方法？为什么？考虑对内存使用和性能的影响。</p>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>设计 SQL</strong>。它被标记为「设计、数组、哈希表、字符串」，难度为「中等」。</p>
+<p>第一层思考：需要频繁回答“这个值出现过吗/出现几次/上次在哪里”。哈希表把查询从线性比较降为期望常数时间，用空间换时间。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>哈希表</strong>。形式化建模如下：</p>
+<p>把值域 $U$ 映射到桶数组 $B[0..m-1]$：
+$$h:U\to\lbrace 0,\ldots,m-1\rbrace.$$
+理想均匀假设下，单次查找的期望代价为 $O(1+\alpha)$，其中 $\alpha=n/m$ 为装载因子。若用链地址法，桶内比较次数服从参数很小的分布。</p>
+<p><img alt="哈希表结构示意图" src="../assets/diagrams/hash.svg" /></p>
+<p><em>图：桶与链地址法：键经哈希进入桶，冲突串成链。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>选择键与值</li>
+<li>边扫描边插入/查询</li>
+<li>命中时更新答案</li>
+<li>处理重复键</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class SQL:
+    def __init__(self, names, columns):
+        self.cols = {}
+        self.rows = {}
+        self.next = {}
+        for n, c in zip(names, columns):
+            self.cols[n] = c
+            self.rows[n] = {}
+            self.next[n] = 1
+
+    def ins(self, name, row):
+        if name not in self.cols or len(row) != self.cols[name]:
+            return False
+        self.rows[name][self.next[name]] = row
+        self.next[name] += 1
+        return True
+
+    def rmv(self, name, rowId):
+        if name in self.rows and rowId in self.rows[name]:
+            del self.rows[name][rowId]
+
+    def sel(self, name, rowId, columnId):
+        if name not in self.cols:
+            return &quot;&lt;null&gt;&quot;
+        if rowId not in self.rows[name]:
+            return &quot;&lt;null&gt;&quot;
+        if not (1 &lt;= columnId &lt;= self.cols[name]):
+            return &quot;&lt;null&gt;&quot;
+        return self.rows[name][rowId][columnId - 1]
+
+    def exp(self, name):
+        if name not in self.rows:
+            return []
+        return [f&quot;{rid},{','.join(self.rows[name][rid])}&quot; for rid in sorted(self.rows[name])]
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>2 处循环；首个循环在第 6 行：<code>for n, c in zip(names, columns):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>6 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 13 行 <code>return False</code>；第 16 行 <code>return True</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 哈希表 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>每个键经同一哈希函数落入唯一桶；插入与查询访问同一桶，故能找回全部同键记录。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：期望 O(n)，最坏 O(n²)（哈希退化时）</li>
+<li><strong>空间</strong>：O(n)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>键是否存在与键值为 0 的区分</li>
+<li>重复元素计数</li>
+<li>哈希冲突与最坏复杂度</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：设计 SQL&quot;] --&gt; B[&quot;抽象：哈希表&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>哈希表</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="2407-longest-increasing-subsequence-ii.html"><small>← 上一题</small><strong>2407. 最长递增子序列 II</strong></a><a class="article-nav-link" href="2409-count-days-spent-together.html"><small>下一题 →</small><strong>2409. 统计共同度过的日子数</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4077. 前缀树中的最小逆序对数目 · LeetCode 全解档案</title>
+<meta name="description" content="4077. 前缀树中的最小逆序对数目 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/4077-minimize-inversions-in-a-prefix-tree.html">
+<meta property="og:title" content="4077. 前缀树中的最小逆序对数目">
+<meta property="og:description" content="4077. 前缀树中的最小逆序对数目 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/4077-minimize-inversions-in-a-prefix-tree.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat17">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">综合算法</span></div>
+<h1>4077. 前缀树中的最小逆序对数目</h1>
+<div class="tagrow"></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/minimize-inversions-in-a-prefix-tree/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：算法　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/minimize-inversions-in-a-prefix-tree/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个包含 <code>n</code> 个 <strong>互不相同</strong>字符串的数组 <code>words</code>，这些字符串仅由从 <code>'a'</code> 到 <code>'j'</code> 的小写英文字母组成。另给你一个整数数组 <code>target</code>，其中每个从 0 到 <code>n - 1</code> 的下标都恰好出现一次。</p>
+<p>利用 <code>words</code> 构建一棵 <strong>前缀树</strong>：</p>
+<ul>
+<li>
+<p>根节点表示空字符串 <code>""</code>。</p>
+</li>
+<li>
+<p>每个其他节点表示单词中一个不同的非空前缀。一个节点的父节点是通过移除其最后一个字符后得到的前缀。</p>
+</li>
+<li>
+<p>表示完整单词 <code>words[i]</code> 的节点被标记为下标 <code>i</code>。被标记的节点也可以拥有子节点。</p>
+</li>
+</ul>
+<p>你可以 <strong>独立地</strong>选择 <strong>每个节点</strong> 内子节点的访问顺序。但不能改变哪个节点是子节点的父节点。</p>
+<p>从根节点开始遍历前缀树。在访问一个节点时，若该节点被标记，则先记录它的下标。然后按照选定的顺序访问它的子节点，在移动到下一个子节点之前，先完成对当前子节点树的遍历。这是一种 <strong>先序遍历</strong>。</p>
+<p>记录标记的下标构成一个长度为 <code>n</code> 的数组 <code>traversal</code>。设 <code>pos[i]</code> 为下标 <code>i</code> 在 <code>target</code> 中的位置。</p>
+<p>一个 <strong>逆序对</strong>是一对位置 <code>(a, b)</code>，满足 <code>0 &lt;= a &lt; b &lt; n</code> 且 <code>pos[traversal[a]] &gt; pos[traversal[b]]</code>。</p>
+<p>返回在所有子节点顺序的选择下，<strong>可能达到的最小逆序对数量</strong>。</p>
+<p>字符串的 <strong>前缀</strong>是指通过从该字符串的末尾移除零个或多个字符而获得的字符串。</p>
+<p><strong>示例 1：</strong></p>
+<p><img alt="题面示意图" src="https://assets.leetcode.com/uploads/2026/03/04/screenshot-2026-03-04-at-55332pm.png" /></p>
+<p><strong>输入：</strong> words = ["bad","bag","fig","fed"], target = [3,1,0,2]</p>
+<p><strong>输出：</strong> 2</p>
+<p><strong>解释：</strong></p>
+<p>先访问根节点的 <code>"f"</code> 子节点，然后再访问 <code>"b"</code> 子节点。在 <code>"f"</code> 分支内部，先访问 <code>"fed"</code> 再访问 <code>"fig"</code>。在 <code>"b"</code> 分支内部，先访问 <code>"bag"</code> 再访问 <code>"bad"</code>。</p>
+<p>这将产生 <code>traversal = [3,2,1,0]</code>：</p>
+<table>
+<thead>
+<tr>
+<th>遍历位置</th>
+<th>单词下标</th>
+<th>单词</th>
+<th>在 target 中的位置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>3</td>
+<td>"fed"</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>"fig"</td>
+<td>3</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1</td>
+<td>"bag"</td>
+<td>1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>0</td>
+<td>"bad"</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p>在 <code>target</code> 中的位置分别为 <code>[0,3,1,2]</code>。逆序对是 <strong>遍历位置</strong>的对 <code>(1,2)</code> 和 <code>(1,3)</code>，因为 <code>3 &gt; 1</code> 且 <code>3 &gt; 2</code>。</p>
+<p>没有任何子节点排序可以产生少于 2 个的逆序对。</p>
+<p><strong>示例 2：</strong></p>
+<p><strong>输入：</strong> words = ["ab","ac","ba","bc"], target = [0,3,1,2]</p>
+<p><strong>输出：</strong> 1</p>
+<p><strong>解释：</strong></p>
+<p>先访问根节点的 <code>"a"</code> 子节点，然后再访问 <code>"b"</code> 子节点。在这些分支内部，先访问 <code>"ab"</code> 再访问 <code>"ac"</code>，以及先访问 <code>"bc"</code> 再访问 <code>"ba"</code>。</p>
+<p>这将产生 <code>traversal = [0,1,3,2]</code>：</p>
+<table>
+<thead>
+<tr>
+<th>遍历位置</th>
+<th>单词下标</th>
+<th>单词</th>
+<th>在 target 中的位置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>"ab"</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>"ac"</td>
+<td>2</td>
+</tr>
+<tr>
+<td>2</td>
+<td>3</td>
+<td>"bc"</td>
+<td>1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2</td>
+<td>"ba"</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<p>在 <code>target</code> 中的位置分别为 <code>[0,2,1,3]</code>。唯一的逆序对是 <strong>遍历位置</strong>的对 <code>(1,2)</code>，因为 <code>2 &gt; 1</code>。</p>
+<p>没有任何子节点排序可以产生 0 个逆序对。</p>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= n == words.length &lt;= 10⁴</code></p>
+</li>
+<li>
+<p><code>1 &lt;= words[i].length &lt;= 20</code></p>
+</li>
+<li>
+<p><code>words[i]</code> 仅包含从 <code>'a'</code> 到 <code>'j'</code> 的小写英文字母</p>
+</li>
+<li>
+<p>所有 <code>words[i]</code> 都是 <strong>唯一</strong>的</p>
+</li>
+<li>
+<p><code>0 &lt;= target[i] &lt;= n - 1</code></p>
+</li>
+<li>
+<p><code>target</code> 是 0 到 <code>n - 1</code> 整数的一个排列</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>前缀树中的最小逆序对数目</strong>。它被标记为「基础算法」，难度为「困难」。</p>
+<p>第一层思考：先把输入、输出与约束形式化，再寻找可复用的子结构；用不变量约束每一步，最后检查边界与复杂度。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>综合算法</strong>。形式化建模如下：</p>
+<p>将问题抽象为状态空间 $(X,\to)$，解是一条从初始状态到目标状态的路径。若状态数为 $N$、平均分支为 $b$，朴素搜索代价约为 $O(b^d)$；利用记忆化或单调性可把已计算状态折叠为 $O(N)$。</p>
+<p><img alt="综合算法结构示意图" src="../assets/diagrams/general.svg" /></p>
+<p><em>图：四步框架：形式化、建模、求解、验证。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>形式化输入输出</li>
+<li>选择状态表示</li>
+<li>迭代或递归求解</li>
+<li>验证边界</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">
+class Solution:
+    def minInversions(self, words: list[str], target: list[int]) -&gt; int:
+        import bisect, heapq
+        n = len(words)
+        pos = [0] * n
+        for i, t in enumerate(target):
+            pos[t] = i
+        children = [{}]
+        mark = [-1]
+        for i, w in enumerate(words):
+            cur = 0
+            for ch in w:
+                nxt = children[cur].get(ch)
+                if nxt is None:
+                    nxt = len(children)
+                    children[cur][ch] = nxt
+                    children.append({})
+                    mark.append(-1)
+                cur = nxt
+            mark[cur] = i
+        order = []
+        st = [0]
+        while st:
+            u = st.pop()
+            order.append(u)
+            for v in children[u].values():
+                st.append(v)
+        costs = [0] * len(children)
+        lists = [None] * len(children)
+        for u in reversed(order):
+            chs = list(children[u].values())
+            d = len(chs)
+            mp = pos[mark[u]] if mark[u] &gt;= 0 else None
+            if d == 0:
+                lists[u] = [mp] if mp is not None else []
+                costs[u] = 0
+                continue
+            cc = 0
+            for v in chs:
+                cc += costs[v]
+            fixed = 0
+            if mp is not None:
+                for v in chs:
+                    fixed += bisect.bisect_left(lists[v], mp)
+            if d == 1:
+                l = list(lists[chs[0]])
+                if mp is not None:
+                    bisect.insort(l, mp)
+                lists[u] = l
+                costs[u] = cc + fixed
+                continue
+            C = [[0] * d for _ in range(d)]
+            for i in range(d):
+                li = lists[chs[i]]
+                for j in range(d):
+                    if i != j and li and lists[chs[j]]:
+                        lj = lists[chs[j]]
+                        C[i][j] = sum(bisect.bisect_left(lj, a) for a in li)
+            full = 1 &lt;&lt; d
+            INF = float('inf')
+            dp = [0] * full
+            S = [[0] * d for _ in range(full)]
+            for mask in range(1, full):
+                lb = mask &amp; -mask
+                bi = lb.bit_length() - 1
+                prev = mask ^ lb
+                Sp = S[prev]
+                Sn = S[mask]
+                Ci = C[bi]
+                for b2 in range(d):
+                    Sn[b2] = Sp[b2] + Ci[b2]
+            for mask in range(1, full):
+                bestv = INF
+                m2 = mask
+                while m2:
+                    lb = m2 &amp; -m2
+                    bi = lb.bit_length() - 1
+                    m2 ^= lb
+                    rest = mask ^ lb
+                    v = dp[rest] + S[rest][bi]
+                    if v &lt; bestv:
+                        bestv = v
+                dp[mask] = bestv
+            merged = list(heapq.merge(*[lists[v] for v in chs]))
+            if mp is not None:
+                bisect.insort(merged, mp)
+            lists[u] = merged
+            costs[u] = cc + fixed + dp[full - 1]
+        return costs[0]
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 2 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>18 处循环；首个循环在第 7 行：<code>for i, t in enumerate(target):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>10 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>数组/表结构承载状态；堆维护候选顺序</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 90 行 <code>return costs[0]</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 综合算法 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>对状态数或递归深度归纳：初始状态正确；每次转移只依赖已证明正确的状态，终止时得到目标解。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(n)（线性扫描）</li>
+<li><strong>空间</strong>：O(1) 或 O(n)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>输入为空</li>
+<li>答案不存在</li>
+<li>极端数据规模</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：前缀树中的最小逆序对数目&quot;] --&gt; B[&quot;抽象：综合算法&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>综合算法</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="4076-longest-resilient-subarray-ii.html"><small>← 上一题</small><strong>4076. 最长有韧性的子数组 II</strong></a><a class="article-nav-link" href="4078-three-fibonacci-sum.html"><small>下一题 →</small><strong>4078. 连续三项斐波那契数之和</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4080. 设计公交车座位预订系统 · LeetCode 全解档案</title>
+<meta name="description" content="4080. 设计公交车座位预订系统 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/4080-design-bus-seat-booking-system.html">
+<meta property="og:title" content="4080. 设计公交车座位预订系统">
+<meta property="og:description" content="4080. 设计公交车座位预订系统 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/4080-design-bus-seat-booking-system.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat17">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">综合算法</span></div>
+<h1>4080. 设计公交车座位预订系统</h1>
+<div class="tagrow"></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/design-bus-seat-booking-system/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：算法　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/design-bus-seat-booking-system/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>请你设计一个公交车座位预订系统。</p>
+<p>公交车共有 <code>n</code> 排座位。每一排有四个座位，分别标记为 <code>"A"</code>、<code>"B"</code>、<code>"C"</code> 和 <code>"D"</code>。</p>
+<p>座位 <code>"A"</code> 和 <code>"D"</code> 是<strong>靠窗</strong> 座位；座位 <code>"B"</code> 和 <code>"C"</code> 是<strong>中间</strong> 座位。在每一排中，座位 <code>"A"</code> 与座位 <code>"B"</code> <strong>相邻</strong>，座位 <code>"D"</code> 与座位 <code>"C"</code> <strong>相邻</strong>。</p>
+<p>预订规则如下：</p>
+<ul>
+<li>
+<p>预订一个 <strong>中间</strong> 座位（<code>"B"</code> 或 <code>"C"</code>）始终需要 1 秒。</p>
+</li>
+<li>
+<p>预订一个<strong>靠窗</strong> 座位（<code>"A"</code> 或 <code>"D"</code>）时，如果与其<strong>相邻的中间</strong> 座位 <strong>尚未</strong> 被预订，则需要 1 秒；如果相邻的中间座位 <strong>已经</strong> 被预订，则需要 3 秒（额外增加 2 秒延迟）。</p>
+</li>
+</ul>
+<p>一个座位由形如 <code>"A1"</code> 或 <code>"D20"</code> 的字符串表示，即一个从 <code>A</code> 到 <code>D</code> 的字母，后跟其所在的排号。</p>
+<p>实现 <code>BusBooking</code> 类：</p>
+<ul>
+<li>
+<p><code>BusBooking(int n)</code>：使用 <code>n</code> 排<strong>空</strong>座位初始化系统。</p>
+</li>
+<li>
+<p><code>void toggle(string seat)</code>：如果 <code>seat</code> 尚未被预订，则预订该座位；如果已经被预订，则释放该座位。</p>
+</li>
+<li>
+<p><code>int getTotalTime()</code>：返回预订当前<strong>所有</strong> 已预订座位所需的总时间（秒），预订顺序按照这些座位对应的 <code>toggle</code> 调用顺序。如果当前没有已预订座位，则返回 0。</p>
+</li>
+<li>
+<p><code>int getMinTime()</code>：返回预订当前<strong>所有</strong>已预订座位所需的 <strong>最小</strong> 总时间（秒），可以任意调整这些座位的预订顺序。如果当前没有已预订座位，则返回 0。</p>
+</li>
+</ul>
+<p><strong>注意：</strong>一个座位的时间开销会在其被预订时确定，取决于当时其他座位的预订状态。之后再预订或释放其他座位，都不会改变已经预订座位的时间开销。</p>
+<p><strong>示例 1：</strong></p>
+<p><strong>输入：</strong></p>
+<p>["BusBooking", "toggle", "toggle", "getTotalTime", "getMinTime", "toggle", "toggle", "getTotalTime", "getMinTime"]</p>
+<p>[[20], ["B3"], ["A3"], [], [], ["C3"], ["D3"], [], []]</p>
+<p><strong>输出：</strong></p>
+<p>[null, null, null, 4, 2, null, null, 8, 4]</p>
+<p><strong>解释：</strong></p>
+<p>BusBooking busBooking = new BusBooking(20); // 初始有 20 排空座位</p>
+<p>busBooking.toggle("B3"); // 预订 <code>"B3"</code>。这是一个中间座位，需要 1 秒。当前总时间为 1。</p>
+<p>busBooking.toggle("A3"); // 预订 <code>"A3"</code>。这是一个靠窗座位，其相邻的中间座位 <code>"B3"</code> 已经被预订，因此需要 3 秒。当前总时间为 <code>1 + 3 = 4</code>。</p>
+<p>busBooking.getTotalTime(); // 返回 4，因为按照 toggle 的调用顺序，<code>"B3"</code> 需要 1 秒，<code>"A3"</code> 需要 3 秒。</p>
+<p>busBooking.getMinTime(); // 返回 2。如果先预订 <code>"A3"</code>，再预订 <code>"B3"</code>，就可以避免额外延迟，因此预订两个座位共需要 2 秒。</p>
+<p>busBooking.toggle("C3"); // 预订 <code>"C3"</code>。这是一个中间座位，需要 1 秒。当前总时间为 <code>4 + 1 = 5</code>。</p>
+<p>busBooking.toggle("D3"); // 预订 <code>"D3"</code>。这是一个靠窗座位，其相邻的中间座位 <code>"C3"</code> 已经被预订，因此需要 3 秒。当前总时间为 <code>5 + 3 = 8</code>。</p>
+<p>busBooking.getTotalTime(); // 返回 8，因为按照 toggle 的调用顺序，各座位的时间开销依次为 1、3、1、3。</p>
+<p>busBooking.getMinTime(); // 返回 4。按照最优预订顺序，不会产生任何额外延迟，因此预订 4 个座位需要 <code>4 * 1 = 4</code> 秒。</p>
+<p><strong>示例 2：</strong></p>
+<p><strong>输入：</strong></p>
+<p>["BusBooking", "toggle", "toggle", "getTotalTime", "toggle", "toggle", "toggle", "getTotalTime", "getMinTime"]</p>
+<p>[[10], ["C7"], ["D7"], [], ["D7"], ["C7"], ["D7"], [], []]</p>
+<p><strong>输出：</strong></p>
+<p>[null, null, null, 4, null, null, null, 1, 1]</p>
+<p><strong>解释：</strong></p>
+<p>BusBooking busBooking = new BusBooking(10); // 初始有 10 排空座位</p>
+<p>busBooking.toggle("C7"); // 预订 <code>"C7"</code>。这是一个中间座位，需要 1 秒。当前总时间为 1。</p>
+<p>busBooking.toggle("D7"); // 预订 <code>"D7"</code>。这是一个靠窗座位，其相邻的中间座位 <code>"C7"</code> 已经被预订，因此需要 3 秒。当前总时间为 <code>1 + 3 = 4</code>。</p>
+<p>busBooking.getTotalTime(); // 返回 4，因为按照 toggle 的调用顺序，<code>"C7"</code> 需要 1 秒，<code>"D7"</code> 需要 3 秒。</p>
+<p>busBooking.toggle("D7"); // <code>"D7"</code> 已经被预订，因此将其释放。这会移除它对应的 3 秒时间开销。当前总时间为 <code>4 - 3 = 1</code>。</p>
+<p>busBooking.toggle("C7"); // <code>"C7"</code> 已经被预订，因此将其释放。这会移除它对应的 1 秒时间开销。当前总时间为 <code>1 - 1 = 0</code>，此时第 7 排为空。</p>
+<p>busBooking.toggle("D7"); // 再次预订 <code>"D7"</code>。这是一个靠窗座位，这次其相邻的中间座位 <code>"C7"</code> 尚未被预订，因此只需要 1 秒。当前总时间为 <code>0 + 1 = 1</code>。</p>
+<p>busBooking.getTotalTime(); // 返回 1，因为当前只有 <code>"D7"</code> 被预订，并且这次预订的时间开销为 1 秒。</p>
+<p>busBooking.getMinTime(); // 返回 1。按照最优预订顺序，当前唯一一个已预订座位需要 <code>1 * 1 = 1</code> 秒。</p>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= n &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>seat[0]</code> 是 <code>'A'</code>、<code>'B'</code>、<code>'C'</code>、<code>'D'</code> 之一。</p>
+</li>
+<li>
+<p><code>seat</code> 中剩余字符组成一个整数 <code>row</code>，满足 <code>1 &lt;= row &lt;= n</code>。</p>
+</li>
+<li>
+<p>对 <code>toggle</code>、<code>getTotalTime</code> 和 <code>getMinTime</code> 的调用总次数不超过 <code>10⁵</code>。</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>设计公交车座位预订系统</strong>。它被标记为「基础算法」，难度为「中等」。</p>
+<p>第一层思考：先把输入、输出与约束形式化，再寻找可复用的子结构；用不变量约束每一步，最后检查边界与复杂度。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>综合算法</strong>。形式化建模如下：</p>
+<p>将问题抽象为状态空间 $(X,\to)$，解是一条从初始状态到目标状态的路径。若状态数为 $N$、平均分支为 $b$，朴素搜索代价约为 $O(b^d)$；利用记忆化或单调性可把已计算状态折叠为 $O(N)$。</p>
+<p><img alt="综合算法结构示意图" src="../assets/diagrams/general.svg" /></p>
+<p><em>图：四步框架：形式化、建模、求解、验证。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>形式化输入输出</li>
+<li>选择状态表示</li>
+<li>迭代或递归求解</li>
+<li>验证边界</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class BusBooking:
+
+    def __init__(self, n: int):
+        self.booked = {}
+        self.total = 0
+
+    def toggle(self, seat: str) -&gt; None:
+        if seat in self.booked:
+            self.total -= self.booked.pop(seat)
+            return
+        ch = seat[0]
+        row = seat[1:]
+        if ch in (&quot;B&quot;, &quot;C&quot;):
+            cost = 1
+        else:
+            mid = &quot;B&quot; if ch == &quot;A&quot; else &quot;C&quot;
+            cost = 3 if (mid + row) in self.booked else 1
+        self.booked[seat] = cost
+        self.total += cost
+
+    def getTotalTime(self) -&gt; int:
+        return self.total
+
+    def getMinTime(self) -&gt; int:
+        return len(self.booked)
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>没有显式循环，逻辑由常数次分支或库函数完成</td>
+</tr>
+<tr>
+<td>分支</td>
+<td>5 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 10 行 <code>return</code>；第 22 行 <code>return self.total</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 综合算法 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>对状态数或递归深度归纳：初始状态正确；每次转移只依赖已证明正确的状态，终止时得到目标解。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(1) / O(n)，依输入规模而定</li>
+<li><strong>空间</strong>：O(1) 或 O(n)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>输入为空</li>
+<li>答案不存在</li>
+<li>极端数据规模</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：设计公交车座位预订系统&quot;] --&gt; B[&quot;抽象：综合算法&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>综合算法</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="4079-prime-subset-selection-i.html"><small>← 上一题</small><strong>4079. 选择质数子集 I</strong></a><a class="article-nav-link" href="4081-prime-subset-selection-ii.html"><small>下一题 →</small><strong>4081. 选择质数子集 II</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

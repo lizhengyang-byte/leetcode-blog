@@ -1,0 +1,201 @@
+---
+title: "4027. 电梯请求 III"
+problem_id: "4027"
+slug: "elevator-requests-iii"
+difficulty: "困难"
+category: "动态规划"
+tags: ["位运算", "数组", "动态规划", "位掩码", "排序"]
+language: "Python 3"
+source: "https://leetcode.cn/problems/elevator-requests-iii/"
+---
+
+# 4027. 电梯请求 III
+
+> **难度**：困难　**主题**：位运算 · 数组 · 动态规划 · 位掩码 · 排序　**代码**：Python 3　[原题链接](https://leetcode.cn/problems/elevator-requests-iii/)
+
+## 一、题意与约束
+
+给你一个整数 `n` 表示一栋建筑的楼层数，楼层编号从 0 到 `n - 1` 。
+
+同时给你一个整数 `start` ，表示电梯的起始楼层，以及一个二维整数数组 `requests` ，其中 `requests[i] = [arrival<sub>i</sub>, floor<sub>i</sub>]` 表示在时间 `arrival<sub>i</sub>` 发出了一个前往楼层 `floor<sub>i</sub>` 的请求。
+
+在时间 0 ，电梯在楼层 `start` 。
+
+每一秒钟，电梯可以 <strong>向上</strong> 移动一层、<strong>向下</strong> 移动一层，或者 <strong>停留</strong> 在当前楼层。
+
+一个请求 <strong>只能</strong> 在其到达时间或之后被处理；从请求到达时起，只要电梯在任意时刻位于该请求对应的楼层，该请求就会被 <strong>立即</strong> 处理。
+
+返回处理所有请求所需的 <strong>最短</strong> 时间。
+
+<strong>示例 1：</strong>
+
+<strong>输入：</strong> n = 9, start = 0, requests = [[0,8],[6,5]]
+
+<strong>输出：</strong> 9
+
+<strong>解释：</strong>
+
+- 从楼层 0（`start`）移动到楼层 5（`requests[1][1]`）需要 5 秒，在时间 5 到达。由于 `requests[1][0] = 6`，等待到时间 6 再处理该请求。
+
+- 从楼层 5 移动到楼层 8（`requests[0][1]`）需要 3 秒，在时间 9 处理该请求。
+
+因此，所有请求都在时间 9 被处理完。
+
+<strong>示例 2：</strong>
+
+<strong>输入：</strong> n = 8, start = 5, requests = [[1,7],[7,3]]
+
+<strong>输出：</strong> 7
+
+<strong>解释：</strong>
+
+- 从楼层 5（`start`）移动到楼层 7（`requests[0][1]`）需要 2 秒，在时间 2 到达。由于 `requests[0][0] = 1` 已经过去，因此楼层 7 的请求在时间 2 被处理。
+
+- 从楼层 7 移动到楼层 3（`requests[1][1]`）需要 4 秒，在时间 6 到达。由于 `requests[1][0] = 7`，等待到时间 7 。
+
+因此，所有请求都在时间 7 被处理完。
+
+<strong>示例 3：</strong>
+
+<strong>输入：</strong> n = 7, start = 3, requests = [[0,5],[0,1],[6,3]]
+
+<strong>输出：</strong> 8
+
+<strong>解释：</strong>
+
+- 从楼层 3（`start`）移动到楼层 5（`requests[0][1]`）需要 2 秒，在时间 2 处理该请求。
+
+- 从楼层 5 移动到楼层 1（`requests[1][1]`）需要 4 秒，在时间 6 处理该请求。
+
+- 从楼层 1 移动到楼层 3（`requests[2][1]`）需要 2 秒，在时间 8 到达。该请求在 `requests[2][0] = 6` 时到达，因此楼层 3 的请求在时间 8 被处理。
+
+因此，所有请求都在时间 8 被处理完。
+
+<strong>提示：</strong>
+
+- `1 <= n <= 10⁹`
+
+- `1 <= requests.length <= 16`
+
+- `requests[i] == [arrival<sub>i</sub>, floor<sub>i</sub>]`
+
+- `0 <= arrival<sub>i</sub><= 10⁹`
+
+- `0 <= start, floor<sub>i</sub><= n - 1`
+
+## 二、思考过程
+
+先抓住题目的对象与目标：**电梯请求 III**。它被标记为「位运算、数组、动态规划、位掩码」，难度为「困难」。
+
+第一层思考：把“求一个最优值/方案数”转成“求一组状态的值”。先确定最后一步从哪里来，再倒推状态转移；用表格保存重叠子问题的答案，避免重复搜索。
+
+第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。
+
+第三层思考：确定一个**不变量**——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。
+
+## 三、数学模型与数学原理
+
+本题归入 **动态规划**。形式化建模如下：
+
+设状态集合为 $S$，$dp[s]$ 表示到达状态 $s$ 的最优值或方案数。转移写作
+$$dp[s]=\operatorname*{opt}_{t\in \operatorname{pre}(s)}\lbrace dp[t]\oplus w(t,s)\rbrace,$$
+其中 $\operatorname{pre}(s)$ 是前驱集合，$\oplus$ 依题意取加、取最小或计数相加。初始状态满足 $dp[s_0]=base$，最终答案是目标状态的值。
+
+![动态规划结构示意图](../assets/diagrams/dp.svg)
+
+*图：状态依赖图：先算前驱，再算当前状态。*
+
+## 四、算法设计
+
+1. 定义状态与答案的对应关系
+2. 写出转移方程和初值
+3. 按依赖顺序递推
+4. 从目标状态取答案
+
+## 五、代码实现
+
+```python3
+
+class Solution:
+    def elevatorRequests(self, n: int, start: int, requests: List[List[int]]) -> int:
+        k = len(requests)
+        floors = [r[1] for r in requests]
+        arrs = [r[0] for r in requests]
+        full = (1 << k) - 1
+        INF = 10**18
+        # dist over mask: list of times per last-index
+        best = [None] * (full + 1)
+        # start state: mask=0, last=-1
+        cur = {(-1): 0}
+        best[0] = {(-1): 0}
+        for mask in range(full + 1):
+            bm = best[mask]
+            if bm is None:
+                continue
+            for last, t in bm.items():
+                pos = start if last < 0 else floors[last]
+                for j in range(k):
+                    if mask >> j & 1:
+                        continue
+                    nm = mask | (1 << j)
+                    nj = bm2 = best[nm]
+                    tt = t + abs(floors[j] - pos)
+                    if tt < arrs[j]:
+                        tt = arrs[j]
+                    if nj is None:
+                        best[nm] = {j: tt}
+                    else:
+                        old = nj.get(j)
+                        if old is None or tt < old:
+                            nj[j] = tt
+        bmf = best[full]
+        return min(bmf.values()) if bmf else 0
+
+```
+
+## 六、代码解析
+
+| 维度 | 说明 |
+| --- | --- |
+| 入口 | 第 2 行定义主入口/主体结构 |
+| 迭代 | 5 处循环；首个循环在第 5 行：`floors = [r[1] for r in requests]` |
+| 分支 | 8 处条件判断；用于处理边界、命中或状态转移 |
+| 数据结构 | 哈希容器去重/索引 |
+| 返回 | 第 35 行 `return min(bmf.values()) if bmf else 0` |
+
+代码的骨架是“维护 动态规划 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：**任何一次更新都必须让不变量继续成立**。
+
+## 七、正确性论证
+
+归纳假设：所有前驱状态的最优值已正确。转移枚举了到达当前状态的最后一步，故不漏解；取最优或计数相加保持最优性/计数完备性。
+
+## 八、复杂度分析
+
+- **时间**：O(状态数 × 单状态转移数)，常见为 O(n)、O(n²) 或 O(n·W)
+- **空间**：O(状态数)，可用滚动数组压缩
+
+> 复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。
+
+## 九、边界与易错点
+
+- 初始化是否覆盖空状态/长度为 1 的状态
+- 转移顺序是否保证前驱先算
+- 答案取最大值还是计数相加
+
+## 十、算法地图
+
+```mermaid
+flowchart LR
+    A["读题：电梯请求 III"] --> B["抽象：动态规划"]
+    B --> C["维护不变量"]
+    C --> D["编码与边界"]
+    D --> E["样例验证"]
+    E --> F["复杂度复核"]
+```
+
+## 十一、小结
+
+- 先识别 **动态规划** 的结构，再选择状态表示。
+- 把不变量写进循环，把边界写进初始化。
+- 代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。
+

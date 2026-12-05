@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>893. 特殊等价字符串组 · LeetCode 全解档案</title>
+<meta name="description" content="893. 特殊等价字符串组 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/893-groups-of-special-equivalent-strings.html">
+<meta property="og:title" content="893. 特殊等价字符串组">
+<meta property="og:description" content="893. 特殊等价字符串组 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/893-groups-of-special-equivalent-strings.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat05">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">哈希表</span></div>
+<h1>893. 特殊等价字符串组</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=哈希表">哈希表</a><a class="chip" href="../index.html?tag=字符串">字符串</a><a class="chip" href="../index.html?tag=排序">排序</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/groups-of-special-equivalent-strings/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：数组 · 哈希表 · 字符串 · 排序　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/groups-of-special-equivalent-strings/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个字符串数组 <code>words</code>。</p>
+<p>一步操作中，你可以交换字符串 <code>words[i]</code> 的任意两个偶数下标对应的字符或任意两个奇数下标对应的字符。</p>
+<p>对两个字符串 <code>words[i]</code> 和 <code>words[j]</code> 而言，如果经过任意次数的操作，<code>words[i] == words[j]</code> ，那么这两个字符串是 <strong>特殊等价</strong>的。</p>
+<ul>
+<li>例如，<code>words[i] = "zzxy"</code> 和 <code>words[j] = "xyzz"</code> 是一对 <strong>特殊等价</strong> 字符串，因为可以按 <code>"zzxy" -&gt; "xzzy" -&gt; "xyzz"</code> 的操作路径使 <code>words[i] == words[j]</code> 。</li>
+</ul>
+<p>现在规定，<strong><code>words</code></strong>的 <strong>一组特殊等价字符串</strong>就是 <code>words</code> 的一个同时满足下述条件的非空子集：</p>
+<ul>
+<li>
+<p>该组中的每一对字符串都是<strong>特殊等价</strong>的</p>
+</li>
+<li>
+<p>该组字符串已经涵盖了该类别中的所有特殊等价字符串，容量达到理论上的最大值（也就是说，如果一个字符串不在该组中，那么这个字符串就 <strong>不会</strong> 与该组内任何字符串特殊等价）</p>
+</li>
+</ul>
+<p>返回 <code>words</code> 中 <strong>特殊等价字符串组</strong> 的数量。</p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：words = [&quot;abcd&quot;,&quot;cdab&quot;,&quot;cbad&quot;,&quot;xyzz&quot;,&quot;zzxy&quot;,&quot;zzyx&quot;]
+输出：3
+解释：
+其中一组为 [&quot;abcd&quot;, &quot;cdab&quot;, &quot;cbad&quot;]，因为它们是成对的特殊等价字符串，且没有其他字符串与这些字符串特殊等价。
+另外两组分别是 [&quot;xyzz&quot;, &quot;zzxy&quot;] 和 [&quot;zzyx&quot;]。特别需要注意的是，&quot;zzxy&quot; 不与 &quot;zzyx&quot; 特殊等价。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：words = [&quot;abc&quot;,&quot;acb&quot;,&quot;bac&quot;,&quot;bca&quot;,&quot;cab&quot;,&quot;cba&quot;]
+输出：3
+解释：3 组 [&quot;abc&quot;,&quot;cba&quot;]，[&quot;acb&quot;,&quot;bca&quot;]，[&quot;bac&quot;,&quot;cab&quot;]
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= words.length &lt;= 1000</code></p>
+</li>
+<li>
+<p><code>1 &lt;= words[i].length &lt;= 20</code></p>
+</li>
+<li>
+<p>所有 <code>words[i]</code> 都只由小写字母组成。</p>
+</li>
+<li>
+<p>所有 <code>words[i]</code> 都具有相同的长度。</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>特殊等价字符串组</strong>。它被标记为「数组、哈希表、字符串、排序」，难度为「中等」。</p>
+<p>第一层思考：需要频繁回答“这个值出现过吗/出现几次/上次在哪里”。哈希表把查询从线性比较降为期望常数时间，用空间换时间。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>哈希表</strong>。形式化建模如下：</p>
+<p>把值域 $U$ 映射到桶数组 $B[0..m-1]$：
+$$h:U\to\lbrace 0,\ldots,m-1\rbrace.$$
+理想均匀假设下，单次查找的期望代价为 $O(1+\alpha)$，其中 $\alpha=n/m$ 为装载因子。若用链地址法，桶内比较次数服从参数很小的分布。</p>
+<p><img alt="哈希表结构示意图" src="../assets/diagrams/hash.svg" /></p>
+<p><em>图：桶与链地址法：键经哈希进入桶，冲突串成链。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>选择键与值</li>
+<li>边扫描边插入/查询</li>
+<li>命中时更新答案</li>
+<li>处理重复键</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def numSpecialEquivGroups(self, A):
+        keys = {(tuple(sorted(w[0::2])), tuple(sorted(w[1::2]))) for w in A}
+        return len(keys)
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>1 处循环；首个循环在第 3 行：<code>keys = {(tuple(sorted(w[0::2])), tuple(sorted(w[1::2]))) for w in A}</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>0 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 4 行 <code>return len(keys)</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 哈希表 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>每个键经同一哈希函数落入唯一桶；插入与查询访问同一桶，故能找回全部同键记录。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：期望 O(n)，最坏 O(n²)（哈希退化时）</li>
+<li><strong>空间</strong>：O(n)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>键是否存在与键值为 0 的区分</li>
+<li>重复元素计数</li>
+<li>哈希冲突与最坏复杂度</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：特殊等价字符串组&quot;] --&gt; B[&quot;抽象：哈希表&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>哈希表</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="892-surface-area-of-3d-shapes.html"><small>← 上一题</small><strong>892. 三维形体的表面积</strong></a><a class="article-nav-link" href="894-all-possible-full-binary-trees.html"><small>下一题 →</small><strong>894. 所有可能的真二叉树</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

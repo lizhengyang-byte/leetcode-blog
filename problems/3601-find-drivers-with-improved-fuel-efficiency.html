@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3601. 寻找燃油效率提升的驾驶员 · LeetCode 全解档案</title>
+<meta name="description" content="3601. 寻找燃油效率提升的驾驶员 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/3601-find-drivers-with-improved-fuel-efficiency.html">
+<meta property="og:title" content="3601. 寻找燃油效率提升的驾驶员">
+<meta property="og:description" content="3601. 寻找燃油效率提升的驾驶员 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/3601-find-drivers-with-improved-fuel-efficiency.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat14">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">数据库</span></div>
+<h1>3601. 寻找燃油效率提升的驾驶员</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=数据库">数据库</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/find-drivers-with-improved-fuel-efficiency/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：数据库　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/find-drivers-with-improved-fuel-efficiency/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>表：<code>drivers</code></p>
+<pre><code>+-------------+---------+
+| Column Name | Type |
++-------------+---------+
+| driver_id | int |
+| driver_name | varchar |
++-------------+---------+
+driver_id 是这张表的唯一主键。
+每一行都包含一个司机的信息。
+</code></pre>
+<p>表：<code>trips</code></p>
+<pre><code>+---------------+---------+
+| Column Name | Type |
++---------------+---------+
+| trip_id | int |
+| driver_id | int |
+| trip_date | date |
+| distance_km | decimal |
+| fuel_consumed | decimal |
++---------------+---------+
+trip_id 是这张表的唯一主键。
+每一行表示一名司机完成的一次行程，包括该次行程行驶的距离和消耗的燃油量。
+</code></pre>
+<p>编写一个解决方案，通过 <strong>比较</strong> 司机在 <strong>上半年</strong> 和 <strong>下半年</strong> 的 <strong>平均燃油效率</strong> 来找出 <strong>燃油效率有所提高</strong> 的司机。</p>
+<ul>
+<li>
+<p>通过 <code>distance_km / fuel_consumed</code> 计算 <strong>每次</strong> 行程的 <strong>燃油效率</strong>。</p>
+</li>
+<li>
+<p><strong>上半年：</strong>一月到六月，<strong>下半年：</strong>七月到十二月</p>
+</li>
+<li>
+<p>只包含在上半年和下半年都有行程的司机</p>
+</li>
+<li>
+<p>通过（<code>second_half_avg - first_half_avg</code>）计算 <strong>提升效率</strong>。</p>
+</li>
+<li>
+<p>将所有结果 <strong>四舍五入</strong> 到小数点后 <code>2</code> 位</p>
+</li>
+</ul>
+<p>返回结果表按提升效率 <strong>降序</strong> 排列，然后按司机姓名 <strong>升序</strong> 排列。</p>
+<p>结果格式如下所示。</p>
+<p><strong>示例：</strong></p>
+<p><strong>输入：</strong></p>
+<p>drivers 表：</p>
+<pre><code>+-----------+---------------+
+| driver_id | driver_name |
++-----------+---------------+
+| 1 | Alice Johnson |
+| 2 | Bob Smith |
+| 3 | Carol Davis |
+| 4 | David Wilson |
+| 5 | Emma Brown |
++-----------+---------------+
+</code></pre>
+<p>trips 表：</p>
+<pre><code>+---------+-----------+------------+-------------+---------------+
+| trip_id | driver_id | trip_date | distance_km | fuel_consumed |
++---------+-----------+------------+-------------+---------------+
+| 1 | 1 | 2023-02-15 | 120.5 | 10.2 |
+| 2 | 1 | 2023-03-20 | 200.0 | 16.5 |
+| 3 | 1 | 2023-08-10 | 150.0 | 11.0 |
+| 4 | 1 | 2023-09-25 | 180.0 | 12.5 |
+| 5 | 2 | 2023-01-10 | 100.0 | 9.0 |
+| 6 | 2 | 2023-04-15 | 250.0 | 22.0 |
+| 7 | 2 | 2023-10-05 | 200.0 | 15.0 |
+| 8 | 3 | 2023-03-12 | 80.0 | 8.5 |
+| 9 | 3 | 2023-05-18 | 90.0 | 9.2 |
+| 10 | 4 | 2023-07-22 | 160.0 | 12.8 |
+| 11 | 4 | 2023-11-30 | 140.0 | 11.0 |
+| 12 | 5 | 2023-02-28 | 110.0 | 11.5 |
++---------+-----------+------------+-------------+---------------+
+</code></pre>
+<p><strong>输出：</strong></p>
+<pre><code>+-----------+---------------+------------------+-------------------+------------------------+
+| driver_id | driver_name | first_half_avg | second_half_avg | efficiency_improvement |
++-----------+---------------+------------------+-------------------+------------------------+
+| 2 | Bob Smith | 11.24 | 13.33 | 2.10 |
+| 1 | Alice Johnson | 11.97 | 14.02 | 2.05 |
++-----------+---------------+------------------+-------------------+------------------------+
+</code></pre>
+<p><strong>解释：</strong></p>
+<ul>
+<li>
+<p><strong>Alice Johnson (driver_id = 1):</strong></p>
+</li>
+<li>
+<p>上半年行程（一月到六月）：Feb 15 (120.5/10.2 = 11.81), Mar 20 (200.0/16.5 = 12.12)</p>
+</li>
+<li>
+<p>上半年平均效率：(11.81 + 12.12) / 2 = 11.97</p>
+</li>
+<li>
+<p>下半年行程（七月到十二月）：Aug 10 (150.0/11.0 = 13.64), Sep 25 (180.0/12.5 = 14.40)</p>
+</li>
+<li>
+<p>下半年平均效率：(13.64 + 14.40) / 2 = 14.02</p>
+</li>
+<li>
+<p>效率提升：14.02 - 11.97 = 2.05</p>
+</li>
+<li>
+<p><strong>Bob Smith (driver_id = 2):</strong></p>
+</li>
+<li>
+<p>上半年行程：Jan 10 (100.0/9.0 = 11.11), Apr 15 (250.0/22.0 = 11.36)</p>
+</li>
+<li>
+<p>上半年平均效率：(11.11 + 11.36) / 2 = 11.24</p>
+</li>
+<li>
+<p>下半年行程：Oct 5 (200.0/15.0 = 13.33)</p>
+</li>
+<li>
+<p>下半年平均效率：13.33</p>
+</li>
+<li>
+<p>效率提升：13.33 - 11.24 = 2.10（舍入到 2 位小数）</p>
+</li>
+<li>
+<p><strong>未包含的司机：</strong></p>
+</li>
+<li>
+<p>Carol Davis (driver_id = 3)：只有上半年的行程（三月，五月）</p>
+</li>
+<li>
+<p>David Wilson (driver_id = 4)：只有下半年的行程（七月，十一月）</p>
+</li>
+<li>
+<p>Emma Brown (driver_id = 5)：只有上半年的行程（二月）</p>
+</li>
+</ul>
+<p>输出表按提升效率降序排列，然后按司机名字升序排列。</p>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>寻找燃油效率提升的驾驶员</strong>。它被标记为「数据库」，难度为「中等」。</p>
+<p>第一层思考：先把业务条件翻译成关系代数：选择（WHERE）、连接（JOIN）、分组（GROUP BY）、聚合（SUM/COUNT）。再用窗口函数处理组内顺序。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>数据库</strong>。形式化建模如下：</p>
+<p>把查询写成关系代数：选择 $\sigma$、投影 $\pi$、连接 $\bowtie$、分组聚合 $\gamma$。窗口函数在分区 $P$ 内按序 $O$ 编号：
+$$rank_i=1+#\lbrace j\in P: o_j\prec o_i\rbrace.$$
+它避免自连接，把组内排名降到一次排序。</p>
+<p><img alt="数据库结构示意图" src="../assets/diagrams/database.svg" /></p>
+<p><em>图：分组与窗口：同键行归约，窗口函数保留行。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>筛选行</li>
+<li>连接/分组</li>
+<li>窗口排名或聚合</li>
+<li>排序输出</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">import pandas as pd
+from decimal import Decimal, ROUND_HALF_UP
+
+def r2(x):
+    return float(Decimal(str(x)).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP))
+
+def find_improved_efficiency_drivers(drivers: pd.DataFrame, trips: pd.DataFrame) -&gt; pd.DataFrame:
+    t = trips.copy()
+    t['trip_date'] = pd.to_datetime(t['trip_date'])
+    t['eff'] = t['distance_km']/t['fuel_consumed']
+    t['half'] = t['trip_date'].dt.month.apply(lambda x: 1 if x&lt;=6 else 2)
+    g = t.groupby(['driver_id','half'])['eff'].mean().unstack().dropna(subset=[1,2])
+    g['first_raw'] = g[1]; g['second_raw'] = g[2]
+    g['improve_raw'] = g['second_raw']-g['first_raw']
+    r = drivers.merge(g.reset_index(), on='driver_id')
+    r = r[r['improve_raw']&gt;0]
+    r = r.sort_values(['improve_raw','driver_name'], ascending=[False,True])
+    r['first_half_avg'] = r['first_raw'].apply(r2)
+    r['second_half_avg'] = r['second_raw'].apply(r2)
+    r['efficiency_improvement'] = r['improve_raw'].apply(r2)
+    return r[['driver_id','driver_name','first_half_avg','second_half_avg','efficiency_improvement']].reset_index(drop=True)
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 4 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>没有显式循环，逻辑由常数次分支或库函数完成</td>
+</tr>
+<tr>
+<td>分支</td>
+<td>1 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>以输入容器和少量临时变量为主</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 5 行 <code>return float(Decimal(str(x)).quantize(Decimal('0.01'), rounding=</code>；第 21 行 <code>return r[['driver_id','driver_name','first_half_avg','second_hal</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 数据库 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>GROUP BY 将同键行放入同一组，聚合函数对组内全部行归约；窗口函数不折叠行，只追加组内排名。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：取决于表规模、索引与连接方式；目标为一次扫描/一次分组</li>
+<li><strong>空间</strong>：结果集大小</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>NULL 与空串</li>
+<li>分组键的重复</li>
+<li>并列名次的处理</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：寻找燃油效率提升的驾驶员&quot;] --&gt; B[&quot;抽象：数据库&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>数据库</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="3600-maximize-spanning-tree-stability-with-upgrades.html"><small>← 上一题</small><strong>3600. 升级后最大生成树稳定性</strong></a><a class="article-nav-link" href="3602-hexadecimal-and-hexatrigesimal-conversion.html"><small>下一题 →</small><strong>3602. 十六进制和三十六进制转化</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

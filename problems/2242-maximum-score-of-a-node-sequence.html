@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2242. 节点序列的最大得分 · LeetCode 全解档案</title>
+<meta name="description" content="2242. 节点序列的最大得分 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/2242-maximum-score-of-a-node-sequence.html">
+<meta property="og:title" content="2242. 节点序列的最大得分">
+<meta property="og:description" content="2242. 节点序列的最大得分 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/2242-maximum-score-of-a-node-sequence.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat02">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">图论</span></div>
+<h1>2242. 节点序列的最大得分</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=图">图</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=枚举">枚举</a><a class="chip" href="../index.html?tag=排序">排序</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/maximum-score-of-a-node-sequence/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：图 · 数组 · 枚举 · 排序　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/maximum-score-of-a-node-sequence/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个 <code>n</code> 个节点的 <strong>无向图</strong> ，节点编号为 <code>0</code> 到 <code>n - 1</code> 。</p>
+<p>给你一个下标从 <strong>0</strong> 开始的整数数组 <code>scores</code> ，其中 <code>scores[i]</code> 是第 <code>i</code> 个节点的分数。同时给你一个二维整数数组 <code>edges</code> ，其中 <code>edges[i] = [a&lt;sub&gt;i&lt;/sub&gt;, b&lt;sub&gt;i&lt;/sub&gt;]</code> ，表示节点 <code>a&lt;sub&gt;i&lt;/sub&gt;</code> 和 <code>b&lt;sub&gt;i&lt;/sub&gt;</code> 之间有一条 <strong>无向</strong> 边。</p>
+<p>一个合法的节点序列如果满足以下条件，我们称它是 <strong>合法的</strong> ：</p>
+<ul>
+<li>
+<p>序列中每 <strong>相邻</strong> 节点之间有边相连。</p>
+</li>
+<li>
+<p>序列中没有节点出现超过一次。</p>
+</li>
+</ul>
+<p>节点序列的分数定义为序列中节点分数之 <strong>和</strong> 。</p>
+<p>请你返回一个长度为 <code>4</code> 的合法节点序列的最大分数。如果不存在这样的序列，请你返回 <code>-1</code> 。</p>
+<p><strong>示例 1：</strong></p>
+<p><img alt="题面示意图" src="https://assets.leetcode.com/uploads/2022/04/15/ex1new3.png" /></p>
+<pre><code>输入：scores = [5,2,9,8,4], edges = [[0,1],[1,2],[2,3],[0,2],[1,3],[2,4]]
+输出：24
+解释：上图为输入的图，节点序列为 [0,1,2,3] 。
+节点序列的分数为 5 + 2 + 9 + 8 = 24 。
+观察可知，没有其他节点序列得分和超过 24 。
+注意节点序列 [3,1,2,0] 和 [1,0,2,3] 也是合法的，且分数为 24 。
+序列 [0,3,2,4] 不是合法的，因为没有边连接节点 0 和 3 。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<p><img alt="题面示意图" src="https://assets.leetcode.com/uploads/2022/03/17/ex2.png" /></p>
+<pre><code>输入：scores = [9,20,6,4,11,12], edges = [[0,3],[5,3],[2,4],[1,3]]
+输出：-1
+解释：上图为输入的图。
+没有长度为 4 的合法序列，所以我们返回 -1 。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>n == scores.length</code></p>
+</li>
+<li>
+<p><code>4 &lt;= n &lt;= 5 * 10⁴</code></p>
+</li>
+<li>
+<p><code>1 &lt;= scores[i] &lt;= 10⁸</code></p>
+</li>
+<li>
+<p><code>0 &lt;= edges.length &lt;= 5 * 10⁴</code></p>
+</li>
+<li>
+<p><code>edges[i].length == 2</code></p>
+</li>
+<li>
+<p><code>0 &lt;= a&lt;sub&gt;i&lt;/sub&gt;, b&lt;sub&gt;i&lt;/sub&gt;&lt;= n - 1</code></p>
+</li>
+<li>
+<p><code>a&lt;sub&gt;i&lt;/sub&gt;!= b&lt;sub&gt;i&lt;/sub&gt;</code></p>
+</li>
+<li>
+<p>不会有重边。</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>节点序列的最大得分</strong>。它被标记为「图、数组、枚举、排序」，难度为「困难」。</p>
+<p>第一层思考：把元素间关系写成边，问题就从“枚举组合”转为“在图上传播信息”。先确认是有向/无向、带权/无权，再选择遍历、最短路或连通性工具。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>图论</strong>。形式化建模如下：</p>
+<p>图 $G=(V,E)$，边权 $w:E\to\mathbb{R}$。BFS 按层扩展，满足
+$$dist[v]=dist[u]+1,\quad (u,v)\in E,$$
+得到无权图最短路；带权非负边使用 Dijkstra 的松弛
+$$dist[v]=\min(dist[v],dist[u]+w(u,v)).$$
+连通分量则等价于顶点集上的等价关系。</p>
+<p><img alt="图论结构示意图" src="../assets/diagrams/graph.svg" /></p>
+<p><em>图：图模型：顶点是对象，边是关系或代价。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>建图并确定边权</li>
+<li>选择 BFS/DFS/最短路</li>
+<li>维护距离或访问标记</li>
+<li>汇总连通块或目标点</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">
+class Solution:
+    def maximumScore(self, scores: list[int], edges: list[list[int]]) -&gt; int:
+        n = len(scores)
+        adj = [[] for _ in range(n)]
+        for u, v in edges:
+            adj[u].append(v)
+            adj[v].append(u)
+        top = []
+        for i in range(n):
+            lst = adj[i]
+            if len(lst) &gt; 3:
+                lst.sort(key=lambda x: -scores[x])
+                lst = lst[:3]
+            else:
+                lst = sorted(lst, key=lambda x: -scores[x])
+            top.append(lst)
+        ans = -1
+        for u, v in edges:
+            su = scores[u]
+            sv = scores[v]
+            for a in top[u]:
+                if a == v:
+                    continue
+                sa = scores[a]
+                for b in top[v]:
+                    if b == u or b == a:
+                        continue
+                    t = su + sv + sa + scores[b]
+                    if t &gt; ans:
+                        ans = t
+        return ans
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 2 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>6 处循环；首个循环在第 5 行：<code>adj = [[] for _ in range(n)]</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>5 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>以输入容器和少量临时变量为主</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 32 行 <code>return ans</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 图论 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>BFS 按距离分层，首次到达即最短；Dijkstra 每次取出当前最小未确定点，非负边保证其距离不再被改进。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(|V| + |E|)（BFS/DFS）或 O(|E| log |V|)（最短路）</li>
+<li><strong>空间</strong>：O(|V| + |E|)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>重边与自环</li>
+<li>节点编号 0/1 基准</li>
+<li>非连通图</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：节点序列的最大得分&quot;] --&gt; B[&quot;抽象：图论&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>图论</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="2241-design-an-atm-machine.html"><small>← 上一题</small><strong>2241. 设计一个 ATM 机器</strong></a><a class="article-nav-link" href="2243-calculate-digit-sum-of-a-string.html"><small>下一题 →</small><strong>2243. 计算字符串的数字和</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

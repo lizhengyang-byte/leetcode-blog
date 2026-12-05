@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2959. 关闭分部的可行集合数目 · LeetCode 全解档案</title>
+<meta name="description" content="2959. 关闭分部的可行集合数目 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/2959-number-of-possible-sets-of-closing-branches.html">
+<meta property="og:title" content="2959. 关闭分部的可行集合数目">
+<meta property="og:description" content="2959. 关闭分部的可行集合数目 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/2959-number-of-possible-sets-of-closing-branches.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat02">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">图论</span></div>
+<h1>2959. 关闭分部的可行集合数目</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=位运算">位运算</a><a class="chip" href="../index.html?tag=图">图</a><a class="chip" href="../index.html?tag=枚举">枚举</a><a class="chip" href="../index.html?tag=最短路">最短路</a><a class="chip" href="../index.html?tag=堆">堆</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/number-of-possible-sets-of-closing-branches/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：位运算 · 图 · 枚举 · 最短路 · 堆　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/number-of-possible-sets-of-closing-branches/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>一个公司在全国有 <code>n</code> 个分部，它们之间有的有道路连接。一开始，所有分部通过这些道路两两之间互相可以到达。</p>
+<p>公司意识到在分部之间旅行花费了太多时间，所以它们决定关闭一些分部（<strong>也可能不关闭任何分部</strong>），同时保证剩下的分部之间两两互相可以到达且最远距离不超过 <code>maxDistance</code> 。</p>
+<p>两个分部之间的 <strong>距离</strong> 是通过道路长度之和的 <strong>最小值</strong> 。</p>
+<p>给你整数 <code>n</code> ，<code>maxDistance</code> 和下标从 <strong>0</strong> 开始的二维整数数组 <code>roads</code> ，其中 <code>roads[i] = [u&lt;sub&gt;i&lt;/sub&gt;, v&lt;sub&gt;i&lt;/sub&gt;, w&lt;sub&gt;i&lt;/sub&gt;]</code> 表示一条从 <code>u&lt;sub&gt;i&lt;/sub&gt;</code> 到 <code>v&lt;sub&gt;i&lt;/sub&gt;</code> 长度为 <code>w&lt;sub&gt;i&lt;/sub&gt;</code>的 <strong>无向</strong> 道路。</p>
+<p>请你返回关闭分部的可行方案数目，满足每个方案里剩余分部之间的最远距离不超过<em></em><code>maxDistance</code>。</p>
+<p><strong>注意</strong>，关闭一个分部后，与之相连的所有道路不可通行。</p>
+<p><strong>注意</strong>，两个分部之间可能会有多条道路。</p>
+<p><strong>示例 1：</strong></p>
+<p><img alt="题面示意图" src="https://assets.leetcode.com/uploads/2023/11/08/example11.png" /></p>
+<pre><code>输入：n = 3, maxDistance = 5, roads = [[0,1,2],[1,2,10],[0,2,10]]
+输出：5
+解释：可行的关闭分部方案有：
+- 关闭分部集合 [2] ，剩余分部为 [0,1] ，它们之间的距离为 2 。
+- 关闭分部集合 [0,1] ，剩余分部为 [2] 。
+- 关闭分部集合 [1,2] ，剩余分部为 [0] 。
+- 关闭分部集合 [0,2] ，剩余分部为 [1] 。
+- 关闭分部集合 [0,1,2] ，关闭后没有剩余分部。
+总共有 5 种可行的关闭方案。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<p><img alt="题面示意图" src="https://assets.leetcode.com/uploads/2023/11/08/example22.png" /></p>
+<pre><code>输入：n = 3, maxDistance = 5, roads = [[0,1,20],[0,1,10],[1,2,2],[0,2,2]]
+输出：7
+解释：可行的关闭分部方案有：
+- 关闭分部集合 [] ，剩余分部为 [0,1,2] ，它们之间的最远距离为 4 。
+- 关闭分部集合 [0] ，剩余分部为 [1,2] ，它们之间的距离为 2 。
+- 关闭分部集合 [1] ，剩余分部为 [0,2] ，它们之间的距离为 2 。
+- 关闭分部集合 [0,1] ，剩余分部为 [2] 。
+- 关闭分部集合 [1,2] ，剩余分部为 [0] 。
+- 关闭分部集合 [0,2] ，剩余分部为 [1] 。
+- 关闭分部集合 [0,1,2] ，关闭后没有剩余分部。
+总共有 7 种可行的关闭方案。
+</code></pre>
+<p><strong>示例 3：</strong></p>
+<pre><code>输入：n = 1, maxDistance = 10, roads = []
+输出：2
+解释：可行的关闭分部方案有：
+- 关闭分部集合 [] ，剩余分部为 [0] 。
+- 关闭分部集合 [0] ，关闭后没有剩余分部。
+总共有 2 种可行的关闭方案。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= n &lt;= 10</code></p>
+</li>
+<li>
+<p><code>1 &lt;= maxDistance &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>0 &lt;= roads.length &lt;= 1000</code></p>
+</li>
+<li>
+<p><code>roads[i].length == 3</code></p>
+</li>
+<li>
+<p><code>0 &lt;= u&lt;sub&gt;i&lt;/sub&gt;, v&lt;sub&gt;i&lt;/sub&gt;&lt;= n - 1</code></p>
+</li>
+<li>
+<p><code>u&lt;sub&gt;i&lt;/sub&gt;!= v&lt;sub&gt;i&lt;/sub&gt;</code></p>
+</li>
+<li>
+<p><code>1 &lt;= w&lt;sub&gt;i&lt;/sub&gt;&lt;= 1000</code></p>
+</li>
+<li>
+<p>一开始所有分部之间通过道路互相可以到达。</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>关闭分部的可行集合数目</strong>。它被标记为「位运算、图、枚举、最短路」，难度为「困难」。</p>
+<p>第一层思考：把元素间关系写成边，问题就从“枚举组合”转为“在图上传播信息”。先确认是有向/无向、带权/无权，再选择遍历、最短路或连通性工具。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>图论</strong>。形式化建模如下：</p>
+<p>图 $G=(V,E)$，边权 $w:E\to\mathbb{R}$。BFS 按层扩展，满足
+$$dist[v]=dist[u]+1,\quad (u,v)\in E,$$
+得到无权图最短路；带权非负边使用 Dijkstra 的松弛
+$$dist[v]=\min(dist[v],dist[u]+w(u,v)).$$
+连通分量则等价于顶点集上的等价关系。</p>
+<p><img alt="图论结构示意图" src="../assets/diagrams/graph.svg" /></p>
+<p><em>图：图模型：顶点是对象，边是关系或代价。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>建图并确定边权</li>
+<li>选择 BFS/DFS/最短路</li>
+<li>维护距离或访问标记</li>
+<li>汇总连通块或目标点</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">from typing import List
+
+class Solution:
+    def numberOfSets(self, n: int, maxDistance: int, roads: List[List[int]]) -&gt; int:
+        INF=10**18
+        ans=0
+        for mask in range(1&lt;&lt;n):
+            keep=[i for i in range(n) if mask&gt;&gt;i&amp;1]
+            if len(keep)&lt;=1:
+                ans+=1; continue
+            dist=[[INF]*n for _ in range(n)]
+            for i in keep: dist[i][i]=0
+            for u,v,w in roads:
+                if (mask&gt;&gt;u&amp;1) and (mask&gt;&gt;v&amp;1):
+                    if w&lt;dist[u][v]: dist[u][v]=dist[v][u]=w
+            for k in keep:
+                dk=dist[k]
+                for i in keep:
+                    dik=dist[i][k]
+                    if dik&gt;=INF: continue
+                    di=dist[i]
+                    for j in keep:
+                        nd=dik+dk[j]
+                        if nd&lt;di[j]: di[j]=nd
+            ok=True
+            for i in keep:
+                for j in keep:
+                    if dist[i][j]&gt;maxDistance: ok=False; break
+                if not ok: break
+            if ok: ans+=1
+        return ans
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 3 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>10 处循环；首个循环在第 7 行：<code>for mask in range(1&lt;&lt;n):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>9 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>数组/表结构承载状态</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 31 行 <code>return ans</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 图论 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>BFS 按距离分层，首次到达即最短；Dijkstra 每次取出当前最小未确定点，非负边保证其距离不再被改进。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(|V| + |E|)（BFS/DFS）或 O(|E| log |V|)（最短路）</li>
+<li><strong>空间</strong>：O(|V| + |E|)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>重边与自环</li>
+<li>节点编号 0/1 基准</li>
+<li>非连通图</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：关闭分部的可行集合数目&quot;] --&gt; B[&quot;抽象：图论&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>图论</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="2958-length-of-longest-subarray-with-at-most-k-frequency.html"><small>← 上一题</small><strong>2958. 最多 K 个重复元素的最长子数组</strong></a><a class="article-nav-link" href="2960-count-tested-devices-after-test-operations.html"><small>下一题 →</small><strong>2960. 统计已测试设备</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

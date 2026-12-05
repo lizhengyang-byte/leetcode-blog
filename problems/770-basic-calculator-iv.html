@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>770. 基本计算器 IV · LeetCode 全解档案</title>
+<meta name="description" content="770. 基本计算器 IV 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/770-basic-calculator-iv.html">
+<meta property="og:title" content="770. 基本计算器 IV">
+<meta property="og:description" content="770. 基本计算器 IV 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/770-basic-calculator-iv.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat05">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">哈希表</span></div>
+<h1>770. 基本计算器 IV</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=栈">栈</a><a class="chip" href="../index.html?tag=递归">递归</a><a class="chip" href="../index.html?tag=哈希表">哈希表</a><a class="chip" href="../index.html?tag=数学">数学</a><a class="chip" href="../index.html?tag=字符串">字符串</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/basic-calculator-iv/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：栈 · 递归 · 哈希表 · 数学 · 字符串　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/basic-calculator-iv/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给定一个表达式如 <code>expression = "e + 8 - a + 5"</code> 和一个求值映射，如 <code>{"e": 1}</code>（给定的形式为 <code>evalvars = ["e"]</code> 和 <code>evalints = [1]</code>），返回表示简化表达式的标记列表，例如 <code>["-1*a","14"]</code></p>
+<ul>
+<li>
+<p>表达式交替使用块和符号，每个块和符号之间有一个空格。</p>
+</li>
+<li>
+<p>块要么是括号中的表达式，要么是变量，要么是非负整数。</p>
+</li>
+<li>
+<p>变量是一个由小写字母组成的字符串（不包括数字）。请注意，变量可以是多个字母，并注意变量从不具有像 <code>"2x"</code> 或 <code>"-x"</code> 这样的前导系数或一元运算符 。</p>
+</li>
+</ul>
+<p>表达式按通常顺序进行求值：先是括号，然后求乘法，再计算加法和减法。</p>
+<ul>
+<li>例如，<code>expression = "1 + 2 * 3"</code> 的答案是 <code>["7"]</code>。</li>
+</ul>
+<p>输出格式如下：</p>
+<ul>
+<li>
+<p>对于系数非零的每个自变量项，我们按字典排序的顺序将自变量写在一个项中。</p>
+</li>
+<li>
+<p>例如，我们永远不会写像 <code>“b*a*c”</code> 这样的项，只写 <code>“a*b*c”</code>。</p>
+</li>
+<li>
+<p>项的次数等于被乘的自变量的数目，并计算重复项。我们先写出答案的最大次数项，用字典顺序打破关系，此时忽略词的前导系数。</p>
+</li>
+<li>
+<p>例如，<code>"a*a*b*c"</code> 的次数为 4。</p>
+</li>
+<li>
+<p>项的前导系数直接放在左边，用星号将它与变量分隔开(如果存在的话)。前导系数 1 仍然要打印出来。</p>
+</li>
+<li>
+<p>格式良好的一个示例答案是 <code>["-2*a*a*a", "3*a*a*b", "3*b*b", "4*a", "5*c", "-6"]</code> 。</p>
+</li>
+<li>
+<p>系数为 <code>0</code> 的项（包括常数项）不包括在内。</p>
+</li>
+<li>
+<p>例如，<code>“0”</code> 的表达式输出为 <code>[]</code> 。</p>
+</li>
+</ul>
+<p><strong>注意：</strong>你可以假设给定的表达式均有效。所有中间结果都在区间 <code>[-2³¹, 2³¹- 1]</code> 内。</p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：expression = &quot;e + 8 - a + 5&quot;, evalvars = [&quot;e&quot;], evalints = [1]
+输出：[&quot;-1*a&quot;,&quot;14&quot;]
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：expression = &quot;e - 8 + temperature - pressure&quot;,
+evalvars = [&quot;e&quot;, &quot;temperature&quot;], evalints = [1, 12]
+输出：[&quot;-1*pressure&quot;,&quot;5&quot;]
+</code></pre>
+<p><strong>示例 3：</strong></p>
+<pre><code>输入：expression = &quot;(e + 8) * (e - 8)&quot;, evalvars = [], evalints = []
+输出：[&quot;1*e*e&quot;,&quot;-64&quot;]
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= expression.length &lt;= 250</code></p>
+</li>
+<li>
+<p><code>expression</code> 由小写英文字母，数字 <code>'+'</code>, <code>'-'</code>, <code>'*'</code>, <code>'('</code>, <code>')'</code>, <code>' '</code> 组成</p>
+</li>
+<li>
+<p><code>expression</code> 不包含任何前空格或后空格</p>
+</li>
+<li>
+<p><code>expression</code> 中的所有符号都用一个空格隔开</p>
+</li>
+<li>
+<p><code>0 &lt;= evalvars.length &lt;= 100</code></p>
+</li>
+<li>
+<p><code>1 &lt;= evalvars[i].length &lt;= 20</code></p>
+</li>
+<li>
+<p><code>evalvars[i]</code> 由小写英文字母组成</p>
+</li>
+<li>
+<p><code>evalints.length == evalvars.length</code></p>
+</li>
+<li>
+<p><code>-100 &lt;= evalints[i] &lt;= 100</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>基本计算器 IV</strong>。它被标记为「栈、递归、哈希表、数学」，难度为「困难」。</p>
+<p>第一层思考：需要频繁回答“这个值出现过吗/出现几次/上次在哪里”。哈希表把查询从线性比较降为期望常数时间，用空间换时间。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>哈希表</strong>。形式化建模如下：</p>
+<p>把值域 $U$ 映射到桶数组 $B[0..m-1]$：
+$$h:U\to\lbrace 0,\ldots,m-1\rbrace.$$
+理想均匀假设下，单次查找的期望代价为 $O(1+\alpha)$，其中 $\alpha=n/m$ 为装载因子。若用链地址法，桶内比较次数服从参数很小的分布。</p>
+<p><img alt="哈希表结构示意图" src="../assets/diagrams/hash.svg" /></p>
+<p><em>图：桶与链地址法：键经哈希进入桶，冲突串成链。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>选择键与值</li>
+<li>边扫描边插入/查询</li>
+<li>命中时更新答案</li>
+<li>处理重复键</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def basicCalculatorIV(self, expression: str, evalvars: list[str], evalints: list[int]) -&gt; list[str]:
+        import re
+        env = dict(zip(evalvars, evalints))
+        toks = re.findall(r'\d+|[a-z]+|[()+\-*]', expression)
+        pos = [0]
+        def peek():
+            return toks[pos[0]] if pos[0] &lt; len(toks) else None
+        def parse_expr():
+            poly = parse_term()
+            while peek() in ('+', '-'):
+                op = toks[pos[0]]; pos[0] += 1
+                rhs = parse_term()
+                poly = poly_add(poly, rhs) if op == '+' else poly_add(poly, neg(rhs))
+            return poly
+        def parse_term():
+            poly = parse_factor()
+            while peek() == '*':
+                pos[0] += 1
+                poly = poly_mul(poly, parse_factor())
+            return poly
+        def parse_factor():
+            t = toks[pos[0]]; pos[0] += 1
+            if t == '(':
+                p = parse_expr()
+                pos[0] += 1
+                return p
+            if t.lstrip('-').isdigit():
+                return {(): int(t)}
+            if t in env:
+                return {(): env[t]}
+            return {(t,): 1}
+        def neg(p):
+            return {k: -v for k, v in p.items()}
+        def poly_add(p, q):
+            r = dict(p)
+            for k, v in q.items():
+                r[k] = r.get(k, 0) + v
+                if r[k] == 0:
+                    del r[k]
+            return r
+        def poly_mul(p, q):
+            r = {}
+            for k1, v1 in p.items():
+                for k2, v2 in q.items():
+                    k = tuple(sorted(k1 + k2))
+                    r[k] = r.get(k, 0) + v1 * v2
+                    if r[k] == 0:
+                        del r[k]
+            return r
+        poly = parse_expr()
+        items = sorted(poly.items(), key=lambda kv: (-len(kv[0]), kv[0]))
+        out = []
+        for k, v in items:
+            if v == 0:
+                continue
+            if not k:
+                out.append(str(v))
+            else:
+                out.append(str(v) + '*' + '*'.join(k))
+        return out
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>7 处循环；首个循环在第 11 行：<code>while peek() in ('+', '-'):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>10 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 8 行 <code>return toks[pos[0]] if pos[0] &lt; len(toks) else None</code>；第 15 行 <code>return poly</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 哈希表 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>每个键经同一哈希函数落入唯一桶；插入与查询访问同一桶，故能找回全部同键记录。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：期望 O(n)，最坏 O(n²)（哈希退化时）</li>
+<li><strong>空间</strong>：O(n)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>键是否存在与键值为 0 的区分</li>
+<li>重复元素计数</li>
+<li>哈希冲突与最坏复杂度</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：基本计算器 IV&quot;] --&gt; B[&quot;抽象：哈希表&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>哈希表</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="769-max-chunks-to-make-sorted.html"><small>← 上一题</small><strong>769. 最多能完成排序的块</strong></a><a class="article-nav-link" href="771-jewels-and-stones.html"><small>下一题 →</small><strong>771. 宝石与石头</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

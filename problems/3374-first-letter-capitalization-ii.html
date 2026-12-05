@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3374. 首字母大写 II · LeetCode 全解档案</title>
+<meta name="description" content="3374. 首字母大写 II 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/3374-first-letter-capitalization-ii.html">
+<meta property="og:title" content="3374. 首字母大写 II">
+<meta property="og:description" content="3374. 首字母大写 II 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/3374-first-letter-capitalization-ii.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat14">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">数据库</span><span class="deep-badge">深读</span></div>
+<h1>3374. 首字母大写 II</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=数据库">数据库</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/first-letter-capitalization-ii/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：数据库　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/first-letter-capitalization-ii/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>表：<code>user_content</code></p>
+<pre><code>+--------------+---------+
+| Column Name | Type |
++--------------+---------+
+| content_id | int |
+| content_text | varchar |
++--------------+---------+
+content_id 是该表的唯一键。
+每一行包含一个唯一的 ID 以及对应的文本内容。
+</code></pre>
+<p><strong>单词</strong>是指不包含空格的极大非空字符序列。</p>
+<p>编写一个解决方案，按照以下规则对 <code>content_text</code> 列中的文本进行转换，并对每个单词应用这些规则：</p>
+<ul>
+<li>
+<p>如果单词以一个<strong>不是</strong>英文字母的字符开头，则保持整个单词<strong>不变</strong>。</p>
+</li>
+<li>
+<p>否则，如果单词由两个或更多非空的英文字母部分通过连字符 <code>-</code> 连接而成，则将<strong>每个部分的首字母</strong>转换为大写，并将<strong>每个部分的其余字母</strong>转换为小写。例如，<code>top-rated</code> 转换为 <code>Top-Rated</code>，<code>FR-ONT-end</code> 转换为 <code>Fr-Ont-End</code>。</p>
+</li>
+<li>
+<p>否则，将单词的<strong>首字母</strong>转换为大写，并将其余所有<strong>英文字母</strong>转换为小写。所有特殊字符保持不变。</p>
+</li>
+</ul>
+<p>所有其他<strong>格式</strong>和<strong>空格</strong>必须保持<strong>不变</strong>。</p>
+<p>返回<em>结果表，其中同时包含原始的<code>content_text</code>以及按照上述规则转换后的文本</em>。</p>
+<p>结果格式如下例所示。</p>
+<p><strong>示例：</strong></p>
+<p><strong>输入：</strong></p>
+<p>user_content 表：</p>
+<pre><code>+------------+---------------------------------+
+| content_id | content_text |
++------------+---------------------------------+
+| 1 | hello world of SQL |
+| 2 | the QUICK-brown fox |
+| 3 | modern-day DATA science |
+| 4 | web-based FRONT-end development |
++------------+---------------------------------+
+</code></pre>
+<p><strong>输出：</strong></p>
+<pre><code>+------------+---------------------------------+---------------------------------+
+| content_id | original_text | converted_text |
++------------+---------------------------------+---------------------------------+
+| 1 | hello world of SQL | Hello World Of Sql |
+| 2 | the QUICK-brown fox | The Quick-Brown Fox |
+| 3 | modern-day DATA science | Modern-Day Data Science |
+| 4 | web-based FRONT-end development | Web-Based Front-End Development |
++------------+---------------------------------+---------------------------------+
+</code></pre>
+<p><strong>解释：</strong></p>
+<ul>
+<li>
+<p>对于 content_id = 1：</p>
+</li>
+<li>
+<p>将每个单词的首字母大写，得到 "Hello World Of Sql"。</p>
+</li>
+<li>
+<p>对于 content_id = 2：</p>
+</li>
+<li>
+<p>带连字符的单词 "QUICK-brown" 转换为 "Quick-Brown"。</p>
+</li>
+<li>
+<p>其他单词按照普通的大小写转换规则处理。</p>
+</li>
+<li>
+<p>对于 content_id = 3：</p>
+</li>
+<li>
+<p>带连字符的单词 "modern-day" 转换为 "Modern-Day"。</p>
+</li>
+<li>
+<p>"DATA" 转换为 "Data"。</p>
+</li>
+<li>
+<p>对于 content_id = 4：</p>
+</li>
+<li>
+<p>"web-based" 转换为 "Web-Based"。</p>
+</li>
+<li>
+<p>"FRONT-end" 转换为 "Front-End"。</p>
+</li>
+</ul>
+<p><strong>提示：</strong></p>
+<ul>
+<li><code>content_text</code> 仅包含英文字母、空格以及字符 <code>\</code>、<code>@</code>、<code>-</code>、<code>/</code>、<code>^</code> 和 <code>,</code>。</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>首字母大写 II</strong>。它被标记为「数据库」，难度为「困难」。</p>
+<p>第一层思考：先把业务条件翻译成关系代数：选择（WHERE）、连接（JOIN）、分组（GROUP BY）、聚合（SUM/COUNT）。再用窗口函数处理组内顺序。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>数据库</strong>。形式化建模如下：</p>
+<p>把查询写成关系代数：选择 $\sigma$、投影 $\pi$、连接 $\bowtie$、分组聚合 $\gamma$。窗口函数在分区 $P$ 内按序 $O$ 编号：
+$$rank_i=1+#\lbrace j\in P: o_j\prec o_i\rbrace.$$
+它避免自连接，把组内排名降到一次排序。</p>
+<p><img alt="数据库结构示意图" src="../assets/diagrams/database.svg" /></p>
+<p><em>图：分组与窗口：同键行归约，窗口函数保留行。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>筛选行</li>
+<li>连接/分组</li>
+<li>窗口排名或聚合</li>
+<li>排序输出</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">import pandas as pd, re
+
+def capitalize_content(user_content: pd.DataFrame) -&gt; pd.DataFrame:
+    def tr(w):
+        if not w or not ('A'&lt;=w[0]&lt;='Z' or 'a'&lt;=w[0]&lt;='z'): return w
+        parts=w.split('-')
+        if len(parts)&gt;1 and all(p and all(('A'&lt;=c&lt;='Z' or 'a'&lt;=c&lt;='z') for c in p) for p in parts):
+            return '-'.join(p[0].upper()+p[1:].lower() for p in parts)
+        return w[0].upper() + ''.join(c.lower() if 'A'&lt;=c&lt;='Z' else c for c in w[1:])
+    r=user_content.copy()
+    r['converted_text']=r['content_text'].apply(lambda s:' '.join(tr(w) for w in s.split(' ')))
+    r=r.rename(columns={'content_text':'original_text'})
+    return r[['content_id','original_text','converted_text']]
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 3 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>4 处循环；首个循环在第 7 行：<code>if len(parts)&gt;1 and all(p and all(('A'&lt;=c&lt;='Z' or 'a'&lt;=c&lt;='z') for c in p) for p in parts)</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>3 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 5 行 <code>if not w or not ('A'&lt;=w[0]&lt;='Z' or 'a'&lt;=w[0]&lt;='z'): return w</code>；第 8 行 <code>return '-'.join(p[0].upper()+p[1:].lower() for p in parts)</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 数据库 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>GROUP BY 将同键行放入同一组，聚合函数对组内全部行归约；窗口函数不折叠行，只追加组内排名。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：取决于表规模、索引与连接方式；目标为一次扫描/一次分组</li>
+<li><strong>空间</strong>：结果集大小</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>NULL 与空串</li>
+<li>分组键的重复</li>
+<li>并列名次的处理</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：首字母大写 II&quot;] --&gt; B[&quot;抽象：数据库&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>数据库</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul>
+<h2 id="_12">十二、深读：从会写到写对</h2>
+<p>这道题适合作为 <strong>数据库</strong> 的迁移训练。深读要把 SQL 写成关系代数并检查执行顺序：FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY。窗口函数不折叠行，适合组内排名；GROUP BY 会折叠行，适合聚合。索引只改变访问路径，不改变语义。</p>
+<p>把当前解法拆成三层：</p>
+<ol>
+<li><strong>表示层</strong>：输入被压缩成什么状态？状态必须足够小，且能区分不同答案。</li>
+<li><strong>转移层</strong>：每一步只改变常数个状态；若一次改变太多，说明状态定义还不够抽象。</li>
+<li><strong>证明层</strong>：用「初始成立 → 转移保持 → 终止给出答案」三段式检查，而不是只靠样例。</li>
+</ol>
+<p>进一步追问：如果数据规模扩大十倍，当前最昂贵的操作是什么？能否用预处理、单调性、空间换时间或在线维护把它压掉？把答案写进代码注释，下一篇同类题就能直接复用这套骨架。</p></article>
+<nav class="article-nav"><a class="article-nav-link" href="3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii.html"><small>← 上一题</small><strong>3373. 连接两棵树后最大目标节点数目 II</strong></a><a class="article-nav-link" href="3375-minimum-operations-to-make-array-values-equal-to-k.html"><small>下一题 →</small><strong>3375. 使数组的值全部为 K 的最少操作次数</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

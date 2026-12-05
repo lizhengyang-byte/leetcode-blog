@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>195. 第十行 · LeetCode 全解档案</title>
+<meta name="description" content="195. 第十行 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/195-tenth-line.html">
+<meta property="og:title" content="195. 第十行">
+<meta property="og:description" content="195. 第十行 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/195-tenth-line.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat15">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 简单">简单</span><span class="chip cat">Shell</span></div>
+<h1>195. 第十行</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=Shell">Shell</a></div>
+<div class="meta-line">语言：Bash</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/tenth-line/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：简单　<strong>主题</strong>：Shell　<strong>代码</strong>：Bash　<a href="https://leetcode.cn/problems/tenth-line/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给定一个文本文件 <code>file.txt</code>，请只打印这个文件中的第十行。</p>
+<p><strong>示例:</strong></p>
+<p>假设 <code>file.txt</code> 有如下内容：</p>
+<pre><code>Line 1
+Line 2
+Line 3
+Line 4
+Line 5
+Line 6
+Line 7
+Line 8
+Line 9
+Line 10
+</code></pre>
+<p>你的脚本应当显示第十行：</p>
+<pre><code>Line 10
+</code></pre>
+<p><strong>说明:</strong></p>
+<ol>
+<li>
+<p>如果文件少于十行，你应当输出什么？</p>
+</li>
+<li>
+<p>至少有三种不同的解法，请尝试尽可能多的方法来解题。</p>
+</li>
+</ol>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>第十行</strong>。它被标记为「Shell」，难度为「简单」。</p>
+<p>第一层思考：把文本看成记录流：逐行读取、按字段切分、聚合计数，最后排序输出。管道让每一步只做一件小事。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>Shell</strong>。形式化建模如下：</p>
+<p>文本是记录序列 $R=(r_1,\ldots,r_n)$，每条记录由字段 $f_1,\ldots,f_k$ 组成。<code>awk</code> 的关联数组实现映射
+$$count: word\mapsto \mathbb{N},$$
+扫描为 $O(\sum |r_i|)$，排序为 $O(u\log u)$，$u$ 为不同词数。</p>
+<p><img alt="Shell结构示意图" src="../assets/diagrams/shell.svg" /></p>
+<p><em>图：流式处理：逐行读入、切分、累计、输出。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>逐行读入</li>
+<li>切分字段</li>
+<li>关联数组累计</li>
+<li>排序输出</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-bash">sed -n '10p' file.txt
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>没有显式循环，逻辑由常数次分支或库函数完成</td>
+</tr>
+<tr>
+<td>分支</td>
+<td>0 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>以输入容器和少量临时变量为主</td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 Shell 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>逐行扫描覆盖全部记录，关联数组累计每条记录的字段；排序只改变输出顺序，不改变计数。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(输入行数 × 每行字段数) + 排序开销</li>
+<li><strong>空间</strong>：流式处理，通常 O(1) 额外空间</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>空行与连续空白</li>
+<li>字段分隔符</li>
+<li>排序稳定性</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：第十行&quot;] --&gt; B[&quot;抽象：Shell&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>Shell</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="194-transpose-file.html"><small>← 上一题</small><strong>194. 转置文件</strong></a><a class="article-nav-link" href="196-delete-duplicate-emails.html"><small>下一题 →</small><strong>196. 删除重复的电子邮箱</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

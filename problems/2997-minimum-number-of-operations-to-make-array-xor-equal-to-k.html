@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2997. 使数组异或和等于 K 的最少操作次数 · LeetCode 全解档案</title>
+<meta name="description" content="2997. 使数组异或和等于 K 的最少操作次数 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k.html">
+<meta property="og:title" content="2997. 使数组异或和等于 K 的最少操作次数">
+<meta property="og:description" content="2997. 使数组异或和等于 K 的最少操作次数 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat10">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">数学</span></div>
+<h1>2997. 使数组异或和等于 K 的最少操作次数</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=位运算">位运算</a><a class="chip" href="../index.html?tag=数组">数组</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/minimum-number-of-operations-to-make-array-xor-equal-to-k/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：位运算 · 数组　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/minimum-number-of-operations-to-make-array-xor-equal-to-k/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个下标从 <strong>0</strong> 开始的整数数组 <code>nums</code> 和一个正整数 <code>k</code> 。</p>
+<p>你可以对数组执行以下操作 <strong>任意次</strong> ：</p>
+<ul>
+<li>选择数组里的 <strong>任意</strong> 一个元素，并将它的 <strong>二进制</strong> 表示 <strong>翻转</strong> 一个数位，翻转数位表示将 <code>0</code> 变成 <code>1</code> 或者将 <code>1</code> 变成 <code>0</code> 。</li>
+</ul>
+<p>你的目标是让数组里 <strong>所有</strong> 元素的按位异或和得到 <code>k</code> ，请你返回达成这一目标的 <strong>最少</strong>操作次数。</p>
+<p><strong>注意</strong>，你也可以将一个数的前导 0 翻转。比方说，数字 <code>(101)&lt;sub&gt;2&lt;/sub&gt;</code> 翻转第四个数位，得到 <code>(1101)&lt;sub&gt;2&lt;/sub&gt;</code> 。</p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：nums = [2,1,3,4], k = 1
+输出：2
+解释：我们可以执行以下操作：
+- 选择下标为 2 的元素，也就是 3 == (011)2 ，我们翻转第一个数位得到 (010)2 == 2 。数组变为 [2,1,2,4] 。
+- 选择下标为 0 的元素，也就是 2 == (010)2 ，我们翻转第三个数位得到 (110)2 == 6 。数组变为 [6,1,2,4] 。
+最终数组的所有元素异或和为 (6 XOR 1 XOR 2 XOR 4) == 1 == k 。
+无法用少于 2 次操作得到异或和等于 k 。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：nums = [2,0,2,0], k = 0
+输出：0
+解释：数组所有元素的异或和为 (2 XOR 0 XOR 2 XOR 0) == 0 == k 。所以不需要进行任何操作。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= nums.length &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>0 &lt;= nums[i] &lt;= 10⁶</code></p>
+</li>
+<li>
+<p><code>0 &lt;= k &lt;= 10⁶</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>使数组异或和等于 K 的最少操作次数</strong>。它被标记为「位运算、数组」，难度为「中等」。</p>
+<p>第一层思考：先寻找不变量与封闭形式：模运算、最大公约数、组合计数或奇偶性往往能把模拟降为公式。计算时注意溢出、取模与边界。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>数学</strong>。形式化建模如下：</p>
+<p>若运算在模 $m$ 下进行，则利用同余关系
+$$a\equiv b\pmod m\ \Rightarrow\ f(a)\equiv f(b)\pmod m.$$
+快速幂把 $a^n$ 拆成二进制乘积，递归式 $a^n=(a^{n/2})^2$（偶）或 $a(a^{(n-1)/2})^2$（奇），深度 $O(\log n)$。</p>
+<p><img alt="数学结构示意图" src="../assets/diagrams/math.svg" /></p>
+<p><em>图：公式化：同余、最大公约数与快速幂。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>化为公式或同余式</li>
+<li>预处理必要数表</li>
+<li>按公式计算</li>
+<li>处理溢出与边界</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def minOperations(self, nums, k):
+        x=0
+        for v in nums: x^=v
+        return bin(x^k).count('1')
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>1 处循环；首个循环在第 4 行：<code>for v in nums: x^=v</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>0 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>以输入容器和少量临时变量为主</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 5 行 <code>return bin(x^k).count('1')</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 数学 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>按定义展开或对指数/规模归纳；模运算保持同余，快速幂每轮规模减半，故结果与复杂度均成立。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(log n)（快速幂/欧几里得）或 O(n)（线性筛/组合递推）</li>
+<li><strong>空间</strong>：O(1) 或 O(n)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>整数溢出</li>
+<li>负数取模</li>
+<li>0 与 1 的边界</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：使数组异或和等于 K 的最少操作次数&quot;] --&gt; B[&quot;抽象：数学&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>数学</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="2996-smallest-missing-integer-greater-than-sequential-prefix-sum.html"><small>← 上一题</small><strong>2996. 大于等于顺序前缀和的最小缺失整数</strong></a><a class="article-nav-link" href="2998-minimum-number-of-operations-to-make-x-and-y-equal.html"><small>下一题 →</small><strong>2998. 使 X 和 Y 相等的最少操作次数</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

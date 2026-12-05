@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LCP 49. 环形闯关游戏 · LeetCode 全解档案</title>
+<meta name="description" content="LCP 49. 环形闯关游戏 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/LCP49-K8GULz.html">
+<meta property="og:title" content="LCP 49. 环形闯关游戏">
+<meta property="og:description" content="LCP 49. 环形闯关游戏 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/LCP49-K8GULz.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat02">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">图论</span></div>
+<h1>LCP 49. 环形闯关游戏</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=位运算">位运算</a><a class="chip" href="../index.html?tag=并查集">并查集</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=堆">堆</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/K8GULz/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：位运算 · 并查集 · 数组 · 堆　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/K8GULz/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>「力扣挑战赛」中有一个由 <code>N</code> 个关卡组成的<strong>环形</strong>闯关游戏，关卡编号为 <code>0</code>~<code>N-1</code>，编号 <code>0</code> 的关卡和编号 <code>N-1</code> 的关卡相邻。每个关卡均有积分要求，<code>challenge[i]</code> 表示挑战编号 <code>i</code> 的关卡最少需要拥有的积分。
+<img alt="图片.png" src="https://pic.leetcode.cn/1630392170-ucncVS-%E5%9B%BE%E7%89%87.png" width="240px" /></p>
+<p>小扣想要挑战关卡，闯关具体规则如下：</p>
+<ul>
+<li>初始小扣可以指定其中一个关卡为「开启」状态，其余关卡将处于「未开启」状态。</li>
+<li>小扣可以挑战处于「开启」状态且<strong>满足最少积分要求</strong>的关卡，若小扣挑战该关卡前积分为 <code>score</code>，挑战结束后，积分将增长为 <code>score|challenge[i]</code>（即位运算中的 <code>"OR"</code> 运算）</li>
+<li>在挑战某个关卡后，该关卡两侧相邻的关卡将会开启（若之前未开启）</li>
+</ul>
+<p>请帮助小扣进行计算，初始最少需要多少积分，可以挑战 <strong>环形闯关游戏</strong> 的所有关卡。</p>
+<p><strong>示例1：</strong></p>
+<blockquote>
+<p>输入：<code>challenge = [5,4,6,2,7]</code></p>
+<p>输出：<code>4</code></p>
+<p>解释： 初始选择编号 3 的关卡开启，积分为 4
+挑战编号 3 的关卡，积分变为 $4 | 2 = 6$，开启 2、4 处的关卡
+挑战编号 2 的关卡，积分变为 $6 | 6 = 6$，开启 1 处的关卡
+挑战编号 1 的关卡，积分变为 $6 | 4 = 6$，开启 0 处的关卡
+挑战编号 0 的关卡，积分变为 $6 | 5 = 7$
+挑战编号 4 的关卡，顺利完成全部的关卡</p>
+</blockquote>
+<p><strong>示例2：</strong></p>
+<blockquote>
+<p>输入：<code>challenge = [12,7,11,3,9]</code></p>
+<p>输出：<code>8</code></p>
+<p>解释： 初始选择编号 3 的关卡开启，积分为 8
+挑战编号 3 的关卡，积分变为 $8 | 3 = 11$，开启 2、4 处的关卡
+挑战编号 2 的关卡，积分变为 $11 | 11 = 11$，开启 1 处的关卡
+挑战编号 4 的关卡，积分变为 $11 | 9 = 11$，开启 0 处的关卡
+挑战编号 1 的关卡，积分变为 $11 | 7 = 15$
+挑战编号 0 的关卡，顺利完成全部的关卡</p>
+</blockquote>
+<p><strong>示例3：</strong></p>
+<blockquote>
+<p>输入：<code>challenge = [1,1,1]</code></p>
+<p>输出：<code>1</code></p>
+</blockquote>
+<p><strong>提示：</strong> 
+- <code>1 &lt;= challenge.length &lt;= 5*10^4</code>
+- <code>1 &lt;= challenge[i] &lt;= 10^14</code></p>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>环形闯关游戏</strong>。它被标记为「位运算、并查集、数组、堆」，难度为「困难」。</p>
+<p>第一层思考：把元素间关系写成边，问题就从“枚举组合”转为“在图上传播信息”。先确认是有向/无向、带权/无权，再选择遍历、最短路或连通性工具。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>图论</strong>。形式化建模如下：</p>
+<p>图 $G=(V,E)$，边权 $w:E\to\mathbb{R}$。BFS 按层扩展，满足
+$$dist[v]=dist[u]+1,\quad (u,v)\in E,$$
+得到无权图最短路；带权非负边使用 Dijkstra 的松弛
+$$dist[v]=\min(dist[v],dist[u]+w(u,v)).$$
+连通分量则等价于顶点集上的等价关系。</p>
+<p><img alt="图论结构示意图" src="../assets/diagrams/graph.svg" /></p>
+<p><em>图：图模型：顶点是对象，边是关系或代价。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>建图并确定边权</li>
+<li>选择 BFS/DFS/最短路</li>
+<li>维护距离或访问标记</li>
+<li>汇总连通块或目标点</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">from typing import List
+class Solution:
+    def ringGame(self, challenge: List[int]) -&gt; int:
+        def check(m):
+            i=n
+            while i&lt;n+n:
+                if challenge[i]&gt;m:
+                    i+=1;continue
+                s,l,r=m|score_left[i]|score_right[i],idx_left[i],idx_right[i]
+                while True:
+                    if r-l&gt;n:return True
+                    if challenge[l]&lt;=s:
+                        s|=score_left[l];l=idx_left[l]
+                    if challenge[r]&lt;=s:
+                        s|=score_right[r];r=idx_right[r]
+                    else:break
+                i=r
+            return False
+        n=len(challenge);challenge=challenge*3;n3=n*3
+        score_left=[0]*n3;idx_left=[0]*n3
+        for i in range(n3):
+            score_left[i]=challenge[i];j=i-1
+            while j&gt;=0 and challenge[j]&lt;=score_left[i]:
+                score_left[i]|=score_left[j];j=idx_left[j]
+            idx_left[i]=j
+        score_right=[0]*n3;idx_right=[0]*n3
+        for i in range(n3-1,-1,-1):
+            score_right[i]=challenge[i];j=i+1
+            while j&lt;n3 and challenge[j]&lt;=score_right[i]:
+                score_right[i]|=score_right[j];j=idx_right[j]
+            idx_right[i]=j
+        bit=1&lt;&lt;(max(challenge).bit_length()-1)
+        res=bit
+        while bit:
+            bit&gt;&gt;=1
+            if not check(res|(bit-1)):res|=bit
+        return res
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 2 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>7 处循环；首个循环在第 6 行：<code>while i&lt;n+n:</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>6 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>以输入容器和少量临时变量为主</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 11 行 <code>if r-l&gt;n:return True</code>；第 18 行 <code>return False</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 图论 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>BFS 按距离分层，首次到达即最短；Dijkstra 每次取出当前最小未确定点，非负边保证其距离不再被改进。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(|V| + |E|)（BFS/DFS）或 O(|E| log |V|)（最短路）</li>
+<li><strong>空间</strong>：O(|V| + |E|)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>重边与自环</li>
+<li>节点编号 0/1 基准</li>
+<li>非连通图</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：环形闯关游戏&quot;] --&gt; B[&quot;抽象：图论&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>图论</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="LCP48-fsa7oZ.html"><small>← 上一题</small><strong>LCP 48. 无限棋局</strong></a><a class="article-nav-link" href="LCP50-WHnhjV.html"><small>下一题 →</small><strong>LCP 50. 宝石补给</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>面试题 02.05. 链表求和 · LeetCode 全解档案</title>
+<meta name="description" content="面试题 02.05. 链表求和 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/面试题02.05-sum-lists-lcci.html">
+<meta property="og:title" content="面试题 02.05. 链表求和">
+<meta property="og:description" content="面试题 02.05. 链表求和 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/面试题02.05-sum-lists-lcci.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat10">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">数学</span></div>
+<h1>面试题 02.05. 链表求和</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=递归">递归</a><a class="chip" href="../index.html?tag=链表">链表</a><a class="chip" href="../index.html?tag=数学">数学</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/sum-lists-lcci/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：递归 · 链表 · 数学　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/sum-lists-lcci/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给定两个用链表表示的整数，每个节点包含一个数位。</p>
+<p>这些数位是反向存放的，也就是个位排在链表首部。</p>
+<p>编写函数对这两个整数求和，并用链表形式返回结果。</p>
+<p><strong>示例：</strong></p>
+<pre><code>输入：(7 -&gt; 1 -&gt; 6) + (5 -&gt; 9 -&gt; 2)，即617 + 295
+输出：2 -&gt; 1 -&gt; 9，即912
+</code></pre>
+<p><strong>进阶：</strong>思考一下，假设这些数位是正向存放的，又该如何解决呢?</p>
+<p><strong>示例：</strong></p>
+<pre><code>输入：(6 -&gt; 1 -&gt; 7) + (2 -&gt; 9 -&gt; 5)，即617 + 295
+输出：9 -&gt; 1 -&gt; 2，即912
+</code></pre>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>链表求和</strong>。它被标记为「递归、链表、数学」，难度为「中等」。</p>
+<p>第一层思考：先寻找不变量与封闭形式：模运算、最大公约数、组合计数或奇偶性往往能把模拟降为公式。计算时注意溢出、取模与边界。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>数学</strong>。形式化建模如下：</p>
+<p>若运算在模 $m$ 下进行，则利用同余关系
+$$a\equiv b\pmod m\ \Rightarrow\ f(a)\equiv f(b)\pmod m.$$
+快速幂把 $a^n$ 拆成二进制乘积，递归式 $a^n=(a^{n/2})^2$（偶）或 $a(a^{(n-1)/2})^2$（奇），深度 $O(\log n)$。</p>
+<p><img alt="数学结构示意图" src="../assets/diagrams/math.svg" /></p>
+<p><em>图：公式化：同余、最大公约数与快速幂。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>化为公式或同余式</li>
+<li>预处理必要数表</li>
+<li>按公式计算</li>
+<li>处理溢出与边界</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3"># Definition for singly-linked list.
+# class ListNode:
+#     def __init__(self, val=0, next=None):
+#         self.val = val
+#         self.next = next
+class Solution:
+    def addTwoNumbers(self, l1: Optional[ListNode], l2: Optional[ListNode]) -&gt; Optional[ListNode]:
+        dummy = ListNode(0)
+        cur = dummy
+        carry = 0
+        while l1 or l2 or carry:
+            v1 = l1.val if l1 else 0
+            v2 = l2.val if l2 else 0
+            s = v1 + v2 + carry
+            carry = s // 10
+            cur.next = ListNode(s % 10)
+            cur = cur.next
+            l1 = l1.next if l1 else None
+            l2 = l2.next if l2 else None
+        return dummy.next
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 2 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>2 处循环；首个循环在第 1 行：<code># Definition for singly-linked list.</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>4 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>以输入容器和少量临时变量为主</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 20 行 <code>return dummy.next</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 数学 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>按定义展开或对指数/规模归纳；模运算保持同余，快速幂每轮规模减半，故结果与复杂度均成立。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(log n)（快速幂/欧几里得）或 O(n)（线性筛/组合递推）</li>
+<li><strong>空间</strong>：O(1) 或 O(n)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>整数溢出</li>
+<li>负数取模</li>
+<li>0 与 1 的边界</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：链表求和&quot;] --&gt; B[&quot;抽象：数学&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>数学</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="面试题02.04-partition-list-lcci.html"><small>← 上一题</small><strong>面试题 02.04. 分割链表</strong></a><a class="article-nav-link" href="面试题02.06-palindrome-linked-list-lcci.html"><small>下一题 →</small><strong>面试题 02.06. 回文链表</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

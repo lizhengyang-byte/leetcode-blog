@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1321. 餐馆营业额变化增长 · LeetCode 全解档案</title>
+<meta name="description" content="1321. 餐馆营业额变化增长 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/1321-restaurant-growth.html">
+<meta property="og:title" content="1321. 餐馆营业额变化增长">
+<meta property="og:description" content="1321. 餐馆营业额变化增长 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/1321-restaurant-growth.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat14">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">数据库</span></div>
+<h1>1321. 餐馆营业额变化增长</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=数据库">数据库</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/restaurant-growth/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：数据库　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/restaurant-growth/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>表: <code>Customer</code></p>
+<pre><code>+---------------+---------+
+| Column Name | Type |
++---------------+---------+
+| customer_id | int |
+| name | varchar |
+| visited_on | date |
+| amount | int |
++---------------+---------+
+在 SQL 中，(customer_id, visited_on) 是该表的主键。
+该表包含一家餐馆的顾客交易数据。
+visited_on 表示 (customer_id) 的顾客在 visited_on 那天访问了餐馆。
+amount 是一个顾客某一天的消费总额。
+</code></pre>
+<p>你是餐馆的老板，现在你想分析一下可能的营业额变化增长（每天至少有一位顾客）。</p>
+<p>计算以 7 天（某日期 + 该日期前的 6 天）为一个时间段的顾客消费平均值。<code>average_amount</code> 要 <strong>保留两位小数。</strong></p>
+<p>结果按 <code>visited_on</code> <strong>升序排序</strong>。</p>
+<p>返回结果格式的例子如下。</p>
+<p><strong>示例 1:</strong></p>
+<pre><code>输入：
+Customer 表:
++-------------+--------------+--------------+-------------+
+| customer_id | name | visited_on | amount |
++-------------+--------------+--------------+-------------+
+| 1 | Jhon | 2019-01-01 | 100 |
+| 2 | Daniel | 2019-01-02 | 110 |
+| 3 | Jade | 2019-01-03 | 120 |
+| 4 | Khaled | 2019-01-04 | 130 |
+| 5 | Winston | 2019-01-05 | 110 | 
+| 6 | Elvis | 2019-01-06 | 140 | 
+| 7 | Anna | 2019-01-07 | 150 |
+| 8 | Maria | 2019-01-08 | 80 |
+| 9 | Jaze | 2019-01-09 | 110 | 
+| 1 | Jhon | 2019-01-10 | 130 | 
+| 3 | Jade | 2019-01-10 | 150 | 
++-------------+--------------+--------------+-------------+
+输出：
++--------------+--------------+----------------+
+| visited_on | amount | average_amount |
++--------------+--------------+----------------+
+| 2019-01-07 | 860 | 122.86 |
+| 2019-01-08 | 840 | 120 |
+| 2019-01-09 | 840 | 120 |
+| 2019-01-10 | 1000 | 142.86 |
++--------------+--------------+----------------+
+解释：
+第一个七天消费平均值从 2019-01-01 到 2019-01-07 是restaurant-growth/restaurant-growth/ (100 + 110 + 120 + 130 + 110 + 140 + 150)/7 = 122.86
+第二个七天消费平均值从 2019-01-02 到 2019-01-08 是 (110 + 120 + 130 + 110 + 140 + 150 + 80)/7 = 120
+第三个七天消费平均值从 2019-01-03 到 2019-01-09 是 (120 + 130 + 110 + 140 + 150 + 80 + 110)/7 = 120
+第四个七天消费平均值从 2019-01-04 到 2019-01-10 是 (130 + 110 + 140 + 150 + 80 + 110 + 130 + 150)/7 = 142.86
+</code></pre>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>餐馆营业额变化增长</strong>。它被标记为「数据库」，难度为「中等」。</p>
+<p>第一层思考：先把业务条件翻译成关系代数：选择（WHERE）、连接（JOIN）、分组（GROUP BY）、聚合（SUM/COUNT）。再用窗口函数处理组内顺序。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>数据库</strong>。形式化建模如下：</p>
+<p>把查询写成关系代数：选择 $\sigma$、投影 $\pi$、连接 $\bowtie$、分组聚合 $\gamma$。窗口函数在分区 $P$ 内按序 $O$ 编号：
+$$rank_i=1+#\lbrace j\in P: o_j\prec o_i\rbrace.$$
+它避免自连接，把组内排名降到一次排序。</p>
+<p><img alt="数据库结构示意图" src="../assets/diagrams/database.svg" /></p>
+<p><em>图：分组与窗口：同键行归约，窗口函数保留行。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>筛选行</li>
+<li>连接/分组</li>
+<li>窗口排名或聚合</li>
+<li>排序输出</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">import pandas as pd
+
+def restaurant_growth(customer: pd.DataFrame) -&gt; pd.DataFrame:
+    d = customer.copy()
+    d['visited_on'] = pd.to_datetime(d['visited_on'])
+    g = d.groupby('visited_on', as_index=False)['amount'].sum().sort_values('visited_on')
+    g['amount'] = g['amount'].rolling(7, min_periods=7).sum()
+    g['average_amount'] = (g['amount']/7).round(2)
+    return g.dropna(subset=['amount'])[['visited_on','amount','average_amount']].reset_index(drop=True)
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 3 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>没有显式循环，逻辑由常数次分支或库函数完成</td>
+</tr>
+<tr>
+<td>分支</td>
+<td>0 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>以输入容器和少量临时变量为主</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 9 行 <code>return g.dropna(subset=['amount'])[['visited_on','amount','avera</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 数据库 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>GROUP BY 将同键行放入同一组，聚合函数对组内全部行归约；窗口函数不折叠行，只追加组内排名。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：取决于表规模、索引与连接方式；目标为一次扫描/一次分组</li>
+<li><strong>空间</strong>：结果集大小</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>NULL 与空串</li>
+<li>分组键的重复</li>
+<li>并列名次的处理</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：餐馆营业额变化增长&quot;] --&gt; B[&quot;抽象：数据库&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>数据库</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="1320-minimum-distance-to-type-a-word-using-two-fingers.html"><small>← 上一题</small><strong>1320. 二指输入的的最小距离</strong></a><a class="article-nav-link" href="1323-maximum-69-number.html"><small>下一题 →</small><strong>1323. 6 和 9 组成的最大数字</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

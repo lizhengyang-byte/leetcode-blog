@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3562. 折扣价交易股票的最大利润 · LeetCode 全解档案</title>
+<meta name="description" content="3562. 折扣价交易股票的最大利润 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/3562-maximum-profit-from-trading-stocks-with-discounts.html">
+<meta property="og:title" content="3562. 折扣价交易股票的最大利润">
+<meta property="og:description" content="3562. 折扣价交易股票的最大利润 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/3562-maximum-profit-from-trading-stocks-with-discounts.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat01">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">动态规划</span></div>
+<h1>3562. 折扣价交易股票的最大利润</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=树">树</a><a class="chip" href="../index.html?tag=深度优先搜索">深度优先搜索</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=动态规划">动态规划</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/maximum-profit-from-trading-stocks-with-discounts/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：树 · 深度优先搜索 · 数组 · 动态规划　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/maximum-profit-from-trading-stocks-with-discounts/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个整数 <code>n</code>，表示公司中员工的数量。每位员工都分配了一个从 1 到 <code>n</code> 的唯一 ID ，其中员工 1 是 CEO，是每一个员工的直接或间接上司。另给你两个下标从<strong>1</strong>开始的整数数组 <code>present</code> 和 <code>future</code>，两个数组的长度均为 <code>n</code>，具体定义如下：</p>
+<ul>
+<li>
+<p><code>present[i]</code> 表示第 <code>i</code> 位员工今天可以购买股票的 <strong>当前价格</strong>。</p>
+</li>
+<li>
+<p><code>future[i]</code> 表示第 <code>i</code> 位员工明天可以卖出股票的 <strong>预期价格</strong>。</p>
+</li>
+</ul>
+<p>公司的层级关系由二维整数数组 <code>hierarchy</code> 表示，其中 <code>hierarchy[i] = [u&lt;sub&gt;i&lt;/sub&gt;, v&lt;sub&gt;i&lt;/sub&gt;]</code> 表示员工 <code>u&lt;sub&gt;i&lt;/sub&gt;</code> 是员工 <code>v&lt;sub&gt;i&lt;/sub&gt;</code> 的直属上司。</p>
+<p>此外，再给你一个整数 <code>budget</code>，表示可用于投资的总预算。</p>
+<p>公司有一项折扣政策：如果某位员工的直属上司购买了公司的股票，那么该员工可以以 <strong>半价</strong>购买股票（即 <code>floor(present[v] / 2)</code>）。</p>
+<p>请返回在不超过给定预算的情况下可以获得的 <strong>最大利润</strong>。</p>
+<p><strong>注意：</strong></p>
+<ul>
+<li>
+<p>每只股票最多只能购买一次。</p>
+</li>
+<li>
+<p>不能使用股票未来的收益来增加投资预算，购买只能依赖于 <code>budget</code>。</p>
+</li>
+</ul>
+<p><strong>示例 1：</strong></p>
+<p><strong>输入：</strong> n = 2, present = [1,2], future = [4,3], hierarchy = [[1,2]], budget = 3</p>
+<p><strong>输出：</strong> 5</p>
+<p><strong>解释：</strong></p>
+<p><img alt="题面示意图" src="https://pic.leetcode.cn/1748074339-Jgupjx-screenshot-2025-04-10-at-053641.png" /></p>
+<ul>
+<li>
+<p>员工 1 以价格 1 购买股票，获得利润 <code>4 - 1 = 3</code>。</p>
+</li>
+<li>
+<p>由于员工 1 是员工 2 的直属上司，员工 2 可以以折扣价 <code>floor(2 / 2) = 1</code> 购买股票。</p>
+</li>
+<li>
+<p>员工 2 以价格 1 购买股票，获得利润 <code>3 - 1 = 2</code>。</p>
+</li>
+<li>
+<p>总购买成本为 <code>1 + 1 = 2 &lt;= budget</code>，因此最大总利润为 <code>3 + 2 = 5</code>。</p>
+</li>
+</ul>
+<p><strong>示例 2：</strong></p>
+<p><strong>输入：</strong> n = 2, present = [3,4], future = [5,8], hierarchy = [[1,2]], budget = 4</p>
+<p><strong>输出：</strong> 4</p>
+<p><strong>解释：</strong></p>
+<p><img alt="题面示意图" src="https://pic.leetcode.cn/1748074339-Jgupjx-screenshot-2025-04-10-at-053641.png" /></p>
+<ul>
+<li>
+<p>员工 2 以价格 4 购买股票，获得利润 <code>8 - 4 = 4</code>。</p>
+</li>
+<li>
+<p>由于两位员工无法同时购买，最大利润为 4。</p>
+</li>
+</ul>
+<p><strong>示例 3：</strong></p>
+<p><strong>输入：</strong> n = 3, present = [4,6,8], future = [7,9,11], hierarchy = [[1,2],[1,3]], budget = 10</p>
+<p><strong>输出：</strong> 10</p>
+<p><strong>解释：</strong></p>
+<p><img alt="题面示意图" src="https://pic.leetcode.cn/1748074339-BkQeTc-image.png" /></p>
+<ul>
+<li>
+<p>员工 1 以价格 4 购买股票，获得利润 <code>7 - 4 = 3</code>。</p>
+</li>
+<li>
+<p>员工 3 可获得折扣价 <code>floor(8 / 2) = 4</code>，获得利润 <code>11 - 4 = 7</code>。</p>
+</li>
+<li>
+<p>员工 1 和员工 3 的总购买成本为 <code>4 + 4 = 8 &lt;= budget</code>，因此最大总利润为 <code>3 + 7 = 10</code>。</p>
+</li>
+</ul>
+<p><strong>示例 4：</strong></p>
+<p><strong>输入：</strong> n = 3, present = [5,2,3], future = [8,5,6], hierarchy = [[1,2],[2,3]], budget = 7</p>
+<p><strong>输出：</strong> 12</p>
+<p><strong>解释：</strong></p>
+<p><img alt="题面示意图" src="https://pic.leetcode.cn/1748074339-XmAKtD-screenshot-2025-04-10-at-054114.png" /></p>
+<ul>
+<li>
+<p>员工 1 以价格 5 购买股票，获得利润 <code>8 - 5 = 3</code>。</p>
+</li>
+<li>
+<p>员工 2 可获得折扣价 <code>floor(2 / 2) = 1</code>，获得利润 <code>5 - 1 = 4</code>。</p>
+</li>
+<li>
+<p>员工 3 可获得折扣价 <code>floor(3 / 2) = 1</code>，获得利润 <code>6 - 1 = 5</code>。</p>
+</li>
+<li>
+<p>总成本为 <code>5 + 1 + 1 = 7 &lt;= budget</code>，因此最大总利润为 <code>3 + 4 + 5 = 12</code>。</p>
+</li>
+</ul>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= n &lt;= 160</code></p>
+</li>
+<li>
+<p><code>present.length, future.length == n</code></p>
+</li>
+<li>
+<p><code>1 &lt;= present[i], future[i] &lt;= 50</code></p>
+</li>
+<li>
+<p><code>hierarchy.length == n - 1</code></p>
+</li>
+<li>
+<p><code>hierarchy[i] == [u&lt;sub&gt;i&lt;/sub&gt;, v&lt;sub&gt;i&lt;/sub&gt;]</code></p>
+</li>
+<li>
+<p><code>1 &lt;= u&lt;sub&gt;i&lt;/sub&gt;, v&lt;sub&gt;i&lt;/sub&gt;&lt;= n</code></p>
+</li>
+<li>
+<p><code>u&lt;sub&gt;i&lt;/sub&gt;!= v&lt;sub&gt;i&lt;/sub&gt;</code></p>
+</li>
+<li>
+<p><code>1 &lt;= budget &lt;= 160</code></p>
+</li>
+<li>
+<p>没有重复的边。</p>
+</li>
+<li>
+<p>员工 1 是所有员工的直接或间接上司。</p>
+</li>
+<li>
+<p>输入的图 <code>hierarchy</code> 保证 <strong>无环</strong>。</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>折扣价交易股票的最大利润</strong>。它被标记为「树、深度优先搜索、数组、动态规划」，难度为「困难」。</p>
+<p>第一层思考：把“求一个最优值/方案数”转成“求一组状态的值”。先确定最后一步从哪里来，再倒推状态转移；用表格保存重叠子问题的答案，避免重复搜索。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>动态规划</strong>。形式化建模如下：</p>
+<p>设状态集合为 $S$，$dp[s]$ 表示到达状态 $s$ 的最优值或方案数。转移写作
+$$dp[s]=\operatorname*{opt}_{t\in \operatorname{pre}(s)}\lbrace dp[t]\oplus w(t,s)\rbrace,$$
+其中 $\operatorname{pre}(s)$ 是前驱集合，$\oplus$ 依题意取加、取最小或计数相加。初始状态满足 $dp[s_0]=base$，最终答案是目标状态的值。</p>
+<p><img alt="动态规划结构示意图" src="../assets/diagrams/dp.svg" /></p>
+<p><em>图：状态依赖图：先算前驱，再算当前状态。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>定义状态与答案的对应关系</li>
+<li>写出转移方程和初值</li>
+<li>按依赖顺序递推</li>
+<li>从目标状态取答案</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def maxProfit(self, n: int, present: List[int], future: List[int], hierarchy: List[List[int]], budget: int) -&gt; int:
+        ch = [[] for _ in range(n + 1)]
+        for u, v in hierarchy:
+            ch[u].append(v)
+        NEG = -10**18
+        order = []
+        st = [1]
+        while st:
+            u = st.pop(); order.append(u)
+            for v in ch[u]: st.append(v)
+        dp0 = [None] * (n + 1)
+        dp1 = [None] * (n + 1)
+        for u in reversed(order):
+            m0 = [0] + [NEG] * budget
+            m1 = [0] + [NEG] * budget
+            for v in ch[u]:
+                a0 = dp0[v]; a1 = dp1[v]
+                new0 = [NEG] * (budget + 1)
+                new1 = [NEG] * (budget + 1)
+                for b in range(budget + 1):
+                    if m0[b] &gt; NEG:
+                        for c in range(budget - b + 1):
+                            if a0[c] &gt; NEG and m0[b] + a0[c] &gt; new0[b+c]:
+                                new0[b+c] = m0[b] + a0[c]
+                    if m1[b] &gt; NEG:
+                        for c in range(budget - b + 1):
+                            if a1[c] &gt; NEG and m1[b] + a1[c] &gt; new1[b+c]:
+                                new1[b+c] = m1[b] + a1[c]
+                m0 = new0; m1 = new1
+            p0 = present[u-1]; p1 = p0 // 2
+            f = future[u-1]
+            prof0 = f - p0; prof1 = f - p1
+            d0 = m0[:]
+            d1 = m0[:]
+            for b in range(budget + 1):
+                if b &gt;= p0 and m1[b-p0] &gt; NEG:
+                    d0[b] = max(d0[b], m1[b-p0] + prof0)
+                if b &gt;= p1 and m1[b-p1] &gt; NEG:
+                    d1[b] = max(d1[b], m1[b-p1] + prof1)
+            dp0[u] = d0; dp1[u] = d1
+        return max(dp0[1])
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>10 处循环；首个循环在第 3 行：<code>ch = [[] for _ in range(n + 1)]</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>6 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>数组/表结构承载状态</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 42 行 <code>return max(dp0[1])</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 动态规划 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>归纳假设：所有前驱状态的最优值已正确。转移枚举了到达当前状态的最后一步，故不漏解；取最优或计数相加保持最优性/计数完备性。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(状态数 × 单状态转移数)，常见为 O(n)、O(n²) 或 O(n·W)</li>
+<li><strong>空间</strong>：O(状态数)，可用滚动数组压缩</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>初始化是否覆盖空状态/长度为 1 的状态</li>
+<li>转移顺序是否保证前驱先算</li>
+<li>答案取最大值还是计数相加</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：折扣价交易股票的最大利润&quot;] --&gt; B[&quot;抽象：动态规划&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>动态规划</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="3561-resulting-string-after-adjacent-removals.html"><small>← 上一题</small><strong>3561. 移除相邻字符</strong></a><a class="article-nav-link" href="3563-lexicographically-smallest-string-after-adjacent-removals.html"><small>下一题 →</small><strong>3563. 移除相邻字符后字典序最小的字符串</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

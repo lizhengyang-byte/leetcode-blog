@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3590. 第 K 小的路径异或和 · LeetCode 全解档案</title>
+<meta name="description" content="3590. 第 K 小的路径异或和 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/3590-kth-smallest-path-xor-sum.html">
+<meta property="og:title" content="3590. 第 K 小的路径异或和">
+<meta property="og:description" content="3590. 第 K 小的路径异或和 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/3590-kth-smallest-path-xor-sum.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat06">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">树与递归</span></div>
+<h1>3590. 第 K 小的路径异或和</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=树">树</a><a class="chip" href="../index.html?tag=深度优先搜索">深度优先搜索</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=有序集合">有序集合</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/kth-smallest-path-xor-sum/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：树 · 深度优先搜索 · 数组 · 有序集合　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/kth-smallest-path-xor-sum/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给定一棵以节点 0 为根的无向树，带有 <code>n</code> 个节点，按 0 到 <code>n - 1</code> 编号。每个节点 <code>i</code> 有一个整数值 <code>vals[i]</code>，并且它的父节点通过 <code>par[i]</code> 给出。</p>
+<p>从根节点 0 到节点 <code>u</code> 的 <strong>路径异或和</strong> 定义为从根节点到节点 <code>u</code> 的路径上所有节点 <code>i</code> 的 <code>vals[i]</code> 的按位异或，包括节点 <code>u</code>。</p>
+<p>给定一个 2 维整数数组 <code>queries</code>，其中 <code>queries[j] = [u&lt;sub&gt;j&lt;/sub&gt;, k&lt;sub&gt;j&lt;/sub&gt;]</code>。对于每个查询，找到以 <code>u&lt;sub&gt;j&lt;/sub&gt;</code> 为根的子树的所有节点中，第 <code>k&lt;sub&gt;j&lt;/sub&gt;</code> <strong>小</strong> 的 <strong>不同</strong> 路径异或和。如果子树中 <strong>不同</strong> 的异或路径和少于 <code>k&lt;sub&gt;j&lt;/sub&gt;</code>，答案为 -1。</p>
+<p>返回一个整数数组，其中第 <code>j</code> 个元素是第 <code>j</code> 个查询的答案。</p>
+<p>在有根树中，节点 <code>v</code> 的子树包括 <code>v</code> 以及所有经过 <code>v</code> 到达根节点路径上的节点，即 <code>v</code> 及其后代节点。</p>
+<p><strong>示例 1：</strong></p>
+<p><strong>输入：</strong>par = [-1,0,0], vals = [1,1,1], queries = [[0,1],[0,2],[0,3]]</p>
+<p><strong>输出：</strong>[0,1,-1]</p>
+<p><strong>解释：</strong></p>
+<p><img alt="题面示意图" src="https://assets.leetcode.com/uploads/2025/05/29/screenshot-2025-05-29-at-204434.png" /></p>
+<p><strong>路径异或值：</strong></p>
+<ul>
+<li>
+<p>节点 0：<code>1</code></p>
+</li>
+<li>
+<p>节点 1：<code>1 XOR 1 = 0</code></p>
+</li>
+<li>
+<p>节点 2：<code>1 XOR 1 = 0</code></p>
+</li>
+</ul>
+<p><strong>0 的子树：</strong>以节点 0 为根的子树包括节点 <code>[0, 1, 2]</code>，路径异或值为 <code>[1, 0, 0]</code>。不同的异或值为 <code>[0, 1]</code>。</p>
+<p><strong>查询：</strong></p>
+<ul>
+<li>
+<p><code>queries[0] = [0, 1]</code>：节点 0 的子树中第 1 小的不同路径异或值为 0。</p>
+</li>
+<li>
+<p><code>queries[1] = [0, 2]</code>：节点 0 的子树中第 2 小的不同路径异或值为 1。</p>
+</li>
+<li>
+<p><code>queries[2] = [0, 3]</code>：由于子树中只有两个不同路径异或值，答案为 -1。</p>
+</li>
+</ul>
+<p><strong>输出：</strong><code>[0, 1, -1]</code></p>
+<p><strong>示例 2：</strong></p>
+<p><strong>输入：</strong>par = [-1,0,1], vals = [5,2,7], queries = [[0,1],[1,2],[1,3],[2,1]]</p>
+<p><strong>输出：</strong>[0,7,-1,0]</p>
+<p><strong>解释：</strong></p>
+<p><img alt="题面示意图" src="https://assets.leetcode.com/uploads/2025/05/29/screenshot-2025-05-29-at-204534.png" /></p>
+<p><strong>路径异或值：</strong></p>
+<ul>
+<li>
+<p>节点 0：<code>5</code></p>
+</li>
+<li>
+<p>节点 1：<code>5 XOR 2 = 7</code></p>
+</li>
+<li>
+<p>节点 2：<code>5 XOR 2 XOR 7 = 0</code></p>
+</li>
+</ul>
+<p><strong>子树与不同路径异或值：</strong></p>
+<ul>
+<li>
+<p><strong>0 的子树：</strong>以节点 0 为根的子树包含节点 <code>[0, 1, 2]</code>，路径异或值为 <code>[5, 7, 0]</code>。不同的异或值为 <code>[0, 5, 7]</code>。</p>
+</li>
+<li>
+<p><strong>1 的子树：</strong>以节点 1 为根的子树包含节点 <code>[1, 2]</code>，路径异或值为 <code>[7, 0]</code>。不同的异或值为 <code>[0, 7]</code>。</p>
+</li>
+<li>
+<p><strong>2 的子树：</strong>以节点 2 为根的子树包含节点 <code>[2]</code>，路径异或值为 <code>[0]</code>。不同的异或值为 <code>[0]</code>。</p>
+</li>
+</ul>
+<p><strong>查询：</strong></p>
+<ul>
+<li>
+<p><code>queries[0] = [0, 1]</code>：节点 0 的子树中，第 1 小的不同路径异或值为 0。</p>
+</li>
+<li>
+<p><code>queries[1] = [1, 2]</code>：节点 1 的子树中，第 2 小的不同路径异或值为 7。</p>
+</li>
+<li>
+<p><code>queries[2] = [1, 3]</code>：由于子树中只有两个不同路径异或值，答案为 -1。</p>
+</li>
+<li>
+<p><code>queries[3] = [2, 1]</code>：节点 2 的子树中，第 1 小的不同路径异或值为 0。</p>
+</li>
+</ul>
+<p><strong>输出：</strong><code>[0, 7, -1, 0]</code></p>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= n == vals.length &lt;= 5 * 10⁴</code></p>
+</li>
+<li>
+<p><code>0 &lt;= vals[i] &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>par.length == n</code></p>
+</li>
+<li>
+<p><code>par[0] == -1</code></p>
+</li>
+<li>
+<p>对于 <code>[1, n - 1]</code> 中的 <code>i</code>，<code>0 &lt;= par[i] &lt; n</code></p>
+</li>
+<li>
+<p><code>1 &lt;= queries.length &lt;= 5 * 10⁴</code></p>
+</li>
+<li>
+<p><code>queries[j] == [u&lt;sub&gt;j&lt;/sub&gt;, k&lt;sub&gt;j&lt;/sub&gt;]</code></p>
+</li>
+<li>
+<p><code>0 &lt;= u&lt;sub&gt;j&lt;/sub&gt;&lt; n</code></p>
+</li>
+<li>
+<p><code>1 &lt;= k&lt;sub&gt;j&lt;/sub&gt;&lt;= n</code></p>
+</li>
+<li>
+<p>输出保证父数组 <code>par</code> 表示一棵合法的树。</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>第 K 小的路径异或和</strong>。它被标记为「树、深度优先搜索、数组、有序集合」，难度为「困难」。</p>
+<p>第一层思考：树的结构天然递归：整棵树的答案由若干子树的答案组合而成。先定义子问题返回什么，再决定先序、后序或层序合并。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>树与递归</strong>。形式化建模如下：</p>
+<p>以 $u$ 为根的子树记为 $T(u)$。若子问题的解为 $F(u)$，常见合并式为
+$$F(u)=\bigoplus_{v\in child(u)} F(v)\ \oplus\ val(u),$$
+其中 $\oplus$ 依题意取和、最值或计数。递归深度等于树高 $h$，最坏 $h=n$。</p>
+<p><img alt="树与递归结构示意图" src="../assets/diagrams/tree.svg" /></p>
+<p><em>图：子树分解：递归返回值合并为父节点答案。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>定义递归函数返回值</li>
+<li>处理空节点</li>
+<li>递归子树并合并</li>
+<li>返回当前子树答案</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">from typing import List
+
+class Solution:
+    def kthSmallest(self, par: List[int], vals: List[int], queries: List[List[int]]) -&gt; List[int]:
+        n = len(vals)
+        children = [[] for _ in range(n)]
+        for i in range(1, n):
+            children[par[i]].append(i)
+        px = [0] * n
+        px[0] = vals[0]
+
+        tin = [0] * n
+        tout = [0] * n
+        order = []
+        stack = [(0, 0)]
+        while stack:
+            u, st = stack.pop()
+            if st == 0:
+                tin[u] = len(order)
+                order.append(u)
+                stack.append((u, 1))
+                for ch in reversed(children[u]):
+                    stack.append((ch, 0))
+            else:
+                tout[u] = len(order)
+
+        for u in order[1:]:
+            px[u] = px[par[u]] ^ vals[u]
+
+        size = [1] * n
+        heavy = [-1] * n
+        for u in reversed(order):
+            mx = 0
+            for ch in children[u]:
+                size[u] += size[ch]
+                if size[ch] &gt; mx:
+                    mx = size[ch]
+                    heavy[u] = ch
+
+        vals_sorted = sorted(set(px))
+        comp = {v: i + 1 for i, v in enumerate(vals_sorted)}
+        M = len(vals_sorted)
+        freq = [0] * (M + 1)
+        bit = [0] * (M + 1)
+        distinct_cnt = 0
+
+        def bit_add(i, d):
+            while i &lt;= M:
+                bit[i] += d
+                i += i &amp; -i
+
+        def update_value(x, d):
+            nonlocal distinct_cnt
+            i = comp[x]
+            old = freq[i]
+            freq[i] = old + d
+            if old == 0 and freq[i] &gt; 0:
+                bit_add(i, 1)
+                distinct_cnt += 1
+            elif old &gt; 0 and freq[i] == 0:
+                bit_add(i, -1)
+                distinct_cnt -= 1
+
+        def add_subtree(u, d):
+            for p in range(tin[u], tout[u]):
+                update_value(px[order[p]], d)
+
+        topbit = 1 &lt;&lt; (M.bit_length() - 1)
+
+        def kth(k):
+            if k &gt; distinct_cnt:
+                return -1
+            idx = 0
+            step = topbit
+            while step:
+                nxt = idx + step
+                if nxt &lt;= M and bit[nxt] &lt; k:
+                    idx = nxt
+                    k -= bit[nxt]
+                step &gt;&gt;= 1
+            return vals_sorted[idx]
+
+        qby = [[] for _ in range(n)]
+        for qi, (u, k) in enumerate(queries):
+            qby[u].append((qi, k))
+        ans = [-1] * len(queries)
+
+        st = [(0, True, 0)]
+        while st:
+            u, keep, phase = st.pop()
+            if phase == 0:
+                st.append((u, keep, 1))
+                h = heavy[u]
+                if h != -1:
+                    st.append((h, True, 0))
+                for ch in reversed(children[u]):
+                    if ch != h:
+                        st.append((ch, False, 0))
+            else:
+                h = heavy[u]
+                for ch in children[u]:
+                    if ch != h:
+                        add_subtree(ch, 1)
+                update_value(px[u], 1)
+                for qi, k in qby[u]:
+                    ans[qi] = kth(k)
+                if not keep:
+                    add_subtree(u, -1)
+        return ans
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 3 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>17 处循环；首个循环在第 6 行：<code>children = [[] for _ in range(n)]</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>13 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引；栈保存待处理状态</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 72 行 <code>return -1</code>；第 81 行 <code>return vals_sorted[idx]</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 树与递归 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>对树高归纳：叶子直接成立；若所有子树答案正确，则父节点按定义合并后正确。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(n)（每个节点访问常数次）或 O(n log n)</li>
+<li><strong>空间</strong>：O(h) 递归栈，h 为树高</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>空节点</li>
+<li>单节点</li>
+<li>递归深度与栈溢出</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：第 K 小的路径异或和&quot;] --&gt; B[&quot;抽象：树与递归&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>树与递归</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="3589-count-prime-gap-balanced-subarrays.html"><small>← 上一题</small><strong>3589. 计数质数间隔平衡子数组</strong></a><a class="article-nav-link" href="3591-check-if-any-element-has-prime-frequency.html"><small>下一题 →</small><strong>3591. 检查元素频次是否为质数</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

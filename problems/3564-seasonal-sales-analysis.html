@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3564. 季节性销售分析 · LeetCode 全解档案</title>
+<meta name="description" content="3564. 季节性销售分析 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/3564-seasonal-sales-analysis.html">
+<meta property="og:title" content="3564. 季节性销售分析">
+<meta property="og:description" content="3564. 季节性销售分析 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/3564-seasonal-sales-analysis.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat14">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">数据库</span></div>
+<h1>3564. 季节性销售分析</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=数据库">数据库</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/seasonal-sales-analysis/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：数据库　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/seasonal-sales-analysis/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>表：<code>sales</code></p>
+<pre><code>+---------------+---------+
+| Column Name | Type |
++---------------+---------+
+| sale_id | int |
+| product_id | int |
+| sale_date | date |
+| quantity | int |
+| price | decimal |
++---------------+---------+
+sale_id 是这张表的唯一主键。
+每一行包含一件产品的销售信息，包括 product_id，销售日期，销售数量，以及单价。
+</code></pre>
+<p>表：<code>products</code></p>
+<pre><code>+---------------+---------+
+| Column Name | Type |
++---------------+---------+
+| product_id | int |
+| product_name | varchar |
+| category | varchar |
++---------------+---------+
+product_id 是这张表的唯一主键。
+每一行包含一件产品的信息，包括它的名字和分类。
+</code></pre>
+<p>编写一个解决方案来找到每个季节最受欢迎的产品分类。季节定义如下：</p>
+<ul>
+<li>
+<p><strong>冬季</strong>：十二月，一月，二月</p>
+</li>
+<li>
+<p><strong>春季</strong>：三月，四月，五月</p>
+</li>
+<li>
+<p><strong>夏季</strong>：六月，七月，八月</p>
+</li>
+<li>
+<p><strong>秋季</strong>：九月，十月，十一月</p>
+</li>
+</ul>
+<p>一个 <strong>分类</strong> 的 <strong>受欢迎度</strong> 由某个 <strong>季节</strong> 的 <strong>总销售量</strong> 决定。如果有并列，选择总收入最高的类别 (<code>quantity × price</code>)。如果依然并列，返回字典序更小的分类。</p>
+<p>返回结果表以季节 <strong>升序</strong> 排序。</p>
+<p>结果格式如下所示。</p>
+<p><strong>示例：</strong></p>
+<p><strong>输入：</strong></p>
+<p>sales 表：</p>
+<pre><code>+---------+------------+------------+----------+-------+
+| sale_id | product_id | sale_date | quantity | price |
++---------+------------+------------+----------+-------+
+| 1 | 1 | 2023-01-15 | 5 | 10.00 |
+| 2 | 2 | 2023-01-20 | 4 | 15.00 |
+| 3 | 3 | 2023-03-10 | 3 | 18.00 |
+| 4 | 4 | 2023-04-05 | 1 | 20.00 |
+| 5 | 1 | 2023-05-20 | 2 | 10.00 |
+| 6 | 2 | 2023-06-12 | 4 | 15.00 |
+| 7 | 5 | 2023-06-15 | 5 | 12.00 |
+| 8 | 3 | 2023-07-24 | 2 | 18.00 |
+| 9 | 4 | 2023-08-01 | 5 | 20.00 |
+| 10 | 5 | 2023-09-03 | 3 | 12.00 |
+| 11 | 1 | 2023-09-25 | 6 | 10.00 |
+| 12 | 2 | 2023-11-10 | 4 | 15.00 |
+| 13 | 3 | 2023-12-05 | 6 | 18.00 |
+| 14 | 4 | 2023-12-22 | 3 | 20.00 |
+| 15 | 5 | 2024-02-14 | 2 | 12.00 |
++---------+------------+------------+----------+-------+
+</code></pre>
+<p>products 表：</p>
+<pre><code>+------------+-----------------+----------+
+| product_id | product_name | category |
++------------+-----------------+----------+
+| 1 | Warm Jacket | Apparel |
+| 2 | Designer Jeans | Apparel |
+| 3 | Cutting Board | Kitchen |
+| 4 | Smart Speaker | Tech |
+| 5 | Yoga Mat | Fitness |
++------------+-----------------+----------+
+</code></pre>
+<p><strong>输出：</strong></p>
+<pre><code>+---------+----------+----------------+---------------+
+| season | category | total_quantity | total_revenue |
++---------+----------+----------------+---------------+
+| Fall | Apparel | 10 | 120.00 |
+| Spring | Kitchen | 3 | 54.00 |
+| Summer | Tech | 5 | 100.00 |
+| Winter | Apparel | 9 | 110.00 |
++---------+----------+----------------+---------------+
+</code></pre>
+<p><strong>解释：</strong></p>
+<ul>
+<li>
+<p><strong>秋季（九月，十月，十一月）：</strong></p>
+</li>
+<li>
+<p>服装：售出 10 件商品（在 9 月有 6 件夹克，在 11 月 有 4 条牛仔裤），收入 $120.00（6×$10.00 + 4×$15.00）</p>
+</li>
+<li>
+<p>健身: 9 月售出 3 张瑜伽垫，收入 $36.00</p>
+</li>
+<li>
+<p>最受欢迎：服装总数量最多（10）</p>
+</li>
+<li>
+<p><strong>春季（三月，四月，五月）：</strong></p>
+</li>
+<li>
+<p>厨房：5 月 售出 3 张菜板，收入 $54.00</p>
+</li>
+<li>
+<p>科技：4 月 售出 1 台智能音箱，收入 $20.00</p>
+</li>
+<li>
+<p>服装: 五月售出 2 件保暖夹克，收入 $20.00</p>
+</li>
+<li>
+<p>最受欢迎：厨房总数量最多（3）且收入最多（$54.00）</p>
+</li>
+<li>
+<p><strong>夏季（六月，七月，八月</strong><strong>）：</strong></p>
+</li>
+<li>
+<p>服装：六月售出 4 件名牌牛仔裤，收入 $60.00</p>
+</li>
+<li>
+<p>健身：六月售出 5 张瑜伽垫，收入 $60.00</p>
+</li>
+<li>
+<p>厨房：七月售出 2 张菜板，收入 $36.00</p>
+</li>
+<li>
+<p>科技：八月售出 5 台智能音箱，收入 $100.00</p>
+</li>
+<li>
+<p>最受欢迎：科技和健身都有 5 件商品，但科技收入更多（$100.00 vs $60.00）</p>
+</li>
+<li>
+<p><strong>冬季（十二月，一月，二月</strong><strong>）：</strong></p>
+</li>
+<li>
+<p>服装：售出 9 件商品（一月有 5 件夹克和 4 条牛仔裤），收入 $110.00</p>
+</li>
+<li>
+<p>厨房：十二月售出 6 张菜板，收入 $108.00</p>
+</li>
+<li>
+<p>科技：十二月售出 3 台智能音箱，收入 $60.00</p>
+</li>
+<li>
+<p>健身：二月售出 2 张瑜伽垫，收入 $24.00</p>
+</li>
+<li>
+<p>最受欢迎：服装总数量最多（9）且收入最多（$110.00）</p>
+</li>
+</ul>
+<p>结果表以季节升序排序。</p>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>季节性销售分析</strong>。它被标记为「数据库」，难度为「中等」。</p>
+<p>第一层思考：先把业务条件翻译成关系代数：选择（WHERE）、连接（JOIN）、分组（GROUP BY）、聚合（SUM/COUNT）。再用窗口函数处理组内顺序。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>数据库</strong>。形式化建模如下：</p>
+<p>把查询写成关系代数：选择 $\sigma$、投影 $\pi$、连接 $\bowtie$、分组聚合 $\gamma$。窗口函数在分区 $P$ 内按序 $O$ 编号：
+$$rank_i=1+#\lbrace j\in P: o_j\prec o_i\rbrace.$$
+它避免自连接，把组内排名降到一次排序。</p>
+<p><img alt="数据库结构示意图" src="../assets/diagrams/database.svg" /></p>
+<p><em>图：分组与窗口：同键行归约，窗口函数保留行。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>筛选行</li>
+<li>连接/分组</li>
+<li>窗口排名或聚合</li>
+<li>排序输出</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">
+import pandas as pd
+
+def seasonal_sales_analysis(products: pd.DataFrame, sales: pd.DataFrame) -&gt; pd.DataFrame:
+    df = sales.merge(products, on='product_id')
+    df['sale_date'] = pd.to_datetime(df['sale_date'])
+    season_map = {12: 'Winter', 1: 'Winter', 2: 'Winter', 3: 'Spring', 4: 'Spring', 5: 'Spring', 6: 'Summer', 7: 'Summer', 8: 'Summer', 9: 'Fall', 10: 'Fall', 11: 'Fall'}
+    df['season'] = df['sale_date'].dt.month.map(season_map)
+    df['revenue'] = df['quantity'] * df['price']
+    g = df.groupby(['season', 'category']).agg(total_quantity=('quantity', 'sum'), total_revenue=('revenue', 'sum')).reset_index()
+    g['total_revenue'] = g['total_revenue'].round(2)
+    g = g.sort_values(['season', 'total_quantity', 'total_revenue', 'category'], ascending=[True, False, False, True])
+    best = g.drop_duplicates('season')
+    best = best.sort_values('season')
+    return best[['season', 'category', 'total_quantity', 'total_revenue']].reset_index(drop=True)
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 4 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>没有显式循环，逻辑由常数次分支或库函数完成</td>
+</tr>
+<tr>
+<td>分支</td>
+<td>0 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 15 行 <code>return best[['season', 'category', 'total_quantity', 'total_reve</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 数据库 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>GROUP BY 将同键行放入同一组，聚合函数对组内全部行归约；窗口函数不折叠行，只追加组内排名。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：取决于表规模、索引与连接方式；目标为一次扫描/一次分组</li>
+<li><strong>空间</strong>：结果集大小</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>NULL 与空串</li>
+<li>分组键的重复</li>
+<li>并列名次的处理</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：季节性销售分析&quot;] --&gt; B[&quot;抽象：数据库&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>数据库</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="3563-lexicographically-smallest-string-after-adjacent-removals.html"><small>← 上一题</small><strong>3563. 移除相邻字符后字典序最小的字符串</strong></a><a class="article-nav-link" href="3566-partition-array-into-two-equal-product-subsets.html"><small>下一题 →</small><strong>3566. 等积子集的划分方案</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

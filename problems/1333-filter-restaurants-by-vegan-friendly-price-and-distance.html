@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1333. 餐厅过滤器 · LeetCode 全解档案</title>
+<meta name="description" content="1333. 餐厅过滤器 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/1333-filter-restaurants-by-vegan-friendly-price-and-distance.html">
+<meta property="og:title" content="1333. 餐厅过滤器">
+<meta property="og:description" content="1333. 餐厅过滤器 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/1333-filter-restaurants-by-vegan-friendly-price-and-distance.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat11">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">排序与选择</span></div>
+<h1>1333. 餐厅过滤器</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=排序">排序</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/filter-restaurants-by-vegan-friendly-price-and-distance/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：数组 · 排序　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/filter-restaurants-by-vegan-friendly-price-and-distance/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个餐馆信息数组 <code>restaurants</code>，其中 <code>restaurants[i] = [id&lt;sub&gt;i&lt;/sub&gt;, rating&lt;sub&gt;i&lt;/sub&gt;, veganFriendly&lt;sub&gt;i&lt;/sub&gt;, price&lt;sub&gt;i&lt;/sub&gt;, distance&lt;sub&gt;i&lt;/sub&gt;]</code>。你必须使用以下三个过滤器来过滤这些餐馆信息。</p>
+<p>其中素食者友好过滤器 <code>veganFriendly</code> 的值可以为 <code>true</code> 或者 <code>false</code>，如果为 <em>true</em> 就意味着你应该只包括 <code>veganFriendly&lt;sub&gt;i&lt;/sub&gt;</code> 为 true 的餐馆，为 <em>false</em> 则意味着可以包括任何餐馆。此外，我们还有最大价格 <code>maxPrice</code> 和最大距离 <code>maxDistance</code> 两个过滤器，它们分别考虑餐厅的价格因素和距离因素的最大值。</p>
+<p>过滤后返回餐馆的 <strong>id</strong>，按照 <em><strong>rating</strong></em> 从高到低排序。如果 <em><strong>rating</strong></em> 相同，那么按 <em><strong>id</strong></em> 从高到低排序。简单起见， <code>veganFriendly&lt;sub&gt;i&lt;/sub&gt;</code> 和 <code>veganFriendly</code> 为 <em>true</em> 时取值为 <em>1</em>，为 <em>false</em> 时，取值为 <em>0 。</em></p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：restaurants = [[1,4,1,40,10],[2,8,0,50,5],[3,8,1,30,4],[4,10,0,10,3],[5,1,1,15,1]], veganFriendly = 1, maxPrice = 50, maxDistance = 10
+输出：[3,1,5] 
+解释： 
+这些餐馆为：
+餐馆 1 [id=1, rating=4, veganFriendly=1, price=40, distance=10]
+餐馆 2 [id=2, rating=8, veganFriendly=0, price=50, distance=5]
+餐馆 3 [id=3, rating=8, veganFriendly=1, price=30, distance=4]
+餐馆 4 [id=4, rating=10, veganFriendly=0, price=10, distance=3]
+餐馆 5 [id=5, rating=1, veganFriendly=1, price=15, distance=1] 
+在按照 veganFriendly = 1, maxPrice = 50 和 maxDistance = 10 进行过滤后，我们得到了餐馆 3, 餐馆 1 和 餐馆 5（按评分从高到低排序）。 
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：restaurants = [[1,4,1,40,10],[2,8,0,50,5],[3,8,1,30,4],[4,10,0,10,3],[5,1,1,15,1]], veganFriendly = 0, maxPrice = 50, maxDistance = 10
+输出：[4,3,2,1,5]
+解释：餐馆与示例 1 相同，但在 veganFriendly = 0 的过滤条件下，应该考虑所有餐馆。
+</code></pre>
+<p><strong>示例 3：</strong></p>
+<pre><code>输入：restaurants = [[1,4,1,40,10],[2,8,0,50,5],[3,8,1,30,4],[4,10,0,10,3],[5,1,1,15,1]], veganFriendly = 0, maxPrice = 30, maxDistance = 3
+输出：[4,5]
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= restaurants.length &lt;= 10^4</code></p>
+</li>
+<li>
+<p><code>restaurants[i].length == 5</code></p>
+</li>
+<li>
+<p><code>1 &lt;= id&lt;sub&gt;i&lt;/sub&gt;, rating&lt;sub&gt;i&lt;/sub&gt;, price&lt;sub&gt;i&lt;/sub&gt;, distance&lt;sub&gt;i&lt;/sub&gt;&lt;= 10^5</code></p>
+</li>
+<li>
+<p><code>1 &lt;= maxPrice, maxDistance &lt;= 10^5</code></p>
+</li>
+<li>
+<p><code>veganFriendly&lt;sub&gt;i&lt;/sub&gt;</code> 和 <code>veganFriendly</code> 的值为 0 或 1 。</p>
+</li>
+<li>
+<p>所有 <code>id&lt;sub&gt;i&lt;/sub&gt;</code> 各不相同。</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>餐厅过滤器</strong>。它被标记为「数组、排序」，难度为「中等」。</p>
+<p>第一层思考：排序把无序集合变成可利用的单调结构；很多“第 k 小/相邻差/区间合并”问题在排序后只需一次线性扫描。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>排序与选择</strong>。形式化建模如下：</p>
+<p>排序建立全序关系 $\preceq$，使任意相邻元素满足 $a_i\preceq a_{i+1}$。比较排序的决策树下界为
+$$T(n)\ge \log_2(n!)=\Theta(n\log n).$$
+排序后，第 $k$ 小、相邻差与区间合并都可在线性扫描中解决。</p>
+<p><img alt="排序与选择结构示意图" src="../assets/diagrams/sort.svg" /></p>
+<p><em>图：排序把无序集合变成单调序列。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>确定排序键</li>
+<li>排序或维护前 k</li>
+<li>线性扫描统计</li>
+<li>输出结果</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def filterRestaurants(self, restaurants, veganFriendly, maxPrice, maxDistance):
+        res = []
+        for r in restaurants:
+            rid, rating, vegan, price, dist = r
+            if veganFriendly and not vegan:
+                continue
+            if price &gt; maxPrice or dist &gt; maxDistance:
+                continue
+            res.append((rating, rid))
+        res.sort(reverse=True)
+        return [rid for _, rid in res]
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>2 处循环；首个循环在第 4 行：<code>for r in restaurants:</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>2 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>数组/表结构承载状态</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 12 行 <code>return [rid for _, rid in res]</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 排序与选择 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>比较排序的每次交换消除一个逆序；排序后全序成立。基于比较的决策树下界由 $n!$ 种可能排列推出。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(n log n)（比较排序）或 O(n + k)（计数排序）</li>
+<li><strong>空间</strong>：O(n) 或 O(1)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>比较器是否满足全序</li>
+<li>相同键的稳定性</li>
+<li>第 k 小从 0 还是 1 开始</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：餐厅过滤器&quot;] --&gt; B[&quot;抽象：排序与选择&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>排序与选择</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="1332-remove-palindromic-subsequences.html"><small>← 上一题</small><strong>1332. 删除回文子序列</strong></a><a class="article-nav-link" href="1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance.html"><small>下一题 →</small><strong>1334. 阈值距离内邻居最少的城市</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

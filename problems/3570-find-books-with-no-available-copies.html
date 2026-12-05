@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3570. 查找无可用副本的书籍 · LeetCode 全解档案</title>
+<meta name="description" content="3570. 查找无可用副本的书籍 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/3570-find-books-with-no-available-copies.html">
+<meta property="og:title" content="3570. 查找无可用副本的书籍">
+<meta property="og:description" content="3570. 查找无可用副本的书籍 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/3570-find-books-with-no-available-copies.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat14">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 简单">简单</span><span class="chip cat">数据库</span></div>
+<h1>3570. 查找无可用副本的书籍</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=数据库">数据库</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/find-books-with-no-available-copies/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：简单　<strong>主题</strong>：数据库　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/find-books-with-no-available-copies/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>表：<code>library_books</code></p>
+<pre><code>+------------------+---------+
+| Column Name | Type |
++------------------+---------+
+| book_id | int |
+| title | varchar |
+| author | varchar |
+| genre | varchar |
+| publication_year | int |
+| total_copies | int |
++------------------+---------+
+book_id 是这张表的唯一主键。
+每一行包含图书馆中一本书的信息，包括图书馆拥有的副本总数。
+</code></pre>
+<p>表：<code>borrowing_records</code></p>
+<pre><code>+---------------+---------+
+| Column Name | Type |
++---------------+---------+
+| record_id | int |
+| book_id | int |
+| borrower_name | varchar |
+| borrow_date | date |
+| return_date | date |
++---------------+---------+
+record_id 是这张表的唯一主键。
+每一行代表一笔借阅交易并且如果这本书目前被借出并且还没有被归还，return_date 为 NULL。
+</code></pre>
+<p>编写一个解决方案以找到 <strong>所有</strong> <strong>当前被借出（未归还）</strong>且图书馆中 <strong>无可用副本</strong> 的书籍。</p>
+<ul>
+<li>如果存在一条借阅记录，其 <code>return_date</code> 为 <strong>NULL</strong>，那么这本书被认为 <strong>当前是借出的</strong>。</li>
+</ul>
+<p>返回结果表按当前借阅者数量 <strong>降序</strong> 排列，然后按书名 <strong>升序</strong> 排列。</p>
+<p>结果格式如下所示。</p>
+<p><strong>示例：</strong></p>
+<p><strong>输入：</strong></p>
+<p>library_books 表：</p>
+<pre><code>+---------+------------------------+------------------+----------+------------------+--------------+
+| book_id | title | author | genre | publication_year | total_copies |
++---------+------------------------+------------------+----------+------------------+--------------+
+| 1 | The Great Gatsby | F. Scott | Fiction | 1925 | 3 |
+| 2 | To Kill a Mockingbird | Harper Lee | Fiction | 1960 | 3 |
+| 3 | 1984 | George Orwell | Dystopian| 1949 | 1 |
+| 4 | Pride and Prejudice | Jane Austen | Romance | 1813 | 2 |
+| 5 | The Catcher in the Rye | J.D. Salinger | Fiction | 1951 | 1 |
+| 6 | Brave New World | Aldous Huxley | Dystopian| 1932 | 4 |
++---------+------------------------+------------------+----------+------------------+--------------+
+</code></pre>
+<p>borrowing_records 表：</p>
+<pre><code>+-----------+---------+---------------+-------------+-------------+
+| record_id | book_id | borrower_name | borrow_date | return_date |
++-----------+---------+---------------+-------------+-------------+
+| 1 | 1 | Alice Smith | 2024-01-15 | NULL |
+| 2 | 1 | Bob Johnson | 2024-01-20 | NULL |
+| 3 | 2 | Carol White | 2024-01-10 | 2024-01-25 |
+| 4 | 3 | David Brown | 2024-02-01 | NULL |
+| 5 | 4 | Emma Wilson | 2024-01-05 | NULL |
+| 6 | 5 | Frank Davis | 2024-01-18 | 2024-02-10 |
+| 7 | 1 | Grace Miller | 2024-02-05 | NULL |
+| 8 | 6 | Henry Taylor | 2024-01-12 | NULL |
+| 9 | 2 | Ivan Clark | 2024-02-12 | NULL |
+| 10 | 2 | Jane Adams | 2024-02-15 | NULL |
++-----------+---------+---------------+-------------+-------------+
+</code></pre>
+<p><strong>输出：</strong></p>
+<pre><code>+---------+------------------+---------------+-----------+------------------+-------------------+
+| book_id | title | author | genre | publication_year | current_borrowers |
++---------+------------------+---------------+-----------+------------------+-------------------+
+| 1 | The Great Gatsby | F. Scott | Fiction | 1925 | 3 | 
+| 3 | 1984 | George Orwell | Dystopian | 1949 | 1 |
++---------+------------------+---------------+-----------+------------------+-------------------+
+</code></pre>
+<p><strong>解释：</strong></p>
+<ul>
+<li>
+<p><strong>The Great Gatsby (book_id = 1)：</strong></p>
+</li>
+<li>
+<p>总副本数：3</p>
+</li>
+<li>
+<p>当前被 Alice Smith，Bob Johnson 和 Grace Miller 借阅（3 名借阅者）</p>
+</li>
+<li>
+<p>可用副本数：3 - 3 = 0</p>
+</li>
+<li>
+<p>因为 available_copies = 0，所以被包含</p>
+</li>
+<li>
+<p><strong>1984 (book_id = 3):</strong></p>
+</li>
+<li>
+<p>总副本数：1</p>
+</li>
+<li>
+<p>当前被 David Brown 借阅（1 名借阅者）</p>
+</li>
+<li>
+<p>可用副本数：1 - 1 = 0</p>
+</li>
+<li>
+<p>因为 available_copies = 0，所以被包含</p>
+</li>
+<li>
+<p><strong>未被包含的书：</strong></p>
+</li>
+<li>
+<p>To Kill a Mockingbird (book_id = 2)：总副本数 = 3，当前借阅者 = 2，可用副本 = 1</p>
+</li>
+<li>
+<p>Pride and Prejudice (book_id = 4)：总副本数 = 2，当前借阅者 = 1，可用副本 = 1</p>
+</li>
+<li>
+<p>The Catcher in the Rye (book_id = 5)：总副本数 = 1，当前借阅者 = 0，可用副本 = 1</p>
+</li>
+<li>
+<p>Brave New World (book_id = 6)：总副本数 = 4，当前借阅者 = 1，可用副本 = 3</p>
+</li>
+<li>
+<p><strong>结果顺序：</strong></p>
+</li>
+<li>
+<p>The Great Gatsby 有 3 名当前借阅者，排序第一</p>
+</li>
+<li>
+<p>1984 有 1 名当前借阅者，排序第二</p>
+</li>
+</ul>
+<p>输出表以 current_borrowers 降序排序，然后以 book_title 升序排序。</p>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>查找无可用副本的书籍</strong>。它被标记为「数据库」，难度为「简单」。</p>
+<p>第一层思考：先把业务条件翻译成关系代数：选择（WHERE）、连接（JOIN）、分组（GROUP BY）、聚合（SUM/COUNT）。再用窗口函数处理组内顺序。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>数据库</strong>。形式化建模如下：</p>
+<p>把查询写成关系代数：选择 $\sigma$、投影 $\pi$、连接 $\bowtie$、分组聚合 $\gamma$。窗口函数在分区 $P$ 内按序 $O$ 编号：
+$$rank_i=1+#\lbrace j\in P: o_j\prec o_i\rbrace.$$
+它避免自连接，把组内排名降到一次排序。</p>
+<p><img alt="数据库结构示意图" src="../assets/diagrams/database.svg" /></p>
+<p><em>图：分组与窗口：同键行归约，窗口函数保留行。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>筛选行</li>
+<li>连接/分组</li>
+<li>窗口排名或聚合</li>
+<li>排序输出</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">
+import pandas as pd
+
+def find_books_with_no_available_copies(library_books: pd.DataFrame, borrowing_records: pd.DataFrame) -&gt; pd.DataFrame:
+    cur = borrowing_records[borrowing_records['return_date'].isna()]
+    cnt = cur.groupby('book_id').size().reset_index(name='current_borrowers')
+    df = library_books.merge(cnt, on='book_id', how='left')
+    df['current_borrowers'] = df['current_borrowers'].fillna(0).astype(int)
+    df = df[(df['current_borrowers'] &gt; 0) &amp; (df['total_copies'] - df['current_borrowers'] == 0)]
+    df = df.sort_values(['current_borrowers', 'title'], ascending=[False, True])
+    return df[['book_id', 'title', 'author', 'genre', 'publication_year', 'current_borrowers']].reset_index(drop=True)
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 4 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>没有显式循环，逻辑由常数次分支或库函数完成</td>
+</tr>
+<tr>
+<td>分支</td>
+<td>0 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>以输入容器和少量临时变量为主</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 11 行 <code>return df[['book_id', 'title', 'author', 'genre', 'publication_y</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 数据库 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>GROUP BY 将同键行放入同一组，聚合函数对组内全部行归约；窗口函数不折叠行，只追加组内排名。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：取决于表规模、索引与连接方式；目标为一次扫描/一次分组</li>
+<li><strong>空间</strong>：结果集大小</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>NULL 与空串</li>
+<li>分组键的重复</li>
+<li>并列名次的处理</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：查找无可用副本的书籍&quot;] --&gt; B[&quot;抽象：数据库&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>数据库</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="3569-maximize-count-of-distinct-primes-after-split.html"><small>← 上一题</small><strong>3569. 分割数组后不同质数的最大数目</strong></a><a class="article-nav-link" href="3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues.html"><small>下一题 →</small><strong>3572. 选择不同 X 值三元组使 Y 值之和最大</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

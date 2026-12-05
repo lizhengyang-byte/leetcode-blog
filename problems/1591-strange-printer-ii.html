@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1591. 奇怪的打印机 II · LeetCode 全解档案</title>
+<meta name="description" content="1591. 奇怪的打印机 II 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/1591-strange-printer-ii.html">
+<meta property="og:title" content="1591. 奇怪的打印机 II">
+<meta property="og:description" content="1591. 奇怪的打印机 II 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/1591-strange-printer-ii.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat02">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">图论</span></div>
+<h1>1591. 奇怪的打印机 II</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=图">图</a><a class="chip" href="../index.html?tag=拓扑排序">拓扑排序</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=有向无环图">有向无环图</a><a class="chip" href="../index.html?tag=矩阵">矩阵</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/strange-printer-ii/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：图 · 拓扑排序 · 数组 · 有向无环图 · 矩阵　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/strange-printer-ii/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个奇怪的打印机，它有如下两个特殊的打印规则：</p>
+<ul>
+<li>
+<p>每一次操作时，打印机会用同一种颜色打印一个矩形的形状，每次打印会覆盖矩形对应格子里原本的颜色。</p>
+</li>
+<li>
+<p>一旦矩形根据上面的规则使用了一种颜色，那么 <strong>相同的颜色不能再被使用</strong>。</p>
+</li>
+</ul>
+<p>给你一个初始没有颜色的 <code>m x n</code> 的矩形 <code>targetGrid</code> ，其中 <code>targetGrid[row][col]</code> 是位置 <code>(row, col)</code> 的颜色。</p>
+<p>如果你能按照上述规则打印出矩形<em></em><code>targetGrid</code> ，请你返回 <code>true</code> ，否则返回 <code>false</code> 。</p>
+<p><strong>示例 1：</strong></p>
+<p><img alt="题面示意图" src="https://assets.leetcode.cn/aliyun-lc-upload/uploads/2020/09/19/sample_1_1929.png" /></p>
+<pre><code>输入：targetGrid = [[1,1,1,1],[1,2,2,1],[1,2,2,1],[1,1,1,1]]
+输出：true
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<p><img alt="题面示意图" src="https://assets.leetcode.cn/aliyun-lc-upload/uploads/2020/09/19/sample_2_1929.png" /></p>
+<pre><code>输入：targetGrid = [[1,1,1,1],[1,1,3,3],[1,1,3,4],[5,5,1,4]]
+输出：true
+</code></pre>
+<p><strong>示例 3：</strong></p>
+<pre><code>输入：targetGrid = [[1,2,1],[2,1,2],[1,2,1]]
+输出：false
+解释：没有办法得到 targetGrid ，因为每一轮操作使用的颜色互不相同。
+</code></pre>
+<p><strong>示例 4：</strong></p>
+<pre><code>输入：targetGrid = [[1,1,1],[3,1,3]]
+输出：false
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>m == targetGrid.length</code></p>
+</li>
+<li>
+<p><code>n == targetGrid[i].length</code></p>
+</li>
+<li>
+<p><code>1 &lt;= m, n &lt;= 60</code></p>
+</li>
+<li>
+<p><code>1 &lt;= targetGrid[row][col] &lt;= 60</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>奇怪的打印机 II</strong>。它被标记为「图、拓扑排序、数组、有向无环图」，难度为「困难」。</p>
+<p>第一层思考：把元素间关系写成边，问题就从“枚举组合”转为“在图上传播信息”。先确认是有向/无向、带权/无权，再选择遍历、最短路或连通性工具。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>图论</strong>。形式化建模如下：</p>
+<p>图 $G=(V,E)$，边权 $w:E\to\mathbb{R}$。BFS 按层扩展，满足
+$$dist[v]=dist[u]+1,\quad (u,v)\in E,$$
+得到无权图最短路；带权非负边使用 Dijkstra 的松弛
+$$dist[v]=\min(dist[v],dist[u]+w(u,v)).$$
+连通分量则等价于顶点集上的等价关系。</p>
+<p><img alt="图论结构示意图" src="../assets/diagrams/graph.svg" /></p>
+<p><em>图：图模型：顶点是对象，边是关系或代价。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>建图并确定边权</li>
+<li>选择 BFS/DFS/最短路</li>
+<li>维护距离或访问标记</li>
+<li>汇总连通块或目标点</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def isPrintable(self, targetGrid):
+        m = len(targetGrid)
+        n = len(targetGrid[0])
+        bounds = {}
+        for i in range(m):
+            for j in range(n):
+                c = targetGrid[i][j]
+                if c in bounds:
+                    r1, r2, c1, c2 = bounds[c]
+                    bounds[c] = (min(r1, i), max(r2, i), min(c1, j), max(c2, j))
+                else:
+                    bounds[c] = (i, i, j, j)
+        graph = {c: set() for c in bounds}
+        indeg = {c: 0 for c in bounds}
+        for c, (r1, r2, c1, c2) in bounds.items():
+            for i in range(r1, r2 + 1):
+                for j in range(c1, c2 + 1):
+                    o = targetGrid[i][j]
+                    if o != c and o not in graph[c]:
+                        graph[c].add(o)
+                        indeg[o] += 1
+        stack = [c for c in indeg if indeg[c] == 0]
+        cnt = 0
+        while stack:
+            c = stack.pop()
+            cnt += 1
+            for o in graph[c]:
+                indeg[o] -= 1
+                if indeg[o] == 0:
+                    stack.append(o)
+        return cnt == len(bounds)
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>10 处循环；首个循环在第 6 行：<code>for i in range(m):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>5 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引；栈保存待处理状态</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 32 行 <code>return cnt == len(bounds)</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 图论 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>BFS 按距离分层，首次到达即最短；Dijkstra 每次取出当前最小未确定点，非负边保证其距离不再被改进。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(|V| + |E|)（BFS/DFS）或 O(|E| log |V|)（最短路）</li>
+<li><strong>空间</strong>：O(|V| + |E|)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>重边与自环</li>
+<li>节点编号 0/1 基准</li>
+<li>非连通图</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：奇怪的打印机 II&quot;] --&gt; B[&quot;抽象：图论&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>图论</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="1590-make-sum-divisible-by-p.html"><small>← 上一题</small><strong>1590. 使数组和能被 P 整除</strong></a><a class="article-nav-link" href="1592-rearrange-spaces-between-words.html"><small>下一题 →</small><strong>1592. 重新排列单词间的空格</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

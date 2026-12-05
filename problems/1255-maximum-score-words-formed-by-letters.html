@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1255. 得分最高的单词集合 · LeetCode 全解档案</title>
+<meta name="description" content="1255. 得分最高的单词集合 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/1255-maximum-score-words-formed-by-letters.html">
+<meta property="og:title" content="1255. 得分最高的单词集合">
+<meta property="og:description" content="1255. 得分最高的单词集合 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/1255-maximum-score-words-formed-by-letters.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat01">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">动态规划</span></div>
+<h1>1255. 得分最高的单词集合</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=位运算">位运算</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=哈希表">哈希表</a><a class="chip" href="../index.html?tag=字符串">字符串</a><a class="chip" href="../index.html?tag=动态规划">动态规划</a><a class="chip" href="../index.html?tag=回溯">回溯</a><a class="chip" href="../index.html?tag=位掩码">位掩码</a><a class="chip" href="../index.html?tag=计数">计数</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/maximum-score-words-formed-by-letters/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：位运算 · 数组 · 哈希表 · 字符串 · 动态规划 · 回溯 · 位掩码 · 计数　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/maximum-score-words-formed-by-letters/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>你将会得到一份单词表 <code>words</code>，一个字母表 <code>letters</code> （可能会有重复字母），以及每个字母对应的得分情况表 <code>score</code>。</p>
+<p>请你帮忙计算玩家在单词拼写游戏中所能获得的「最高得分」：能够由 <code>letters</code> 里的字母拼写出的 <strong>任意</strong> 属于 <code>words</code> 单词子集中，分数最高的单词集合的得分。</p>
+<p>单词拼写游戏的规则概述如下：</p>
+<ul>
+<li>
+<p>玩家需要用字母表 <code>letters</code> 里的字母来拼写单词表 <code>words</code> 中的单词。</p>
+</li>
+<li>
+<p>可以只使用字母表 <code>letters</code> 中的部分字母，但是每个字母最多被使用一次。</p>
+</li>
+<li>
+<p>单词表 <code>words</code> 中每个单词只能计分（使用）一次。</p>
+</li>
+<li>
+<p>根据字母得分情况表<code>score</code>，字母 <code>'a'</code>, <code>'b'</code>, <code>'c'</code>, ... , <code>'z'</code> 对应的得分分别为 <code>score[0]</code>, <code>score[1]</code>, ..., <code>score[25]</code>。</p>
+</li>
+<li>
+<p>本场游戏的「得分」是指：玩家所拼写出的单词集合里包含的所有字母的得分之和。</p>
+</li>
+</ul>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：words = [&quot;dog&quot;,&quot;cat&quot;,&quot;dad&quot;,&quot;good&quot;], letters = [&quot;a&quot;,&quot;a&quot;,&quot;c&quot;,&quot;d&quot;,&quot;d&quot;,&quot;d&quot;,&quot;g&quot;,&quot;o&quot;,&quot;o&quot;], score = [1,0,9,5,0,0,3,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0]
+输出：23
+解释：
+字母得分为 a=1, c=9, d=5, g=3, o=2
+使用给定的字母表 letters，我们可以拼写单词 &quot;dad&quot; (5+1+5)和 &quot;good&quot; (3+2+2+5)，得分为 23 。
+而单词 &quot;dad&quot; 和 &quot;dog&quot; 只能得到 21 分。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：words = [&quot;xxxz&quot;,&quot;ax&quot;,&quot;bx&quot;,&quot;cx&quot;], letters = [&quot;z&quot;,&quot;a&quot;,&quot;b&quot;,&quot;c&quot;,&quot;x&quot;,&quot;x&quot;,&quot;x&quot;], score = [4,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,10]
+输出：27
+解释：
+字母得分为 a=4, b=4, c=4, x=5, z=10
+使用给定的字母表 letters，我们可以组成单词 &quot;ax&quot; (4+5)， &quot;bx&quot; (4+5) 和 &quot;cx&quot; (4+5) ，总得分为 27 。
+单词 &quot;xxxz&quot; 的得分仅为 25 。
+</code></pre>
+<p><strong>示例 3：</strong></p>
+<pre><code>输入：words = [&quot;leetcode&quot;], letters = [&quot;l&quot;,&quot;e&quot;,&quot;t&quot;,&quot;c&quot;,&quot;o&quot;,&quot;d&quot;], score = [0,0,1,1,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0]
+输出：0
+解释：
+字母 &quot;e&quot; 在字母表 letters 中只出现了一次，所以无法组成单词表 words 中的单词。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= words.length &lt;= 14</code></p>
+</li>
+<li>
+<p><code>1 &lt;= words[i].length &lt;= 15</code></p>
+</li>
+<li>
+<p><code>1 &lt;= letters.length &lt;= 100</code></p>
+</li>
+<li>
+<p><code>letters[i].length == 1</code></p>
+</li>
+<li>
+<p><code>score.length == 26</code></p>
+</li>
+<li>
+<p><code>0 &lt;= score[i] &lt;= 10</code></p>
+</li>
+<li>
+<p><code>words[i]</code> 和 <code>letters[i]</code> 只包含小写的英文字母。</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>得分最高的单词集合</strong>。它被标记为「位运算、数组、哈希表、字符串」，难度为「困难」。</p>
+<p>第一层思考：把“求一个最优值/方案数”转成“求一组状态的值”。先确定最后一步从哪里来，再倒推状态转移；用表格保存重叠子问题的答案，避免重复搜索。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>动态规划</strong>。形式化建模如下：</p>
+<p>设状态集合为 $S$，$dp[s]$ 表示到达状态 $s$ 的最优值或方案数。转移写作
+$$dp[s]=\operatorname*{opt}_{t\in \operatorname{pre}(s)}\lbrace dp[t]\oplus w(t,s)\rbrace,$$
+其中 $\operatorname{pre}(s)$ 是前驱集合，$\oplus$ 依题意取加、取最小或计数相加。初始状态满足 $dp[s_0]=base$，最终答案是目标状态的值。</p>
+<p><img alt="动态规划结构示意图" src="../assets/diagrams/dp.svg" /></p>
+<p><em>图：状态依赖图：先算前驱，再算当前状态。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>定义状态与答案的对应关系</li>
+<li>写出转移方程和初值</li>
+<li>按依赖顺序递推</li>
+<li>从目标状态取答案</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def maxScoreWords(self, words, letters, score):
+        from collections import Counter
+        avail = Counter(letters)
+        self.best = 0
+        def dfs(i, used, total):
+            self.best = max(self.best, total)
+            for j in range(i, len(words)):
+                w = words[j]
+                need = Counter(w)
+                ok = all(used[c] &gt;= need[c] for c in need)
+                if ok:
+                    for c in need:
+                        used[c] -= need[c]
+                    add = sum(score[ord(c) - 97] * need[c] for c in need)
+                    dfs(j + 1, used, total + add)
+                    for c in need:
+                        used[c] += need[c]
+        dfs(0, avail, 0)
+        return self.best
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>5 处循环；首个循环在第 8 行：<code>for j in range(i, len(words)):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>1 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>搜索函数展开状态空间</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 20 行 <code>return self.best</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 动态规划 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>归纳假设：所有前驱状态的最优值已正确。转移枚举了到达当前状态的最后一步，故不漏解；取最优或计数相加保持最优性/计数完备性。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(状态数 × 单状态转移数)，常见为 O(n)、O(n²) 或 O(n·W)</li>
+<li><strong>空间</strong>：O(状态数)，可用滚动数组压缩</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>初始化是否覆盖空状态/长度为 1 的状态</li>
+<li>转移顺序是否保证前驱先算</li>
+<li>答案取最大值还是计数相加</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：得分最高的单词集合&quot;] --&gt; B[&quot;抽象：动态规划&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>动态规划</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="1254-number-of-closed-islands.html"><small>← 上一题</small><strong>1254. 统计封闭岛屿的数目</strong></a><a class="article-nav-link" href="1260-shift-2d-grid.html"><small>下一题 →</small><strong>1260. 二维网格迁移</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

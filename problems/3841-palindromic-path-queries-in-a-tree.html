@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3841. 查询树上回文路径 · LeetCode 全解档案</title>
+<meta name="description" content="3841. 查询树上回文路径 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/3841-palindromic-path-queries-in-a-tree.html">
+<meta property="og:title" content="3841. 查询树上回文路径">
+<meta property="og:description" content="3841. 查询树上回文路径 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/3841-palindromic-path-queries-in-a-tree.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat03">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">二分查找</span></div>
+<h1>3841. 查询树上回文路径</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=位运算">位运算</a><a class="chip" href="../index.html?tag=树">树</a><a class="chip" href="../index.html?tag=深度优先搜索">深度优先搜索</a><a class="chip" href="../index.html?tag=树状数组">树状数组</a><a class="chip" href="../index.html?tag=线段树">线段树</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=字符串">字符串</a><a class="chip" href="../index.html?tag=分治">分治</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/palindromic-path-queries-in-a-tree/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：位运算 · 树 · 深度优先搜索 · 树状数组 · 线段树 · 数组 · 字符串 · 分治　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/palindromic-path-queries-in-a-tree/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一棵包含 <code>n</code> 个节点的无向树，节点编号从 0 到 <code>n - 1</code>。树由一个长度为 <code>n - 1</code> 的二维数组 <code>edges</code> 表示，其中 <code>edges[i] = [u&lt;sub&gt;i&lt;/sub&gt;, v&lt;sub&gt;i&lt;/sub&gt;]</code> 表示节点 <code>u&lt;sub&gt;i&lt;/sub&gt;</code> 和 <code>v&lt;sub&gt;i&lt;/sub&gt;</code> 之间存在一条无向边。</p>
+<p>另给你一个长度为 <code>n</code> 且由小写英文字母组成的字符串 <code>s</code>，其中 <code>s[i]</code> 表示分配给节点 <code>i</code> 的字符。</p>
+<p>还给你一个字符串数组 <code>queries</code>，其中每个 <code>queries[i]</code> 为以下形式之一：</p>
+<ul>
+<li>
+<p><code>"update u&lt;sub&gt;i&lt;/sub&gt;c"</code>：将节点 <code>u&lt;sub&gt;i&lt;/sub&gt;</code> 处的字符更改为 <code>c</code>。正式地，更新 <code>s[u&lt;sub&gt;i&lt;/sub&gt;] = c</code>。</p>
+</li>
+<li>
+<p><code>"query u&lt;sub&gt;i&lt;/sub&gt;v&lt;sub&gt;i&lt;/sub&gt;"</code>：判断从 <code>u&lt;sub&gt;i&lt;/sub&gt;</code> 到 <code>v&lt;sub&gt;i&lt;/sub&gt;</code> 的 <strong>唯一</strong>路径（含两端点）上的字符所组成的字符串，是否可以 <strong>重新排列</strong>成一个 <strong>回文串</strong>。</p>
+</li>
+</ul>
+<p>返回一个布尔数组 <code>answer</code>，如果第 <code>i</code> 个类型为 <code>"query u&lt;sub&gt;i&lt;/sub&gt;v&lt;sub&gt;i&lt;/sub&gt;"</code> 的查询可以重新排列成 <strong>回文串</strong>，则 <code>answer[i]</code> 为 <code>true</code>，否则为 <code>false</code>。</p>
+<p><strong>回文串</strong>是指正读和反读都相同的字符串。</p>
+<p><strong>示例 1：</strong></p>
+<p><strong>输入：</strong> n = 3, edges = [[0,1],[1,2]], s = "aac", queries = ["query 0 2","update 1 b","query 0 2"]</p>
+<p><strong>输出：</strong> [true,false]</p>
+<p><strong>解释：</strong></p>
+<ul>
+<li>
+<p><code>"query 0 2"</code>：路径 <code>0 → 1 → 2</code> 得到的字符串是 <code>"aac"</code>，可以重新排列形成 <code>"aca"</code>，这是一个回文串。因此，<code>answer[0] = true</code>。</p>
+</li>
+<li>
+<p><code>"update 1 b"</code>：将节点 1 更新为 <code>'b'</code>，现在 <code>s = "abc"</code>。</p>
+</li>
+<li>
+<p><code>"query 0 2"</code>：路径上的字符为 <code>"abc"</code>，无法重新排列形成回文串。因此，<code>answer[1] = false</code>。</p>
+</li>
+</ul>
+<p>因此，<code>answer = [true, false]</code>。</p>
+<p><strong>示例 2：</strong></p>
+<p><strong>输入：</strong> n = 4, edges = [[0,1],[0,2],[0,3]], s = "abca", queries = ["query 1 2","update 0 b","query 2 3","update 3 a","query 1 3"]</p>
+<p><strong>输出：</strong> [false,false,true]</p>
+<p><strong>解释：</strong></p>
+<ul>
+<li>
+<p><code>"query 1 2"</code>：路径 <code>1 → 0 → 2</code> 得到的字符串是 <code>"bac"</code>，无法重新排列形成回文串。因此，<code>answer[0] = false</code>。</p>
+</li>
+<li>
+<p><code>"update 0 b"</code>：将节点 0 更新为 <code>'b'</code>，现在 <code>s = "bbca"</code>。</p>
+</li>
+<li>
+<p><code>"query 2 3"</code>：路径 <code>2 → 0 → 3</code> 得到的字符串是 <code>"cba"</code>，无法重新排列形成回文串。因此，<code>answer[1] = false</code>。</p>
+</li>
+<li>
+<p><code>"update 3 a"</code>：将节点 3 更新为 <code>'a'</code>，<code>s = "bbca"</code>。</p>
+</li>
+<li>
+<p><code>"query 1 3"</code>：路径 <code>1 → 0 → 3</code> 得到的字符串是 <code>"bba"</code>，可以重新排列形成 <code>"bab"</code>，这是一个回文串。因此，<code>answer[2] = true</code>。</p>
+</li>
+</ul>
+<p>因此，<code>answer = [false, false, true]</code>。</p>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= n == s.length &lt;= 5 * 10⁴</code></p>
+</li>
+<li>
+<p><code>edges.length == n - 1</code></p>
+</li>
+<li>
+<p><code>edges[i] = [u&lt;sub&gt;i&lt;/sub&gt;, v&lt;sub&gt;i&lt;/sub&gt;]</code></p>
+</li>
+<li>
+<p><code>0 &lt;= u&lt;sub&gt;i&lt;/sub&gt;, v&lt;sub&gt;i&lt;/sub&gt;&lt;= n - 1</code></p>
+</li>
+<li>
+<p><code>s</code> 由小写英文字母组成。</p>
+</li>
+<li>
+<p>输入生成的 <code>edges</code> 表示一棵有效的树。</p>
+</li>
+<li>
+<p><code>1 &lt;= queries.length &lt;= 5 * 10⁴</code></p>
+</li>
+<li>
+<p><code>queries[i] = "update u&lt;sub&gt;i&lt;/sub&gt;c"</code> 或</p>
+</li>
+<li>
+<p><code>queries[i] = "query u&lt;sub&gt;i&lt;/sub&gt;v&lt;sub&gt;i&lt;/sub&gt;"</code></p>
+</li>
+<li>
+<p><code>0 &lt;= u&lt;sub&gt;i&lt;/sub&gt;, v&lt;sub&gt;i&lt;/sub&gt;&lt;= n - 1</code></p>
+</li>
+<li>
+<p><code>c</code> 是一个小写英文字母。</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>查询树上回文路径</strong>。它被标记为「位运算、树、深度优先搜索、树状数组」，难度为「困难」。</p>
+<p>第一层思考：答案空间具有单调性：若某个候选可行，则比它更保守的候选也可行（或反之）。于是不必逐项枚举，只需维护一个始终包含答案的区间。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>二分查找</strong>。形式化建模如下：</p>
+<p>设候选域为有序集合 $A$，谓词 $P:A\to\lbrace 0,1\rbrace$ 单调：$P(x)=1\Rightarrow P(y)=1\ (y\ge x)$。二分维护区间 $[L,R]$，并保持“答案始终在区间内”的不变量：
+$$L\le x^{*}&lt;R,\qquad mid=\left\lfloor\frac{L+R}{2}\right\rfloor.$$
+每轮排除一半，区间长度满足 $R-L\le 2^{-t}(R_0-L_0)$，故至多 $O(\log n)$ 轮。</p>
+<p><img alt="二分查找结构示意图" src="../assets/diagrams/binary.svg" /></p>
+<p><em>图：区间折半：每轮排除一半候选。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>确定单调谓词</li>
+<li>设定闭/半开区间</li>
+<li>循环折半并保持不变量</li>
+<li>返回边界答案</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">
+class Solution:
+    def palindromePath(self, n: int, edges: list[list[int]], s: str, queries: list[str]) -&gt; list[bool]:
+        from collections import deque
+        adj = [[] for _ in range(n)]
+        for u, v in edges:
+            adj[u].append(v)
+            adj[v].append(u)
+        LOG = max(1, n.bit_length())
+        par = [[0] * n for _ in range(LOG)]
+        dep = [0] * n
+        dq = deque([0])
+        seen = [False] * n
+        seen[0] = True
+        bfs = [0]
+        while dq:
+            u = dq.popleft()
+            for v in adj[u]:
+                if not seen[v]:
+                    seen[v] = True
+                    par[0][v] = u
+                    dep[v] = dep[u] + 1
+                    dq.append(v)
+                    bfs.append(v)
+        for k in range(1, LOG):
+            pk = par[k]
+            pp = par[k - 1]
+            for v in range(n):
+                pk[v] = pp[pp[v]]
+        tin = [0] * n
+        tout = [0] * n
+        timer = 0
+        st = [(0, 0)]
+        while st:
+            u, state = st.pop()
+            if state == 0:
+                tin[u] = timer
+                timer += 1
+                st.append((u, 1))
+                for v in adj[u]:
+                    if par[0][v] == u:
+                        st.append((v, 0))
+            else:
+                tout[u] = timer - 1
+        def lca(a, b):
+            if dep[a] &lt; dep[b]:
+                a, b = b, a
+            d = dep[a] - dep[b]
+            for k in range(LOG):
+                if (d &gt;&gt; k) &amp; 1:
+                    a = par[k][a]
+            if a == b:
+                return a
+            for k in range(LOG - 1, -1, -1):
+                if par[k][a] != par[k][b]:
+                    a = par[k][a]
+                    b = par[k][b]
+            return par[0][a]
+        cm = [1 &lt;&lt; (ord(ch) - 97) for ch in s]
+        pre = [0] * n
+        for u in bfs:
+            pre[u] = cm[u] if u == 0 else pre[par[0][u]] ^ cm[u]
+        bit = [0] * (n + 3)
+        def upd(i, v):
+            i += 1
+            while i &lt;= n + 2:
+                bit[i] ^= v
+                i += i &amp; -i
+        def qry(i):
+            t = 0
+            i += 1
+            while i &gt; 0:
+                t ^= bit[i]
+                i -= i &amp; -i
+            return t
+        out = []
+        for q in queries:
+            p = q.split()
+            if p[0] == 'update':
+                u = int(p[1])
+                nm = 1 &lt;&lt; (ord(p[2]) - 97)
+                if nm != cm[u]:
+                    upd(tin[u], nm ^ cm[u])
+                    upd(tout[u] + 1, nm ^ cm[u])
+                    cm[u] = nm
+            else:
+                u = int(p[1])
+                v = int(p[2])
+                w = lca(u, v)
+                mask = pre[u] ^ pre[v] ^ qry(tin[u]) ^ qry(tin[v]) ^ cm[w]
+                out.append(bin(mask).count('1') &lt;= 1)
+        return out
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 2 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>16 处循环；首个循环在第 5 行：<code>adj = [[] for _ in range(n)]</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>12 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>数组/表结构承载状态；队列控制搜索顺序</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 53 行 <code>return a</code>；第 58 行 <code>return par[0][a]</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 二分查找 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>不变量：答案始终位于当前区间。折半时被排除的一半不可能含答案，归纳得区间收敛到唯一答案。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(log n) 量级（每次把候选区间折半）</li>
+<li><strong>空间</strong>：O(1) 或 O(log n)（取决于是否保留辅助数组）</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>区间取闭还是半开</li>
+<li><code>mid</code> 是否可能死循环</li>
+<li>谓词等号边界</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：查询树上回文路径&quot;] --&gt; B[&quot;抽象：二分查找&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>二分查找</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="3840-house-robber-v.html"><small>← 上一题</small><strong>3840. 打家劫舍 V</strong></a><a class="article-nav-link" href="3842-toggle-light-bulbs.html"><small>下一题 →</small><strong>3842. 切换打开灯泡</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

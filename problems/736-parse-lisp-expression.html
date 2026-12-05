@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>736. Lisp 语法解析 · LeetCode 全解档案</title>
+<meta name="description" content="736. Lisp 语法解析 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/736-parse-lisp-expression.html">
+<meta property="og:title" content="736. Lisp 语法解析">
+<meta property="og:description" content="736. Lisp 语法解析 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/736-parse-lisp-expression.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat05">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">哈希表</span></div>
+<h1>736. Lisp 语法解析</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=栈">栈</a><a class="chip" href="../index.html?tag=递归">递归</a><a class="chip" href="../index.html?tag=哈希表">哈希表</a><a class="chip" href="../index.html?tag=字符串">字符串</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/parse-lisp-expression/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：栈 · 递归 · 哈希表 · 字符串　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/parse-lisp-expression/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个类似 Lisp 语句的字符串表达式 <code>expression</code>，求出其计算结果。</p>
+<p>表达式语法如下所示:</p>
+<ul>
+<li>
+<p>表达式可以为整数，<strong>let</strong> 表达式，<strong>add</strong> 表达式，<strong>mult</strong> 表达式，或赋值的变量。表达式的结果总是一个整数。</p>
+</li>
+<li>
+<p>(整数可以是正整数、负整数、0)</p>
+</li>
+<li>
+<p><strong>let</strong> 表达式采用 <code>"(let v&lt;sub&gt;1&lt;/sub&gt;e&lt;sub&gt;1&lt;/sub&gt;v&lt;sub&gt;2&lt;/sub&gt;e&lt;sub&gt;2&lt;/sub&gt;... v&lt;sub&gt;n&lt;/sub&gt;e&lt;sub&gt;n&lt;/sub&gt;expr)"</code> 的形式，其中 <code>let</code> 总是以字符串 <code>"let"</code>来表示，接下来会跟随一对或多对交替的变量和表达式，也就是说，第一个变量 <code>v&lt;sub&gt;1&lt;/sub&gt;</code>被分配为表达式 <code>e&lt;sub&gt;1&lt;/sub&gt;</code> 的值，第二个变量 <code>v&lt;sub&gt;2&lt;/sub&gt;</code> 被分配为表达式 <code>e&lt;sub&gt;2&lt;/sub&gt;</code> 的值，<strong>依次类推</strong>；最终 <code>let</code> 表达式的值为 <code>expr</code>表达式的值。</p>
+</li>
+<li>
+<p><strong>add</strong>表达式表示为 <code>"(add e&lt;sub&gt;1&lt;/sub&gt;e&lt;sub&gt;2&lt;/sub&gt;)"</code> ，其中 <code>add</code> 总是以字符串 <code>"add"</code> 来表示，该表达式总是包含两个表达式 <code>e&lt;sub&gt;1&lt;/sub&gt;</code>、<code>e&lt;sub&gt;2&lt;/sub&gt;</code> ，最终结果是 <code>e&lt;sub&gt;1&lt;/sub&gt;</code> 表达式的值与 <code>e&lt;sub&gt;2&lt;/sub&gt;</code> 表达式的值之 <strong>和</strong>。</p>
+</li>
+<li>
+<p><strong>mult</strong> 表达式表示为 <code>"(mult e&lt;sub&gt;1&lt;/sub&gt;e&lt;sub&gt;2&lt;/sub&gt;)"</code> ，其中 <code>mult</code> 总是以字符串 <code>"mult"</code> 表示，该表达式总是包含两个表达式 <code>e&lt;sub&gt;1&lt;/sub&gt;</code>、<code>e&lt;sub&gt;2&lt;/sub&gt;</code>，最终结果是 <code>e&lt;sub&gt;1&lt;/sub&gt;</code> 表达式的值与 <code>e&lt;sub&gt;2&lt;/sub&gt;</code> 表达式的值之<strong>积</strong>。</p>
+</li>
+<li>
+<p>在该题目中，变量名以小写字符开始，之后跟随 0 个或多个小写字符或数字。为了方便，<code>"add"</code> ，<code>"let"</code> ，<code>"mult"</code> 会被定义为 "关键字" ，不会用作变量名。</p>
+</li>
+<li>
+<p>最后，要说一下作用域的概念。计算变量名所对应的表达式时，在计算上下文中，首先检查最内层作用域（按括号计），然后按顺序依次检查外部作用域。测试用例中每一个表达式都是合法的。有关作用域的更多详细信息，请参阅示例。</p>
+</li>
+</ul>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：expression = &quot;(let x 2 (mult x (let x 3 y 4 (add x y))))&quot;
+输出：14
+解释：
+计算表达式 (add x y), 在检查变量 x 值时，
+在变量的上下文中由最内层作用域依次向外检查。
+首先找到 x = 3, 所以此处的 x 值是 3 。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：expression = &quot;(let x 3 x 2 x)&quot;
+输出：2
+解释：let 语句中的赋值运算按顺序处理即可。
+</code></pre>
+<p><strong>示例 3：</strong></p>
+<pre><code>输入：expression = &quot;(let x 1 y 2 x (add x y) (add x y))&quot;
+输出：5
+解释：
+第一个 (add x y) 计算结果是 3，并且将此值赋给了 x 。 
+第二个 (add x y) 计算结果是 3 + 2 = 5 。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= expression.length &lt;= 2000</code></p>
+</li>
+<li>
+<p><code>exprssion</code> 中不含前导和尾随空格</p>
+</li>
+<li>
+<p><code>expressoin</code> 中的不同部分（token）之间用单个空格进行分隔</p>
+</li>
+<li>
+<p>答案和所有中间计算结果都符合 <strong>32-bit</strong> 整数范围</p>
+</li>
+<li>
+<p>测试用例中的表达式均为合法的且最终结果为整数</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>Lisp 语法解析</strong>。它被标记为「栈、递归、哈希表、字符串」，难度为「困难」。</p>
+<p>第一层思考：需要频繁回答“这个值出现过吗/出现几次/上次在哪里”。哈希表把查询从线性比较降为期望常数时间，用空间换时间。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>哈希表</strong>。形式化建模如下：</p>
+<p>把值域 $U$ 映射到桶数组 $B[0..m-1]$：
+$$h:U\to\lbrace 0,\ldots,m-1\rbrace.$$
+理想均匀假设下，单次查找的期望代价为 $O(1+\alpha)$，其中 $\alpha=n/m$ 为装载因子。若用链地址法，桶内比较次数服从参数很小的分布。</p>
+<p><img alt="哈希表结构示意图" src="../assets/diagrams/hash.svg" /></p>
+<p><em>图：桶与链地址法：键经哈希进入桶，冲突串成链。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>选择键与值</li>
+<li>边扫描边插入/查询</li>
+<li>命中时更新答案</li>
+<li>处理重复键</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def evaluate(self, expression: str) -&gt; int:
+        self.toks = expression.replace('(', ' ( ').replace(')', ' ) ').split()
+        self.pos = 0
+        return self._parse({})
+
+    def _peek(self):
+        return self.toks[self.pos]
+
+    def _parse(self, env):
+        t = self._peek()
+        if t == '(':
+            self.pos += 1
+            op = self.toks[self.pos]
+            self.pos += 1
+            if op == 'let':
+                local = dict(env)
+                while self._peek() != ')':
+                    peek = self._peek()
+                    if peek == '(' or peek[0].isdigit() or peek[0] == '-':
+                        break
+                    var = peek
+                    if self.toks[self.pos + 1] == ')':
+                        break
+                    self.pos += 1
+                    local[var] = self._parse(local)
+                val = self._parse(local)
+                self.pos += 1
+                return val
+            elif op == 'add':
+                a = self._parse(env)
+                b = self._parse(env)
+                self.pos += 1
+                return a + b
+            elif op == 'mult':
+                a = self._parse(env)
+                b = self._parse(env)
+                self.pos += 1
+                return a * b
+            raise ValueError(op)
+        self.pos += 1
+        if t[0].isdigit() or t[0] == '-':
+            return int(t)
+        return env[t]
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>1 处循环；首个循环在第 18 行：<code>while self._peek() != ')':</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>7 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 5 行 <code>return self._parse({})</code>；第 8 行 <code>return self.toks[self.pos]</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 哈希表 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>每个键经同一哈希函数落入唯一桶；插入与查询访问同一桶，故能找回全部同键记录。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：期望 O(n)，最坏 O(n²)（哈希退化时）</li>
+<li><strong>空间</strong>：O(n)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>键是否存在与键值为 0 的区分</li>
+<li>重复元素计数</li>
+<li>哈希冲突与最坏复杂度</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：Lisp 语法解析&quot;] --&gt; B[&quot;抽象：哈希表&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>哈希表</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="735-asteroid-collision.html"><small>← 上一题</small><strong>735. 小行星碰撞</strong></a><a class="article-nav-link" href="738-monotone-increasing-digits.html"><small>下一题 →</small><strong>738. 单调递增的数字</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

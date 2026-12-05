@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3797. 统计在矩形格子里移动的路径数目 · LeetCode 全解档案</title>
+<meta name="description" content="3797. 统计在矩形格子里移动的路径数目 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/3797-count-routes-to-climb-a-rectangular-grid.html">
+<meta property="og:title" content="3797. 统计在矩形格子里移动的路径数目">
+<meta property="og:description" content="3797. 统计在矩形格子里移动的路径数目 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/3797-count-routes-to-climb-a-rectangular-grid.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat01">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">动态规划</span></div>
+<h1>3797. 统计在矩形格子里移动的路径数目</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=动态规划">动态规划</a><a class="chip" href="../index.html?tag=矩阵">矩阵</a><a class="chip" href="../index.html?tag=前缀和">前缀和</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/count-routes-to-climb-a-rectangular-grid/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：数组 · 动态规划 · 矩阵 · 前缀和　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/count-routes-to-climb-a-rectangular-grid/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个大小为 <code>n</code> 的字符串数组 <code>grid</code>，其中每个字符串 <code>grid[i]</code> 的长度为 <code>m</code>。字符 <code>grid[i][j]</code> 是以下符号之一：</p>
+<ul>
+<li>
+<p><code>'.'</code>：该单元格可用。</p>
+</li>
+<li>
+<p><code>'#'</code>：该单元格被阻塞。</p>
+</li>
+</ul>
+<p>你想计算攀爬 <code>grid</code> 的不同路径数量。每条路径必须从最后一行（第 <code>n - 1</code> 行）的任何一个格子开始，并在第一行（第 0 行）结束。</p>
+<p>但是，路径受到以下限制：</p>
+<ul>
+<li>
+<p>你只能从一个可用单元格移动到 <strong>另一个</strong> 可用单元格。</p>
+</li>
+<li>
+<p>每次移动的 <strong>欧几里得距离至多</strong> 为 <code>d</code>，其中 <code>d</code> 是给定的整数参数。两个单元格 <code>(r1, c1)</code> 和 <code>(r2, c2)</code> 之间的欧几里得距离为 <code>sqrt((r1 - r2)²+ (c1 - c2)²)</code>。</p>
+</li>
+<li>
+<p>每次移动要么留在同一行，要么移动到正上方的一行（从第 <code>r</code> 行到第 <code>r - 1</code> 行）。</p>
+</li>
+<li>
+<p>你不能连续两次移动都留在同一行。如果你在一次移动中留在同一行（且该移动不是最后一次移动），你的下一次移动必须进入上一行。</p>
+</li>
+</ul>
+<p>返回一个整数，表示此类路径的数量。由于答案可能很大，请将其对 <code>10⁹+ 7</code> <strong>取余</strong>后返回。</p>
+<p><strong>示例 1:</strong></p>
+<p><strong>输入:</strong> grid = ["..","#."], d = 1</p>
+<p><strong>输出:</strong> 2</p>
+<p><strong>解释:</strong></p>
+<p>我们按顺序标记路径中访问的单元格，从 1 开始。两条路径分别是：</p>
+<pre><code>.2
+#1 
+</code></pre>
+<pre><code>32
+#1 
+</code></pre>
+<p>我们可以从单元格 (1, 1) 移动到单元格 (0, 1)，因为欧几里得距离为 <code>sqrt((1 - 0)²+ (1 - 1)²) = sqrt(1) &lt;= d</code>。</p>
+<p>但是，我们不能从单元格 (1, 1) 移动到单元格 (0, 0)，因为欧几里得距离为 <code>sqrt((1 - 0)²+ (1 - 0)²) = sqrt(2) &gt; d</code>。</p>
+<p><strong>示例 2:</strong></p>
+<p><strong>输入:</strong> grid = ["..","#."], d = 2</p>
+<p><strong>输出:</strong> 4</p>
+<p><strong>解释:</strong></p>
+<p>示例 1 中的两条路径也符合条件。另外两条路径是：</p>
+<pre><code>2.
+#1 
+</code></pre>
+<pre><code>23
+#1 
+</code></pre>
+<p>注意，我们可以从 (1, 1) 移动到 (0, 0)，因为欧几里得距离 <code>sqrt(2) &lt;= d</code>。</p>
+<p><strong>示例 3:</strong></p>
+<p><strong>输入:</strong> grid = ["#"], d = 750</p>
+<p><strong>输出:</strong> 0</p>
+<p><strong>解释:</strong></p>
+<p>我们无法选择任何单元格作为起始单元格。因此，不存在路径。</p>
+<p><strong>示例 4:</strong></p>
+<p><strong>输入:</strong> grid = [".."], d = 1</p>
+<p><strong>输出:</strong> 4</p>
+<p><strong>解释:</strong></p>
+<p>可能的路径为：</p>
+<pre><code>.1 
+</code></pre>
+<pre><code>1. 
+</code></pre>
+<pre><code>12 
+</code></pre>
+<pre><code>21 
+</code></pre>
+<p><strong>提示:</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= n == grid.length &lt;= 750</code></p>
+</li>
+<li>
+<p><code>1 &lt;= m == grid[i].length &lt;= 750</code></p>
+</li>
+<li>
+<p><code>grid[i][j]</code> 为 <code>'.'</code> 或 <code>'#'</code>。</p>
+</li>
+<li>
+<p><code>1 &lt;= d &lt;= 750</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>统计在矩形格子里移动的路径数目</strong>。它被标记为「数组、动态规划、矩阵、前缀和」，难度为「困难」。</p>
+<p>第一层思考：把“求一个最优值/方案数”转成“求一组状态的值”。先确定最后一步从哪里来，再倒推状态转移；用表格保存重叠子问题的答案，避免重复搜索。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>动态规划</strong>。形式化建模如下：</p>
+<p>设状态集合为 $S$，$dp[s]$ 表示到达状态 $s$ 的最优值或方案数。转移写作
+$$dp[s]=\operatorname*{opt}_{t\in \operatorname{pre}(s)}\lbrace dp[t]\oplus w(t,s)\rbrace,$$
+其中 $\operatorname{pre}(s)$ 是前驱集合，$\oplus$ 依题意取加、取最小或计数相加。初始状态满足 $dp[s_0]=base$，最终答案是目标状态的值。</p>
+<p><img alt="动态规划结构示意图" src="../assets/diagrams/dp.svg" /></p>
+<p><em>图：状态依赖图：先算前驱，再算当前状态。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>定义状态与答案的对应关系</li>
+<li>写出转移方程和初值</li>
+<li>按依赖顺序递推</li>
+<li>从目标状态取答案</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">from typing import List
+
+class Solution:
+    def numberOfRoutes(self, grid: List[str], d: int) -&gt; int:
+        MOD = 10**9 + 7
+        n, m = len(grid), len(grid[0])
+        hmax = int((d * d - 1) ** 0.5) if d &gt;= 1 else 0
+        while (hmax + 1) ** 2 + 1 &lt;= d * d:
+            hmax += 1
+        while hmax ** 2 + 1 &gt; d * d:
+            hmax -= 1
+
+        base = [0] * m
+        for j in range(m):
+            if grid[n - 1][j] == '.':
+                base[j] = 1
+
+        def horiz(arr, lim):
+            out = [0] * m
+            pre = [0] * (m + 1)
+            for j in range(m):
+                pre[j + 1] = (pre[j] + arr[j]) % MOD
+            for j in range(m):
+                l = j - lim
+                if l &lt; 0:
+                    l = 0
+                r = j + lim
+                if r &gt;= m:
+                    r = m - 1
+                out[j] = (pre[r + 1] - pre[l] - arr[j]) % MOD
+            return out
+
+        side = horiz(base, d)
+        for j in range(m):
+            if grid[n - 1][j] == '#':
+                side[j] = 0
+
+        for i in range(n - 2, -1, -1):
+            below = [(base[j] + side[j]) % MOD for j in range(m)]
+            pre = [0] * (m + 1)
+            for j in range(m):
+                pre[j + 1] = (pre[j] + below[j]) % MOD
+            nb = [0] * m
+            for j in range(m):
+                if grid[i][j] == '#':
+                    continue
+                l = j - hmax
+                if l &lt; 0:
+                    l = 0
+                r = j + hmax
+                if r &gt;= m:
+                    r = m - 1
+                if l &lt;= r:
+                    nb[j] = (pre[r + 1] - pre[l]) % MOD
+            ns = horiz(nb, d)
+            for j in range(m):
+                if grid[i][j] == '#':
+                    ns[j] = 0
+            base, side = nb, ns
+
+        return (sum(base) + sum(side)) % MOD
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 3 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>11 处循环；首个循环在第 8 行：<code>while (hmax + 1) ** 2 + 1 &lt;= d * d:</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>10 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>数组/表结构承载状态</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 31 行 <code>return out</code>；第 61 行 <code>return (sum(base) + sum(side)) % MOD</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 动态规划 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>归纳假设：所有前驱状态的最优值已正确。转移枚举了到达当前状态的最后一步，故不漏解；取最优或计数相加保持最优性/计数完备性。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(状态数 × 单状态转移数)，常见为 O(n)、O(n²) 或 O(n·W)</li>
+<li><strong>空间</strong>：O(状态数)，可用滚动数组压缩</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>初始化是否覆盖空状态/长度为 1 的状态</li>
+<li>转移顺序是否保证前驱先算</li>
+<li>答案取最大值还是计数相加</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：统计在矩形格子里移动的路径数目&quot;] --&gt; B[&quot;抽象：动态规划&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>动态规划</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="3796-find-maximum-value-in-a-constrained-sequence.html"><small>← 上一题</small><strong>3796. 找到带限制序列的最大值</strong></a><a class="article-nav-link" href="3798-largest-even-number.html"><small>下一题 →</small><strong>3798. 最大的偶数</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

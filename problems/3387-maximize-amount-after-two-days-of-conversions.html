@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3387. 两天自由外汇交易后的最大货币数 · LeetCode 全解档案</title>
+<meta name="description" content="3387. 两天自由外汇交易后的最大货币数 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/3387-maximize-amount-after-two-days-of-conversions.html">
+<meta property="og:title" content="3387. 两天自由外汇交易后的最大货币数">
+<meta property="og:description" content="3387. 两天自由外汇交易后的最大货币数 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/3387-maximize-amount-after-two-days-of-conversions.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat02">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">图论</span></div>
+<h1>3387. 两天自由外汇交易后的最大货币数</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=深度优先搜索">深度优先搜索</a><a class="chip" href="../index.html?tag=广度优先搜索">广度优先搜索</a><a class="chip" href="../index.html?tag=图">图</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=字符串">字符串</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/maximize-amount-after-two-days-of-conversions/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：深度优先搜索 · 广度优先搜索 · 图 · 数组 · 字符串　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/maximize-amount-after-two-days-of-conversions/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个字符串 <code>initialCurrency</code>，表示初始货币类型，并且你一开始拥有 <code>1.0</code> 单位的 <code>initialCurrency</code>。</p>
+<p>另给你四个数组，分别表示货币对（字符串）和汇率（实数）：</p>
+<ul>
+<li>
+<p><code>pairs1[i] = [startCurrency&lt;sub&gt;i&lt;/sub&gt;, targetCurrency&lt;sub&gt;i&lt;/sub&gt;]</code> 表示在 <strong>第 1 天</strong>，可以按照汇率 <code>rates1[i]</code> 将 <code>startCurrency&lt;sub&gt;i&lt;/sub&gt;</code> 转换为 <code>targetCurrency&lt;sub&gt;i&lt;/sub&gt;</code>。</p>
+</li>
+<li>
+<p><code>pairs2[i] = [startCurrency&lt;sub&gt;i&lt;/sub&gt;, targetCurrency&lt;sub&gt;i&lt;/sub&gt;]</code> 表示在 <strong>第 2 天</strong>，可以按照汇率 <code>rates2[i]</code> 将 <code>startCurrency&lt;sub&gt;i&lt;/sub&gt;</code> 转换为 <code>targetCurrency&lt;sub&gt;i&lt;/sub&gt;</code>。</p>
+</li>
+<li>
+<p>此外，每种 <code>targetCurrency</code> 都可以以汇率 <code>1 / rate</code> 转换回对应的 <code>startCurrency</code>。</p>
+</li>
+</ul>
+<p>你可以在 <strong>第 1 天</strong>使用 <code>rates1</code> 进行任意次数的兑换（包括 0 次），然后在 <strong>第 2 天</strong>使用 <code>rates2</code> 再进行任意次数的兑换（包括 0 次）。</p>
+<p>返回在两天兑换后，最大可能拥有的 <code>initialCurrency</code> 的数量。</p>
+<p><strong>注意：</strong>汇率是有效的，并且第 1 天和第 2 天的汇率之间相互独立，不会产生矛盾。</p>
+<p><strong>示例 1：</strong></p>
+<p><strong>输入：</strong> initialCurrency = "EUR", pairs1 = [["EUR","USD"],["USD","JPY"]], rates1 = [2.0,3.0], pairs2 = [["JPY","USD"],["USD","CHF"],["CHF","EUR"]], rates2 = [4.0,5.0,6.0]</p>
+<p><strong>输出：</strong> 720.00000</p>
+<p><strong>解释：</strong></p>
+<p>根据题目要求，需要最大化最终的 <strong>EUR</strong> 数量，从 1.0 <strong>EUR</strong> 开始：</p>
+<ul>
+<li>
+<p><strong>第 1 天：</strong></p>
+</li>
+<li>
+<p>将 <strong>EUR</strong> 换成 <strong>USD</strong>，得到 2.0 <strong>USD</strong>。</p>
+</li>
+<li>
+<p>将 <strong>USD</strong> 换成 <strong>JPY</strong>，得到 6.0 <strong>JPY</strong>。</p>
+</li>
+<li>
+<p><strong>第 2 天：</strong></p>
+</li>
+<li>
+<p>将 <strong>JPY</strong> 换成 <strong>USD</strong>，得到 24.0 <strong>USD</strong>。</p>
+</li>
+<li>
+<p>将 <strong>USD</strong> 换成 <strong>CHF</strong>，得到 120.0 <strong>CHF</strong>。</p>
+</li>
+<li>
+<p>最后将 <strong>CHF</strong> 换回 <strong>EUR</strong>，得到 720.0 <strong>EUR</strong>。</p>
+</li>
+</ul>
+<p><strong>示例 2：</strong></p>
+<p><strong>输入：</strong> initialCurrency = "NGN", pairs1 = [["NGN","EUR"]], rates1 = [9.0], pairs2 = [["NGN","EUR"]], rates2 = [6.0]</p>
+<p><strong>输出：</strong> 1.50000</p>
+<p><strong>解释：</strong></p>
+<p>在第 1 天将 <strong>NGN</strong> 换成 <strong>EUR</strong>，并在第 2 天用反向汇率将 <strong>EUR</strong> 换回 <strong>NGN</strong>，可以最大化最终的 <strong>NGN</strong> 数量。</p>
+<p><strong>示例 3：</strong></p>
+<p><strong>输入：</strong> initialCurrency = "USD", pairs1 = [["USD","EUR"]], rates1 = [1.0], pairs2 = [["EUR","JPY"]], rates2 = [10.0]</p>
+<p><strong>输出：</strong> 1.00000</p>
+<p><strong>解释：</strong></p>
+<p>在这个例子中，不需要在任何一天进行任何兑换。</p>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= initialCurrency.length &lt;= 3</code></p>
+</li>
+<li>
+<p><code>initialCurrency</code> 仅由大写英文字母组成。</p>
+</li>
+<li>
+<p><code>1 &lt;= n == pairs1.length &lt;= 10</code></p>
+</li>
+<li>
+<p><code>1 &lt;= m == pairs2.length &lt;= 10</code></p>
+</li>
+<li>
+<p><code>pairs1[i] == [startCurrency&lt;sub&gt;i&lt;/sub&gt;, targetCurrency&lt;sub&gt;i&lt;/sub&gt;]</code></p>
+</li>
+<li>
+<p><code>pairs2[i] == [startCurrency&lt;sub&gt;i&lt;/sub&gt;, targetCurrency&lt;sub&gt;i&lt;/sub&gt;]</code></p>
+</li>
+<li>
+<p><code>1 &lt;= startCurrency&lt;sub&gt;i&lt;/sub&gt;.length, targetCurrency&lt;sub&gt;i&lt;/sub&gt;.length &lt;= 3</code></p>
+</li>
+<li>
+<p><code>startCurrency&lt;sub&gt;i&lt;/sub&gt;</code> 和 <code>targetCurrency&lt;sub&gt;i&lt;/sub&gt;</code> 仅由大写英文字母组成。</p>
+</li>
+<li>
+<p><code>rates1.length == n</code></p>
+</li>
+<li>
+<p><code>rates2.length == m</code></p>
+</li>
+<li>
+<p><code>1.0 &lt;= rates1[i], rates2[i] &lt;= 10.0</code></p>
+</li>
+<li>
+<p>输入保证两个转换图在各自的天数中没有矛盾或循环。</p>
+</li>
+<li>
+<p>输入保证输出 <strong>最大</strong> 为 <code>5 * 10¹⁰</code>。</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>两天自由外汇交易后的最大货币数</strong>。它被标记为「深度优先搜索、广度优先搜索、图、数组」，难度为「中等」。</p>
+<p>第一层思考：把元素间关系写成边，问题就从“枚举组合”转为“在图上传播信息”。先确认是有向/无向、带权/无权，再选择遍历、最短路或连通性工具。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>图论</strong>。形式化建模如下：</p>
+<p>图 $G=(V,E)$，边权 $w:E\to\mathbb{R}$。BFS 按层扩展，满足
+$$dist[v]=dist[u]+1,\quad (u,v)\in E,$$
+得到无权图最短路；带权非负边使用 Dijkstra 的松弛
+$$dist[v]=\min(dist[v],dist[u]+w(u,v)).$$
+连通分量则等价于顶点集上的等价关系。</p>
+<p><img alt="图论结构示意图" src="../assets/diagrams/graph.svg" /></p>
+<p><em>图：图模型：顶点是对象，边是关系或代价。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>建图并确定边权</li>
+<li>选择 BFS/DFS/最短路</li>
+<li>维护距离或访问标记</li>
+<li>汇总连通块或目标点</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def maxAmount(self, initialCurrency: str, pairs1: List[List[str]], rates1: List[float], pairs2: List[List[str]], rates2: List[float]) -&gt; float:
+        def build(pairs, rates):
+            g = {}
+            for (a, b), r in zip(pairs, rates):
+                g.setdefault(a, []).append((b, r))
+                g.setdefault(b, []).append((a, 1.0 / r))
+            return g
+        g1 = build(pairs1, rates1)
+        g2 = build(pairs2, rates2)
+        amt1 = {initialCurrency: 1.0}
+        def dfs1(v, val, seen):
+            for u, r in g1.get(v, []):
+                if u in seen:
+                    continue
+                nv = val * r
+                if nv &gt; amt1.get(u, 0.0):
+                    amt1[u] = nv
+                seen.add(u)
+                dfs1(u, nv, seen)
+                seen.remove(u)
+        dfs1(initialCurrency, 1.0, {initialCurrency})
+        best = amt1.get(initialCurrency, 1.0)
+        def dfs2(v, val, seen, days):
+            nonlocal best
+            if v == initialCurrency and days &gt; 0:
+                best = max(best, val)
+            for u, r in g2.get(v, []):
+                if u in seen:
+                    continue
+                seen.add(u)
+                dfs2(u, val * r, seen, days + 1)
+                seen.remove(u)
+        for c, a in amt1.items():
+            dfs2(c, a, {c}, 0)
+        return best
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>4 处循环；首个循环在第 5 行：<code>for (a, b), r in zip(pairs, rates):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>4 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 8 行 <code>return g</code>；第 36 行 <code>return best</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 图论 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>BFS 按距离分层，首次到达即最短；Dijkstra 每次取出当前最小未确定点，非负边保证其距离不再被改进。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(|V| + |E|)（BFS/DFS）或 O(|E| log |V|)（最短路）</li>
+<li><strong>空间</strong>：O(|V| + |E|)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>重边与自环</li>
+<li>节点编号 0/1 基准</li>
+<li>非连通图</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：两天自由外汇交易后的最大货币数&quot;] --&gt; B[&quot;抽象：图论&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>图论</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="3386-button-with-longest-push-time.html"><small>← 上一题</small><strong>3386. 按下时间最长的按钮</strong></a><a class="article-nav-link" href="3388-count-beautiful-splits-in-an-array.html"><small>下一题 →</small><strong>3388. 统计数组中的美丽分割</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

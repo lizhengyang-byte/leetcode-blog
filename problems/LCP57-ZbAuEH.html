@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LCP 57. 打地鼠 · LeetCode 全解档案</title>
+<meta name="description" content="LCP 57. 打地鼠 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/LCP57-ZbAuEH.html">
+<meta property="og:title" content="LCP 57. 打地鼠">
+<meta property="og:description" content="LCP 57. 打地鼠 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/LCP57-ZbAuEH.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat01">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">动态规划</span></div>
+<h1>LCP 57. 打地鼠</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=动态规划">动态规划</a><a class="chip" href="../index.html?tag=矩阵">矩阵</a><a class="chip" href="../index.html?tag=排序">排序</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/ZbAuEH/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：数组 · 动态规划 · 矩阵 · 排序　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/ZbAuEH/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>欢迎各位勇者来到力扣城，本次试炼主题为「打地鼠」。
+<img alt="middle_img_v2_d5d09656-0616-4a80-845e-ece461c5ba9g.png" height="200px" src="https://pic.leetcode.cn/1650273183-nZIijm-middle_img_v2_d5d09656-0616-4a80-845e-ece461c5ba9g.png" />
+勇者面前有一个大小为 <code>3*3</code> 的打地鼠游戏机，地鼠将随机出现在各个位置，<code>moles[i] = [t,x,y]</code> 表示在第 <code>t</code> 秒会有地鼠出现在 <code>(x,y)</code> 位置上，并于第 <code>t+1</code> 秒该地鼠消失。</p>
+<p>勇者有一把可敲打地鼠的锤子，初始时刻（即第 <code>0</code> 秒）锤子位于正中间的格子 <code>(1,1)</code>，锤子的使用规则如下：
+- 锤子每经过 <code>1</code> 秒可以往上、下、左、右中的一个方向移动一格，也可以不移动
+- 锤子只可敲击所在格子的地鼠，<strong>敲击不耗时</strong></p>
+<p>请返回勇者<strong>最多</strong>能够敲击多少只地鼠。</p>
+<p><strong>注意：</strong> 
+- 输入用例保证在相同时间相同位置最多仅有一只地鼠</p>
+<p><strong>示例 1：</strong></p>
+<blockquote>
+<p>输入： <code>moles = [[1,1,0],[2,0,1],[4,2,2]]</code></p>
+<p>输出： <code>2</code></p>
+<p>解释：
+第 0 秒，锤子位于 (1,1)
+第 1 秒，锤子移动至 (1,0) 并敲击地鼠
+第 2 秒，锤子移动至 (2,0)
+第 3 秒，锤子移动至 (2,1)
+第 4 秒，锤子移动至 (2,2) 并敲击地鼠
+因此勇者最多可敲击 2 只地鼠</p>
+</blockquote>
+<p><strong>示例 2：</strong></p>
+<blockquote>
+<p>输入：<code>moles = [[2,0,2],[5,2,0],[4,1,0],[1,2,1],[3,0,2]]</code></p>
+<p>输出：<code>3</code></p>
+<p>解释：
+第 0 秒，锤子位于 (1,1)
+第 1 秒，锤子移动至 (2,1) 并敲击地鼠
+第 2 秒，锤子移动至 (1,1)
+第 3 秒，锤子移动至 (1,0)
+第 4 秒，锤子在 (1,0) 不移动并敲击地鼠
+第 5 秒，锤子移动至 (2,0) 并敲击地鼠
+因此勇者最多可敲击 3 只地鼠</p>
+</blockquote>
+<p><strong>示例 3：</strong></p>
+<blockquote>
+<p>输入：<code>moles = [[0,1,0],[0,0,1]]</code></p>
+<p>输出：<code>0</code></p>
+<p>解释：
+第 0 秒，锤子初始位于 (1,1)，此时并不能敲击 (1,0)、(0,1) 位置处的地鼠</p>
+</blockquote>
+<p><strong>提示：</strong>
++ <code>1 &lt;= moles.length &lt;= 10^5</code>
++ <code>moles[i].length == 3</code>
++ <code>0 &lt;= moles[i][0] &lt;= 10^9</code>
++ <code>0 &lt;= moles[i][1], moles[i][2] &lt; 3</code></p>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>打地鼠</strong>。它被标记为「数组、动态规划、矩阵、排序」，难度为「困难」。</p>
+<p>第一层思考：把“求一个最优值/方案数”转成“求一组状态的值”。先确定最后一步从哪里来，再倒推状态转移；用表格保存重叠子问题的答案，避免重复搜索。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>动态规划</strong>。形式化建模如下：</p>
+<p>设状态集合为 $S$，$dp[s]$ 表示到达状态 $s$ 的最优值或方案数。转移写作
+$$dp[s]=\operatorname*{opt}_{t\in \operatorname{pre}(s)}\lbrace dp[t]\oplus w(t,s)\rbrace,$$
+其中 $\operatorname{pre}(s)$ 是前驱集合，$\oplus$ 依题意取加、取最小或计数相加。初始状态满足 $dp[s_0]=base$，最终答案是目标状态的值。</p>
+<p><img alt="动态规划结构示意图" src="../assets/diagrams/dp.svg" /></p>
+<p><em>图：状态依赖图：先算前驱，再算当前状态。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>定义状态与答案的对应关系</li>
+<li>写出转移方程和初值</li>
+<li>按依赖顺序递推</li>
+<li>从目标状态取答案</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">from typing import List
+
+class Solution:
+    def getMaximumNumber(self, moles: List[List[int]]) -&gt; int:
+        moles.sort()
+        NEG = -10**9
+        dp = [NEG] * 9
+        dp[4] = 0
+        prev = 0
+        i = 0
+        n = len(moles)
+        while i &lt; n:
+            t = moles[i][0]
+            dt = t - prev
+            best = [NEG] * 9
+            for p in range(9):
+                r, c = divmod(p, 3)
+                v = NEG
+                for q in range(9):
+                    if dp[q] &lt;= NEG:
+                        continue
+                    rq, cq = divmod(q, 3)
+                    if abs(r - rq) + abs(c - cq) &lt;= dt:
+                        if dp[q] &gt; v:
+                            v = dp[q]
+                best[p] = v
+            j = i
+            hit = set()
+            while j &lt; n and moles[j][0] == t:
+                hit.add(moles[j][1] * 3 + moles[j][2])
+                j += 1
+            dp = best
+            for p in hit:
+                if dp[p] &gt; NEG:
+                    dp[p] += 1
+            prev = t
+            i = j
+        return max(dp)
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 3 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>5 处循环；首个循环在第 12 行：<code>while i &lt; n:</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>4 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>数组/表结构承载状态；哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 38 行 <code>return max(dp)</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 动态规划 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>归纳假设：所有前驱状态的最优值已正确。转移枚举了到达当前状态的最后一步，故不漏解；取最优或计数相加保持最优性/计数完备性。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(状态数 × 单状态转移数)，常见为 O(n)、O(n²) 或 O(n·W)</li>
+<li><strong>空间</strong>：O(状态数)，可用滚动数组压缩</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>初始化是否覆盖空状态/长度为 1 的状态</li>
+<li>转移顺序是否保证前驱先算</li>
+<li>答案取最大值还是计数相加</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：打地鼠&quot;] --&gt; B[&quot;抽象：动态规划&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>动态规划</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="LCP56-6UEx57.html"><small>← 上一题</small><strong>LCP 56. 信物传送</strong></a><a class="article-nav-link" href="LCP58-De4qBB.html"><small>下一题 →</small><strong>LCP 58. 积木拼接</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

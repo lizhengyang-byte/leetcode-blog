@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>502. IPO · LeetCode 全解档案</title>
+<meta name="description" content="502. IPO 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/502-ipo.html">
+<meta property="og:title" content="502. IPO">
+<meta property="og:description" content="502. IPO 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/502-ipo.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat08">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">堆与有序集合</span></div>
+<h1>502. IPO</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=贪心">贪心</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=排序">排序</a><a class="chip" href="../index.html?tag=堆">堆</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/ipo/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：贪心 · 数组 · 排序 · 堆　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/ipo/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>假设 力扣（LeetCode）即将开始 <strong>IPO</strong> 。为了以更高的价格将股票卖给风险投资公司，力扣 希望在 IPO 之前开展一些项目以增加其资本。 由于资源有限，它只能在 IPO 之前完成最多 <code>k</code> 个不同的项目。帮助 力扣 设计完成最多 <code>k</code> 个不同项目后得到最大总资本的方式。</p>
+<p>给你 <code>n</code> 个项目。对于每个项目 <code>i</code><strong></strong>，它都有一个纯利润 <code>profits[i]</code> ，和启动该项目需要的最小资本 <code>capital[i]</code> 。</p>
+<p>最初，你的资本为 <code>w</code> 。当你完成一个项目时，你将获得纯利润，且利润将被添加到你的总资本中。</p>
+<p>总而言之，从给定项目中选择 <strong>最多</strong> <code>k</code> 个不同项目的列表，以 <strong>最大化最终资本</strong> ，并输出最终可获得的最多资本。</p>
+<p>答案保证在 32 位有符号整数范围内。</p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：k = 2, w = 0, profits = [1,2,3], capital = [0,1,1]
+输出：4
+解释：
+由于你的初始资本为 0，你仅可以从 0 号项目开始。
+在完成后，你将获得 1 的利润，你的总资本将变为 1。
+此时你可以选择开始 1 号或 2 号项目。
+由于你最多可以选择两个项目，所以你需要完成 2 号项目以获得最大的资本。
+因此，输出最后最大化的资本，为 0 + 1 + 3 = 4。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：k = 3, w = 0, profits = [1,2,3], capital = [0,1,2]
+输出：6
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= k &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>0 &lt;= w &lt;= 10⁹</code></p>
+</li>
+<li>
+<p><code>n == profits.length</code></p>
+</li>
+<li>
+<p><code>n == capital.length</code></p>
+</li>
+<li>
+<p><code>1 &lt;= n &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>0 &lt;= profits[i] &lt;= 10⁴</code></p>
+</li>
+<li>
+<p><code>0 &lt;= capital[i] &lt;= 10⁹</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>IPO</strong>。它被标记为「贪心、数组、排序、堆」，难度为「困难」。</p>
+<p>第一层思考：每次只需要当前最小/最大候选，而不需要完整排序。堆用局部有序性换取更低的维护成本；有序集合则支持排名与前后驱查询。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>堆与有序集合</strong>。形式化建模如下：</p>
+<p>堆维护偏序：父节点不大于（或不小于）子节点。插入与删除堆顶的代价为 $O(\log n)$，取极值为 $O(1)$。若只需前 $k$ 个候选，保留大小为 $k$ 的堆即可把空间压到 $O(k)$。</p>
+<p><img alt="堆与有序集合结构示意图" src="../assets/diagrams/heap.svg" /></p>
+<p><em>图：局部堆序：堆顶始终是当前最优候选。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>选择极值方向</li>
+<li>维护容量或堆序</li>
+<li>弹出无效候选</li>
+<li>取堆顶作为答案</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">from typing import List, Optional
+import heapq
+
+class Solution:
+    def findMaximizedCapital(self, k: int, w: int, profits: List[int], capital: List[int]) -&gt; int:
+        projects = sorted(zip(capital, profits))
+        heap = []
+        i = 0
+        n = len(projects)
+        for _ in range(k):
+            while i &lt; n and projects[i][0] &lt;= w:
+                heapq.heappush(heap, -projects[i][1])
+                i += 1
+            if not heap:
+                break
+            w -= heapq.heappop(heap)
+        return w
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 4 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>2 处循环；首个循环在第 10 行：<code>for _ in range(k):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>1 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>堆维护候选顺序</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 17 行 <code>return w</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 堆与有序集合 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>堆序保证堆顶是当前极值；每次弹出后下沉恢复堆序，因此连续取出的序列单调。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(n log n)（堆操作）或 O(n log k)</li>
+<li><strong>空间</strong>：O(n) 或 O(k)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>堆顶为空</li>
+<li>相同优先级元素的稳定性</li>
+<li>容量 k 大于元素数</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：IPO&quot;] --&gt; B[&quot;抽象：堆与有序集合&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>堆与有序集合</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="501-find-mode-in-binary-search-tree.html"><small>← 上一题</small><strong>501. 二叉搜索树中的众数</strong></a><a class="article-nav-link" href="503-next-greater-element-ii.html"><small>下一题 →</small><strong>503. 下一个更大元素 II</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

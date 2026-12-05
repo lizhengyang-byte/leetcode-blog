@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3480. 删除一个冲突对后最大子数组数目 · LeetCode 全解档案</title>
+<meta name="description" content="3480. 删除一个冲突对后最大子数组数目 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/3480-maximize-subarrays-after-removing-one-conflicting-pair.html">
+<meta property="og:title" content="3480. 删除一个冲突对后最大子数组数目">
+<meta property="og:description" content="3480. 删除一个冲突对后最大子数组数目 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/3480-maximize-subarrays-after-removing-one-conflicting-pair.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat06">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">树与递归</span></div>
+<h1>3480. 删除一个冲突对后最大子数组数目</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=线段树">线段树</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=枚举">枚举</a><a class="chip" href="../index.html?tag=前缀和">前缀和</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/maximize-subarrays-after-removing-one-conflicting-pair/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：线段树 · 数组 · 枚举 · 前缀和　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/maximize-subarrays-after-removing-one-conflicting-pair/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个整数 <code>n</code>，表示一个包含从 <code>1</code> 到 <code>n</code> 按顺序排列的整数数组 <code>nums</code>。此外，给你一个二维数组 <code>conflictingPairs</code>，其中 <code>conflictingPairs[i] = [a, b]</code> 表示 <code>a</code> 和 <code>b</code> 形成一个冲突对。</p>
+<p>从 <code>conflictingPairs</code> 中删除 <strong>恰好</strong> 一个元素。然后，计算数组 <code>nums</code> 中的非空子数组数量，这些子数组都不能同时包含任何剩余冲突对 <code>[a, b]</code> 中的 <code>a</code> 和 <code>b</code>。</p>
+<p>返回删除 <strong>恰好</strong> 一个冲突对后可能得到的 <strong>最大</strong> 子数组数量。</p>
+<p><strong>子数组</strong> 是数组中一个连续的 <strong>非空</strong> 元素序列。</p>
+<p><strong>示例 1</strong></p>
+<p><strong>输入：</strong> n = 4, conflictingPairs = [[2,3],[1,4]]</p>
+<p><strong>输出：</strong> 9</p>
+<p><strong>解释：</strong></p>
+<ul>
+<li>
+<p>从 <code>conflictingPairs</code> 中删除 <code>[2, 3]</code>。现在，<code>conflictingPairs = [[1, 4]]</code>。</p>
+</li>
+<li>
+<p>在 <code>nums</code> 中，存在 9 个子数组，其中 <code>[1, 4]</code> 不会一起出现。它们分别是 <code>[1]</code>，<code>[2]</code>，<code>[3]</code>，<code>[4]</code>，<code>[1, 2]</code>，<code>[2, 3]</code>，<code>[3, 4]</code>，<code>[1, 2, 3]</code> 和 <code>[2, 3, 4]</code>。</p>
+</li>
+<li>
+<p>删除 <code>conflictingPairs</code> 中一个元素后，能够得到的最大子数组数量是 9。</p>
+</li>
+</ul>
+<p><strong>示例 2</strong></p>
+<p><strong>输入：</strong> n = 5, conflictingPairs = [[1,2],[2,5],[3,5]]</p>
+<p><strong>输出：</strong> 12</p>
+<p><strong>解释：</strong></p>
+<ul>
+<li>
+<p>从 <code>conflictingPairs</code> 中删除 <code>[1, 2]</code>。现在，<code>conflictingPairs = [[2, 5], [3, 5]]</code>。</p>
+</li>
+<li>
+<p>在 <code>nums</code> 中，存在 12 个子数组，其中 <code>[2, 5]</code> 和 <code>[3, 5]</code> 不会同时出现。</p>
+</li>
+<li>
+<p>删除 <code>conflictingPairs</code> 中一个元素后，能够得到的最大子数组数量是 12。</p>
+</li>
+</ul>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>2 &lt;= n &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>1 &lt;= conflictingPairs.length &lt;= 2 * n</code></p>
+</li>
+<li>
+<p><code>conflictingPairs[i].length == 2</code></p>
+</li>
+<li>
+<p><code>1 &lt;= conflictingPairs[i][j] &lt;= n</code></p>
+</li>
+<li>
+<p><code>conflictingPairs[i][0] != conflictingPairs[i][1]</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>删除一个冲突对后最大子数组数目</strong>。它被标记为「线段树、数组、枚举、前缀和」，难度为「困难」。</p>
+<p>第一层思考：树的结构天然递归：整棵树的答案由若干子树的答案组合而成。先定义子问题返回什么，再决定先序、后序或层序合并。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>树与递归</strong>。形式化建模如下：</p>
+<p>以 $u$ 为根的子树记为 $T(u)$。若子问题的解为 $F(u)$，常见合并式为
+$$F(u)=\bigoplus_{v\in child(u)} F(v)\ \oplus\ val(u),$$
+其中 $\oplus$ 依题意取和、最值或计数。递归深度等于树高 $h$，最坏 $h=n$。</p>
+<p><img alt="树与递归结构示意图" src="../assets/diagrams/tree.svg" /></p>
+<p><em>图：子树分解：递归返回值合并为父节点答案。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>定义递归函数返回值</li>
+<li>处理空节点</li>
+<li>递归子树并合并</li>
+<li>返回当前子树答案</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def maxSubarrays(self, n: int, conflictingPairs: List[List[int]]) -&gt; int:
+        byB = [[] for _ in range(n + 1)]
+        for pid, (a, b) in enumerate(conflictingPairs):
+            if a &gt; b:
+                a, b = b, a
+            byB[b].append((pid, a))
+        base = 0
+        top1 = 0; top2 = 0; top1id = -1
+        gain = {}
+        for r in range(1, n + 1):
+            for pid, a in byB[r]:
+                if a &gt;= top1:
+                    top2 = top1; top1 = a; top1id = pid
+                elif a &gt; top2:
+                    top2 = a
+            base += r - top1
+            if top1id &gt;= 0:
+                gain[top1id] = gain.get(top1id, 0) + (top1 - top2)
+        return base + (max(gain.values()) if gain else 0)
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>4 处循环；首个循环在第 3 行：<code>byB = [[] for _ in range(n + 1)]</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>5 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 20 行 <code>return base + (max(gain.values()) if gain else 0)</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 树与递归 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>对树高归纳：叶子直接成立；若所有子树答案正确，则父节点按定义合并后正确。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(n)（每个节点访问常数次）或 O(n log n)</li>
+<li><strong>空间</strong>：O(h) 递归栈，h 为树高</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>空节点</li>
+<li>单节点</li>
+<li>递归深度与栈溢出</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：删除一个冲突对后最大子数组数目&quot;] --&gt; B[&quot;抽象：树与递归&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>树与递归</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="3479-fruits-into-baskets-iii.html"><small>← 上一题</small><strong>3479. 水果成篮 III</strong></a><a class="article-nav-link" href="3482-analyze-organization-hierarchy.html"><small>下一题 →</small><strong>3482. 分析组织层级</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

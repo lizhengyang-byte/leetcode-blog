@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2211. 统计道路上的碰撞次数 · LeetCode 全解档案</title>
+<meta name="description" content="2211. 统计道路上的碰撞次数 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/2211-count-collisions-on-a-road.html">
+<meta property="og:title" content="2211. 统计道路上的碰撞次数">
+<meta property="og:description" content="2211. 统计道路上的碰撞次数 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/2211-count-collisions-on-a-road.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat07">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">字符串</span></div>
+<h1>2211. 统计道路上的碰撞次数</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=栈">栈</a><a class="chip" href="../index.html?tag=字符串">字符串</a><a class="chip" href="../index.html?tag=模拟">模拟</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/count-collisions-on-a-road/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：栈 · 字符串 · 模拟　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/count-collisions-on-a-road/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>在一条无限长的公路上有 <code>n</code> 辆汽车正在行驶。汽车按从左到右的顺序按从 <code>0</code> 到 <code>n - 1</code> 编号，每辆车都在一个 <strong>独特的</strong> 位置。</p>
+<p>给你一个下标从 <strong>0</strong> 开始的字符串 <code>directions</code> ，长度为 <code>n</code> 。<code>directions[i]</code> 可以是 <code>'L'</code>、<code>'R'</code> 或 <code>'S'</code> 分别表示第 <code>i</code> 辆车是向 <strong>左</strong> 、向 <strong>右</strong> 或者 <strong>停留</strong> 在当前位置。每辆车移动时 <strong>速度相同</strong> 。</p>
+<p>碰撞次数可以按下述方式计算：</p>
+<ul>
+<li>
+<p>当两辆移动方向 <strong>相反</strong> 的车相撞时，碰撞次数加 <code>2</code> 。</p>
+</li>
+<li>
+<p>当一辆移动的车和一辆静止的车相撞时，碰撞次数加 <code>1</code> 。</p>
+</li>
+</ul>
+<p>碰撞发生后，涉及的车辆将无法继续移动并停留在碰撞位置。除此之外，汽车不能改变它们的状态或移动方向。</p>
+<p>返回在这条道路上发生的 <strong>碰撞总次数</strong> 。</p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：directions = &quot;RLRSLL&quot;
+输出：5
+解释：
+将会在道路上发生的碰撞列出如下：
+- 车 0 和车 1 会互相碰撞。由于它们按相反方向移动，碰撞数量变为 0 + 2 = 2 。
+- 车 2 和车 3 会互相碰撞。由于 3 是静止的，碰撞数量变为 2 + 1 = 3 。
+- 车 3 和车 4 会互相碰撞。由于 3 是静止的，碰撞数量变为 3 + 1 = 4 。
+- 车 4 和车 5 会互相碰撞。在车 4 和车 3 碰撞之后，车 4 会待在碰撞位置，接着和车 5 碰撞。碰撞数量变为 4 + 1 = 5 。
+因此，将会在道路上发生的碰撞总次数是 5 。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：directions = &quot;LLRR&quot;
+输出：0
+解释：
+不存在会发生碰撞的车辆。因此，将会在道路上发生的碰撞总次数是 0 。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= directions.length &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>directions[i]</code> 的值为 <code>'L'</code>、<code>'R'</code> 或 <code>'S'</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>统计道路上的碰撞次数</strong>。它被标记为「栈、字符串、模拟」，难度为「中等」。</p>
+<p>第一层思考：字符串问题的核心是“前缀/后缀/模式”的复用。哈希、KMP、字典树或后缀结构都是把重复比较压缩成可复用的信息。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>字符串</strong>。形式化建模如下：</p>
+<p>字符串 $s=s_0s_1\cdots s_{n-1}$ 的前缀函数定义为
+$$\pi[i]=\max\lbrace k&lt;i: s[0..k-1]=s[i-k+1..i]\rbrace.$$
+它刻画“既是前缀又是后缀”的最长长度，使模式匹配在均摊 $O(n)$ 内完成。</p>
+<p><img alt="字符串结构示意图" src="../assets/diagrams/string.svg" /></p>
+<p><em>图：前缀复用：预处理模式，文本指针不回溯。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>确定前缀/模式结构</li>
+<li>预处理哈希或前缀函数</li>
+<li>线性扫描匹配</li>
+<li>汇总匹配位置</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def countCollisions(self, directions):
+        n=len(directions)
+        c=0
+        seen_SR=[False]*n; f=False
+        for i in range(n):
+            seen_SR[i]=f
+            if directions[i] in 'SR': f=True
+        seen_SL=[False]*n; f=False
+        for i in range(n-1,-1,-1):
+            seen_SL[i]=f
+            if directions[i] in 'SL': f=True
+        for i,ch in enumerate(directions):
+            if ch=='R' and seen_SL[i]: c+=1
+            elif ch=='L' and seen_SR[i]: c+=1
+        return c
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>3 处循环；首个循环在第 6 行：<code>for i in range(n):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>4 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>数组/表结构承载状态</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 16 行 <code>return c</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 字符串 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>前缀函数保持“最长真前缀等于后缀”的定义；失配时沿 border 链回退不会跳过可行长度。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(n)（一次扫描）或 O(n log n)</li>
+<li><strong>空间</strong>：O(n)（前缀/后缀结构）</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>空串</li>
+<li>大小写与字符集</li>
+<li>前缀函数下标偏移</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：统计道路上的碰撞次数&quot;] --&gt; B[&quot;抽象：字符串&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>字符串</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="2210-count-hills-and-valleys-in-an-array.html"><small>← 上一题</small><strong>2210. 统计数组中峰和谷的数量</strong></a><a class="article-nav-link" href="2212-maximum-points-in-an-archery-competition.html"><small>下一题 →</small><strong>2212. 射箭比赛中的最大得分</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

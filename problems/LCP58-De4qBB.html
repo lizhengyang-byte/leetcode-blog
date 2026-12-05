@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LCP 58. 积木拼接 · LeetCode 全解档案</title>
+<meta name="description" content="LCP 58. 积木拼接 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/LCP58-De4qBB.html">
+<meta property="og:title" content="LCP 58. 积木拼接">
+<meta property="og:description" content="LCP 58. 积木拼接 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/LCP58-De4qBB.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat09">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">回溯与搜索</span><span class="deep-badge">深读</span></div>
+<h1>LCP 58. 积木拼接</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=回溯">回溯</a><a class="chip" href="../index.html?tag=矩阵">矩阵</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/De4qBB/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：数组 · 回溯 · 矩阵　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/De4qBB/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>欢迎各位勇者来到力扣城，本次试炼主题为「积木拼接」。
+勇者面前有 <code>6</code> 片积木（厚度均为 1），每片积木的形状记录于二维字符串数组 <code>shapes</code> 中，<code>shapes[i]</code> 表示第 <code>i</code> 片积木，其中 <code>1</code> 表示积木对应位置无空缺，<code>0</code> 表示积木对应位置有空缺。
+例如 <code>["010","111","010"]</code> 对应积木形状为
+<img alt="image.png" src="https://pic.leetcode.cn/1616125620-nXMCxX-image.png" /></p>
+<p>拼接积木的规则如下：
+- 积木片可以旋转、翻面
+- 积木片边缘必须完全吻合才能拼接在一起
+- <strong>每片积木片 <code>shapes[i]</code> 的中心点在拼接时必须处于正方体对应面的中心点</strong></p>
+<p>例如 <code>3*3</code>、<code>4*4</code> 的积木片的中心点如图所示（红色点）：
+<img alt="middle_img_v2_c2d91eb5-9beb-4c06-9726-f7dae149d86g.png" height="150px" src="https://pic.leetcode.cn/1650509082-wObiEp-middle_img_v2_c2d91eb5-9beb-4c06-9726-f7dae149d86g.png" /></p>
+<p>请返回这 6 片积木能否拼接成一个<strong>严丝合缝的正方体</strong>且每片积木正好对应正方体的一个面。</p>
+<p><strong>注意：</strong>
+- 输入确保每片积木均无空心情况（即输入数据保证对于大小 <code>N*N</code> 的 <code>shapes[i]</code>，内部的 <code>(N-2)*(N-2)</code> 的区域必然均为 1）
+- 输入确保每片积木的所有 <code>1</code> 位置均连通</p>
+<p><strong>示例 1：</strong></p>
+<blockquote>
+<p>输入：<code>shapes = [["000","110","000"],["110","011","000"],["110","011","110"],["000","010","111"],["011","111","011"],["011","010","000"]]</code></p>
+<p>输出：<code>true</code></p>
+<p>解释：
+<img alt="cube.gif" src="https://pic.leetcode.cn/1616125823-hkXAeN-cube.gif" /></p>
+</blockquote>
+<p><strong>示例 2：</strong></p>
+<blockquote>
+<p>输入：<code>shapes = [["101","111","000"],["000","010","111"],["010","011","000"],["010","111","010"],["101","111","010"],["000","010","011"]]</code></p>
+<p>输出：<code>false</code></p>
+<p>解释： 
+由于每片积木片的中心点在拼接时必须处于正方体对应面的中心点，积木片 <code>["010","011","000"]</code> 不能作为 <code>["100","110","000"]</code> 使用，因此无法构成正方体</p>
+</blockquote>
+<p><strong>提示：</strong>
+- <code>shapes.length == 6</code>
+- <code>shapes[i].length == shapes[j].length</code>
+- <code>shapes[i].length == shapes[i][j].length</code>
+- <code>3 &lt;= shapes[i].length &lt;= 10</code></p>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>积木拼接</strong>。它被标记为「数组、回溯、矩阵」，难度为「困难」。</p>
+<p>第一层思考：把解空间看成一棵决策树：每层做一个选择，进入下一层，失败则撤销选择。剪枝的本质是提前证明某个分支不可能产生更优解。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>回溯与搜索</strong>。形式化建模如下：</p>
+<p>解空间是一棵决策树，根为空选择，深度为决策步数。搜索复杂度为
+$$O\left(\sum_{d=0}^{D} b_d\right),$$
+其中 $b_d$ 是第 $d$ 层有效分支数。剪枝通过证明“该子树不可能优于当前界”来减少 $b_d$。</p>
+<p><img alt="回溯与搜索结构示意图" src="../assets/diagrams/backtrack.svg" /></p>
+<p><em>图：决策树：进入分支、失败撤销、剪枝提前否定。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>确定每层决策</li>
+<li>尝试候选并递归</li>
+<li>失败撤销</li>
+<li>达到目标更新答案/剪枝</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def composeCube(self, shapes):
+        n = len(shapes[0])
+        F = ((0,1,2,3),(4,2,5,6),(7,8,6,9),(10,0,11,7),(11,3,4,8),(10,9,5,1))
+        RV = ((1,0,0,0),(0,1,0,0),(0,0,1,0),(0,0,0,1),(1,1,1,1),(1,1,1,1))
+        VT = (((0,1),(3,1),(11,0)),((0,0),(1,0),(10,1)),((1,1),(2,0),(5,0)),((2,1),(4,1),(3,0)),
+              ((8,1),(6,1),(4,0)),((5,1),(6,0),(9,0)),((7,1),(11,1),(8,0)),((9,1),(7,0),(10,0)))
+        def rev(x):
+            y=0
+            for i in range(n):
+                if x &amp; (1&lt;&lt;i): y |= 1&lt;&lt;(n-1-i)
+            return y
+        cnt = 12*n-16
+        frames=[]
+        for g in shapes:
+            a=b=c=d=0
+            for i in range(n):
+                a |= int(g[0][i])&lt;&lt;i
+                b |= int(g[i][-1])&lt;&lt;i
+                c |= int(g[-1][n-1-i])&lt;&lt;i
+                d |= int(g[n-1-i][0])&lt;&lt;i
+                cnt -= int(g[0][i])+int(g[i][-1])+int(g[-1][n-1-i])+int(g[n-1-i][0])
+            cnt += int(g[0][0])+int(g[-1][-1])+int(g[-1][0])+int(g[0][-1])
+            frames.append((a,b,c,d))
+        if cnt: return False
+        ff=[]
+        for fr in frames:
+            ss=set()
+            for i in range(n):
+                a,b,c,d=[fr[(i+j)%4] for j in range(4)]
+                ss.add((a,b,c,d))
+                ss.add((c,rev(b),a,rev(d)))
+                ss.add((rev(a),d,rev(c),b))
+                ss.add((rev(d),rev(c),rev(b),rev(a)))
+            ff.append(tuple(ss))
+        seen=[False]*6
+        edges=[[0,0] for _ in range(12)]
+        points=[0]*8
+        def ck():
+            for k,V in enumerate(VT):
+                points[k]=1 if any(edges[i][j]&amp;1 for i,j in V) else 0
+            for k in range(8):
+                if points[k]:
+                    for i,j in VT[k]:
+                        edges[i][j] |= 1
+                        edges[i][j^1] |= 1&lt;&lt;(n-1)
+        def dfs(pos):
+            if pos==6: return True
+            ck()
+            has=[edges[F[pos][i]][RV[pos][i]] for i in range(4)]
+            for k in range(6):
+                if seen[k]: continue
+                for cur in ff[k]:
+                    ok=True
+                    for i in range(4):
+                        if has[i] &amp; cur[i]: ok=False; break
+                    if not ok: continue
+                    seen[k]=True
+                    old=[[x,y] for x,y in edges]
+                    oldp=points[:]
+                    for i in range(4):
+                        f=F[pos][i]; o=RV[pos][i]
+                        edges[f][o]=has[i]|cur[i]
+                        edges[f][o^1]=rev(has[i]|cur[i])
+                    if dfs(pos+1): return True
+                    edges[0][0]=old[0][0]; edges[0][1]=old[0][1]
+                    for i in range(12):
+                        edges[i][0]=old[i][0]; edges[i][1]=old[i][1]
+                    for i in range(8): points[i]=oldp[i]
+                    seen[k]=False
+            if not any(has): return False
+            return False
+        return dfs(0)
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>19 处循环；首个循环在第 10 行：<code>for i in range(n):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>10 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>数组/表结构承载状态；哈希容器去重/索引；搜索函数展开状态空间</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 12 行 <code>return y</code>；第 25 行 <code>if cnt: return False</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 回溯与搜索 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>搜索树覆盖全部决策组合；撤销操作恢复现场，保证不同分支互不污染；剪枝只删除可证明不优的分支。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(搜索树节点数)，最坏指数级；需靠剪枝控制</li>
+<li><strong>空间</strong>：O(递归深度) 及状态存储</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>撤销是否完整</li>
+<li>重复分支剪枝</li>
+<li>递归终止条件</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：积木拼接&quot;] --&gt; B[&quot;抽象：回溯与搜索&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>回溯与搜索</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul>
+<h2 id="_12">十二、深读：从会写到写对</h2>
+<p>这道题适合作为 <strong>回溯与搜索</strong> 的迁移训练。深读要写出“解空间树”的三个量：分支因子、深度、可行叶比例。剪枝不是玄学，而是证明某棵子树的所有叶子都不满足约束。撤销必须与选择严格对称，否则状态会被上一层污染。</p>
+<p>把当前解法拆成三层：</p>
+<ol>
+<li><strong>表示层</strong>：输入被压缩成什么状态？状态必须足够小，且能区分不同答案。</li>
+<li><strong>转移层</strong>：每一步只改变常数个状态；若一次改变太多，说明状态定义还不够抽象。</li>
+<li><strong>证明层</strong>：用「初始成立 → 转移保持 → 终止给出答案」三段式检查，而不是只靠样例。</li>
+</ol>
+<p>进一步追问：如果数据规模扩大十倍，当前最昂贵的操作是什么？能否用预处理、单调性、空间换时间或在线维护把它压掉？把答案写进代码注释，下一篇同类题就能直接复用这套骨架。</p></article>
+<nav class="article-nav"><a class="article-nav-link" href="LCP57-ZbAuEH.html"><small>← 上一题</small><strong>LCP 57. 打地鼠</strong></a><a class="article-nav-link" href="LCP59-NfY1m5.html"><small>下一题 →</small><strong>LCP 59. 搭桥过河</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1733. 需要教语言的最少人数 · LeetCode 全解档案</title>
+<meta name="description" content="1733. 需要教语言的最少人数 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/1733-minimum-number-of-people-to-teach.html">
+<meta property="og:title" content="1733. 需要教语言的最少人数">
+<meta property="og:description" content="1733. 需要教语言的最少人数 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/1733-minimum-number-of-people-to-teach.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat05">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">哈希表</span></div>
+<h1>1733. 需要教语言的最少人数</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=贪心">贪心</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=哈希表">哈希表</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/minimum-number-of-people-to-teach/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：贪心 · 数组 · 哈希表　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/minimum-number-of-people-to-teach/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>在一个由 <code>m</code> 个用户组成的社交网络里，我们获取到一些用户之间的好友关系。两个用户之间可以相互沟通的条件是他们都掌握同一门语言。</p>
+<p>给你一个整数 <code>n</code> ，数组 <code>languages</code> 和数组 <code>friendships</code> ，它们的含义如下：</p>
+<ul>
+<li>
+<p>总共有 <code>n</code> 种语言，编号从 <code>1</code> 到 <code>n</code> 。</p>
+</li>
+<li>
+<p><code>languages[i]</code> 是第 <code>i</code> 位用户掌握的语言集合。</p>
+</li>
+<li>
+<p><code>friendships[i] = [u&lt;sub&gt;​​​​​​i&lt;/sub&gt;​​​, v&lt;sub&gt;​​​​​​i&lt;/sub&gt;]</code> 表示 <code>u&lt;sup&gt;​​​​​&lt;/sup&gt;&lt;sub&gt;​​​​​​i&lt;/sub&gt;</code>​​​​​ 和 <code>v&lt;sub&gt;i&lt;/sub&gt;</code> 为好友关系。</p>
+</li>
+</ul>
+<p>你可以选择 <strong>一门</strong> 语言并教会一些用户，使得所有好友之间都可以相互沟通。请返回你 <strong>最少</strong> 需要教会多少名用户。</p>
+<p>请注意，好友关系没有传递性，也就是说如果 <code>x</code> 和 <code>y</code> 是好友，且 <code>y</code> 和 <code>z</code> 是好友， <code>x</code> 和 <code>z</code> 不一定是好友。</p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：n = 2, languages = [[1],[2],[1,2]], friendships = [[1,2],[1,3],[2,3]]
+输出：1
+解释：你可以选择教用户 1 第二门语言，也可以选择教用户 2 第一门语言。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：n = 3, languages = [[2],[1,3],[1,2],[3]], friendships = [[1,4],[1,2],[3,4],[2,3]]
+输出：2
+解释：教用户 1 和用户 3 第三门语言，需要教 2 名用户。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>2 &lt;= n &lt;= 500</code></p>
+</li>
+<li>
+<p><code>languages.length == m</code></p>
+</li>
+<li>
+<p><code>1 &lt;= m &lt;= 500</code></p>
+</li>
+<li>
+<p><code>1 &lt;= languages[i].length &lt;= n</code></p>
+</li>
+<li>
+<p><code>1 &lt;= languages[i][j] &lt;= n</code></p>
+</li>
+<li>
+<p><code>1 &lt;= u&lt;sub&gt;​​​​​​i&lt;/sub&gt;&lt; v&lt;sub&gt;​​​​​​i&lt;/sub&gt;&lt;= languages.length</code></p>
+</li>
+<li>
+<p><code>1 &lt;= friendships.length &lt;= 500</code></p>
+</li>
+<li>
+<p>所有的好友关系 <code>(u&lt;sub&gt;​​​​​i,&lt;/sub&gt;v&lt;sub&gt;​​​​​​i&lt;/sub&gt;)</code> 都是唯一的。</p>
+</li>
+<li>
+<p><code>languages[i]</code> 中包含的值互不相同。</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>需要教语言的最少人数</strong>。它被标记为「贪心、数组、哈希表」，难度为「中等」。</p>
+<p>第一层思考：需要频繁回答“这个值出现过吗/出现几次/上次在哪里”。哈希表把查询从线性比较降为期望常数时间，用空间换时间。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>哈希表</strong>。形式化建模如下：</p>
+<p>把值域 $U$ 映射到桶数组 $B[0..m-1]$：
+$$h:U\to\lbrace 0,\ldots,m-1\rbrace.$$
+理想均匀假设下，单次查找的期望代价为 $O(1+\alpha)$，其中 $\alpha=n/m$ 为装载因子。若用链地址法，桶内比较次数服从参数很小的分布。</p>
+<p><img alt="哈希表结构示意图" src="../assets/diagrams/hash.svg" /></p>
+<p><em>图：桶与链地址法：键经哈希进入桶，冲突串成链。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>选择键与值</li>
+<li>边扫描边插入/查询</li>
+<li>命中时更新答案</li>
+<li>处理重复键</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def minimumTeachings(self, n, languages, friendships):
+        from collections import Counter
+        lang_sets = [set(x) for x in languages]
+        need = set()
+        for u, v in friendships:
+            a, b = u - 1, v - 1
+            if not (lang_sets[a] &amp; lang_sets[b]):
+                need.add(a)
+                need.add(b)
+        if not need:
+            return 0
+        cnt = Counter()
+        for u in need:
+            for l in lang_sets[u]:
+                cnt[l] += 1
+        best = max(cnt.values()) if cnt else 0
+        return len(need) - best
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>4 处循环；首个循环在第 4 行：<code>lang_sets = [set(x) for x in languages]</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>3 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 12 行 <code>return 0</code>；第 18 行 <code>return len(need) - best</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 哈希表 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>每个键经同一哈希函数落入唯一桶；插入与查询访问同一桶，故能找回全部同键记录。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：期望 O(n)，最坏 O(n²)（哈希退化时）</li>
+<li><strong>空间</strong>：O(n)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>键是否存在与键值为 0 的区分</li>
+<li>重复元素计数</li>
+<li>哈希冲突与最坏复杂度</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：需要教语言的最少人数&quot;] --&gt; B[&quot;抽象：哈希表&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>哈希表</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="1732-find-the-highest-altitude.html"><small>← 上一题</small><strong>1732. 找到最高海拔</strong></a><a class="article-nav-link" href="1734-decode-xored-permutation.html"><small>下一题 →</small><strong>1734. 解码异或后的排列</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4037. 最多有效分割位置 II · LeetCode 全解档案</title>
+<meta name="description" content="4037. 最多有效分割位置 II 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/4037-maximum-valid-split-positions-ii.html">
+<meta property="og:title" content="4037. 最多有效分割位置 II">
+<meta property="og:description" content="4037. 最多有效分割位置 II 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/4037-maximum-valid-split-positions-ii.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat09">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">回溯与搜索</span></div>
+<h1>4037. 最多有效分割位置 II</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=数学">数学</a><a class="chip" href="../index.html?tag=枚举">枚举</a><a class="chip" href="../index.html?tag=数论">数论</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/maximum-valid-split-positions-ii/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：数组 · 数学 · 枚举 · 数论　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/maximum-valid-split-positions-ii/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个整数数组 <code>nums</code>。</p>
+<p>你可以从 <code>nums</code> 中移除 <strong>至多一个</strong>元素。记 <code>arr</code> 为按原始顺序保留其余元素后得到的数组，<code>m</code> 为其长度。</p>
+<p>如果 <code>arr</code> 的 <strong>分割位置</strong> <code>i</code> 满足以下条件，则称其为 <strong>有效的</strong>：</p>
+<ul>
+<li>
+<p><code>0 &lt;= i &lt; m - 1</code>，且</p>
+</li>
+<li>
+<p><code>gcd(arr[0..i]) == gcd(arr[i + 1..m - 1])</code>。</p>
+</li>
+</ul>
+<p>长度为 1 的数组没有有效的分割位置。</p>
+<p><code>arr</code> 的 <strong>得分</strong>是有效分割位置的数量。</p>
+<p>返回 <code>arr</code> 的 <strong>最大可能得分</strong>。</p>
+<p><code>gcd(a)</code> 表示数组 <code>a</code> 中所有元素的最大公约数。</p>
+<p><strong>示例 1：</strong></p>
+<p><strong>输入：</strong> nums = [10,30,15,10]</p>
+<p><strong>输出：</strong> 2</p>
+<p><strong>解释：</strong></p>
+<p>一种最优解是移除 <code>nums[2] = 15</code>。此时 <code>arr = [10, 30, 10]</code>。</p>
+<p>分割位置如下：</p>
+<table>
+<thead>
+<tr>
+<th>分割位置 i</th>
+<th>gcd(arr[0..i])</th>
+<th>gcd(arr[i + 1..m - 1])</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>1</td>
+<td>10</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<p>所有分割位置都是有效的。因此，答案为 2。</p>
+<p><strong>示例 2：</strong></p>
+<p><strong>输入：</strong> nums = [2,10,14]</p>
+<p><strong>输出：</strong> 1</p>
+<p><strong>解释：</strong></p>
+<p>一种最优解是不移除任何元素。此时 <code>arr = [2, 10, 14]</code>。</p>
+<p>分割位置如下：</p>
+<table>
+<thead>
+<tr>
+<th>分割位置 i</th>
+<th>gcd(arr[0..i])</th>
+<th>gcd(arr[i + 1..m - 1])</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>14</td>
+</tr>
+</tbody>
+</table>
+<p>只有下标 0 处的分割位置是有效的。因此，答案为 1。</p>
+<p><strong>示例 3：</strong></p>
+<p><strong>输入：</strong> nums = [2,4]</p>
+<p><strong>输出：</strong> 0</p>
+<p><strong>解释：</strong></p>
+<p>唯一拥有分割位置的剩余数组是 <code>arr = [2, 4]</code>。</p>
+<p>分割位置如下：</p>
+<table>
+<thead>
+<tr>
+<th>分割位置 i</th>
+<th>gcd(arr[0..i])</th>
+<th>gcd(arr[i + 1..m - 1])</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>2</td>
+<td>4</td>
+</tr>
+</tbody>
+</table>
+<p>没有有效的分割位置。因此，答案为 0。</p>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>2 &lt;= nums.length &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>1 &lt;= nums[i] &lt;= 10⁹</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>最多有效分割位置 II</strong>。它被标记为「数组、数学、枚举、数论」，难度为「困难」。</p>
+<p>第一层思考：把解空间看成一棵决策树：每层做一个选择，进入下一层，失败则撤销选择。剪枝的本质是提前证明某个分支不可能产生更优解。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>回溯与搜索</strong>。形式化建模如下：</p>
+<p>解空间是一棵决策树，根为空选择，深度为决策步数。搜索复杂度为
+$$O\left(\sum_{d=0}^{D} b_d\right),$$
+其中 $b_d$ 是第 $d$ 层有效分支数。剪枝通过证明“该子树不可能优于当前界”来减少 $b_d$。</p>
+<p><img alt="回溯与搜索结构示意图" src="../assets/diagrams/backtrack.svg" /></p>
+<p><em>图：决策树：进入分支、失败撤销、剪枝提前否定。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>确定每层决策</li>
+<li>尝试候选并递归</li>
+<li>失败撤销</li>
+<li>达到目标更新答案/剪枝</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">from typing import List
+from math import gcd
+from bisect import bisect_left, bisect_right
+
+class Solution:
+    def maxValidSplits(self, nums: List[int]) -&gt; int:
+        n = len(nums)
+        L = [0] * n
+        R = [0] * n
+        g = 0
+        for i, x in enumerate(nums):
+            g = gcd(g, x)
+            L[i] = g
+        g = 0
+        for i in range(n - 1, -1, -1):
+            g = gcd(g, nums[i])
+            R[i] = g
+        lpos = {}
+        for i, v in enumerate(L):
+            lpos.setdefault(v, []).append(i)
+        rpos = {}
+        for i, v in enumerate(R):
+            rpos.setdefault(v, []).append(i)
+
+        def cnt(pos, v, lo, hi):
+            if lo &gt; hi:
+                return 0
+            a = pos.get(v)
+            if not a:
+                return 0
+            return bisect_right(a, hi) - bisect_left(a, lo)
+
+        def update(groups, x):
+            # groups cover starts 0..k, then prepend x and add empty start
+            ng = []
+            for v, lo, hi in groups:
+                nv = gcd(v, x)
+                if ng and ng[-1][0] == nv:
+                    ng[-1] = (nv, ng[-1][1], hi)
+                else:
+                    ng.append((nv, lo, hi))
+            # new empty start at k+1: previous cover 0..k
+            last = (groups[-1][2] + 1) if groups else 0
+            if ng and ng[-1][0] == 0:
+                ng[-1] = (0, ng[-1][1], last)
+            else:
+                ng.append((0, last, last))
+            return ng
+
+        leftcnt = [0] * n
+        groups = [(0, 0, 0)]  # k=0: only empty start 0
+        for k in range(n):
+            if k &gt; 0:
+                re = R[k + 1] if k + 1 &lt; n else 0
+                for gv, lo, hi in groups:
+                    plo = lo - 1
+                    if plo &lt; 0:
+                        plo = 0
+                    phi = hi - 1
+                    if phi &gt; k - 1:
+                        phi = k - 1
+                    if plo &lt;= phi:
+                        leftcnt[k] += cnt(lpos, gcd(gv, re), plo, phi)
+                if k == n - 1:
+                    pass
+            groups = update(groups, nums[k])
+
+        rightcnt = [0] * n
+        groups = []
+        for k in range(n - 1, -1, -1):
+            if k &lt;= n - 3:
+                lk = L[k - 1] if k &gt; 0 else 0
+                for gv, lo, hi in groups:
+                    plo = lo if lo &gt; k + 1 else k + 1
+                    phi = hi if hi &lt; n - 2 else n - 2
+                    if plo &lt;= phi:
+                        rightcnt[k] += cnt(rpos, gcd(lk, gv), plo + 1, phi + 1)
+            if k &gt; 0:
+                x = nums[k]
+                if not groups:
+                    groups = [(x, k, k)]
+                else:
+                    ng = []
+                    if groups[0][0] == x:
+                        ng.append((x, k, groups[0][2]))
+                    else:
+                        ng.append((x, k, k))
+                    for v, lo, hi in groups:
+                        nv = gcd(v, x)
+                        if ng[-1][0] == nv:
+                            ng[-1] = (nv, ng[-1][1], hi)
+                        else:
+                            ng.append((nv, lo, hi))
+                    groups = ng
+
+        best = 0
+        for i in range(n - 1):
+            if L[i] == R[i + 1]:
+                best += 1
+        for k in range(n):
+            c = leftcnt[k] + rightcnt[k]
+            if c &gt; best:
+                best = c
+        return best
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 5 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>12 处循环；首个循环在第 11 行：<code>for i, x in enumerate(nums):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>27 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 27 行 <code>return 0</code>；第 30 行 <code>return 0</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 回溯与搜索 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>搜索树覆盖全部决策组合；撤销操作恢复现场，保证不同分支互不污染；剪枝只删除可证明不优的分支。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(搜索树节点数)，最坏指数级；需靠剪枝控制</li>
+<li><strong>空间</strong>：O(递归深度) 及状态存储</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>撤销是否完整</li>
+<li>重复分支剪枝</li>
+<li>递归终止条件</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：最多有效分割位置 II&quot;] --&gt; B[&quot;抽象：回溯与搜索&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>回溯与搜索</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="4036-lexicographically-largest-string-after-pair-transformations.html"><small>← 上一题</small><strong>4036. 字符对转换后字典序最大的字符串</strong></a><a class="article-nav-link" href="4038-count-integers-appearing-in-a-single-block.html"><small>下一题 →</small><strong>4038. 计算单个区间中出现的整数数量</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

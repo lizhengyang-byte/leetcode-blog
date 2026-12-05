@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2146. 价格范围内最高排名的 K 样物品 · LeetCode 全解档案</title>
+<meta name="description" content="2146. 价格范围内最高排名的 K 样物品 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/2146-k-highest-ranked-items-within-a-price-range.html">
+<meta property="og:title" content="2146. 价格范围内最高排名的 K 样物品">
+<meta property="og:description" content="2146. 价格范围内最高排名的 K 样物品 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/2146-k-highest-ranked-items-within-a-price-range.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat08">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">堆与有序集合</span></div>
+<h1>2146. 价格范围内最高排名的 K 样物品</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=广度优先搜索">广度优先搜索</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=矩阵">矩阵</a><a class="chip" href="../index.html?tag=排序">排序</a><a class="chip" href="../index.html?tag=堆">堆</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/k-highest-ranked-items-within-a-price-range/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：广度优先搜索 · 数组 · 矩阵 · 排序 · 堆　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/k-highest-ranked-items-within-a-price-range/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个下标从 <strong>0</strong> 开始的二维整数数组 <code>grid</code> ，它的大小为 <code>m x n</code> ，表示一个商店中物品的分布图。数组中的整数含义为：</p>
+<ul>
+<li>
+<p><code>0</code> 表示无法穿越的一堵墙。</p>
+</li>
+<li>
+<p><code>1</code> 表示可以自由通过的一个空格子。</p>
+</li>
+<li>
+<p>所有其他正整数表示该格子内的一样物品的价格。你可以自由经过这些格子。</p>
+</li>
+</ul>
+<p>从一个格子走到上下左右相邻格子花费 <code>1</code> 步。</p>
+<p>同时给你一个整数数组 <code>pricing</code> 和 <code>start</code> ，其中 <code>pricing = [low, high]</code> 且 <code>start = [row, col]</code> ，表示你开始位置为 <code>(row, col)</code> ，同时你只对物品价格在<strong>闭区间</strong> <code>[low, high]</code> 之内的物品感兴趣。同时给你一个整数 <code>k</code> 。</p>
+<p>你想知道给定范围 <strong>内</strong> 且 <strong>排名最高</strong> 的 <code>k</code> 件物品的 <strong>位置</strong> 。排名按照优先级从高到低的以下规则制定：</p>
+<ul>
+<li>
+<p>距离：定义为从 <code>start</code> 到一件物品的最短路径需要的步数（<strong>较近</strong> 距离的排名更高）。</p>
+</li>
+<li>
+<p>价格：<strong>较低</strong> 价格的物品有更高优先级，但只考虑在给定范围之内的价格。</p>
+</li>
+<li>
+<p>行坐标：<strong>较小</strong> 行坐标的有更高优先级。</p>
+</li>
+<li>
+<p>列坐标：<strong>较小</strong> 列坐标的有更高优先级。</p>
+</li>
+</ul>
+<p>请你返回给定价格内排名最高的 <code>k</code> 件物品的坐标，将它们按照排名排序后返回。如果给定价格内少于 <code>k</code> 件物品，那么请将它们的坐标 <strong>全部</strong> 返回。</p>
+<p><strong>示例 1：</strong></p>
+<p><img alt="题面示意图" src="https://assets.leetcode.com/uploads/2021/12/16/example1drawio.png" /></p>
+<pre><code>输入：grid = [[1,2,0,1],[1,3,0,1],[0,2,5,1]], pricing = [2,5], start = [0,0], k = 3
+输出：[[0,1],[1,1],[2,1]]
+解释：起点为 (0,0) 。
+价格范围为 [2,5] ，我们可以选择的物品坐标为 (0,1)，(1,1)，(2,1) 和 (2,2) 。
+这些物品的排名为：
+- (0,1) 距离为 1
+- (1,1) 距离为 2
+- (2,1) 距离为 3
+- (2,2) 距离为 4
+所以，给定价格范围内排名最高的 3 件物品的坐标为 (0,1)，(1,1) 和 (2,1) 。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<p><img alt="题面示意图" src="https://assets.leetcode.com/uploads/2021/12/16/example2drawio1.png" /></p>
+<pre><code>输入：grid = [[1,2,0,1],[1,3,3,1],[0,2,5,1]], pricing = [2,3], start = [2,3], k = 2
+输出：[[2,1],[1,2]]
+解释：起点为 (2,3) 。
+价格范围为 [2,3] ，我们可以选择的物品坐标为 (0,1)，(1,1)，(1,2) 和 (2,1) 。
+这些物品的排名为： 
+- (2,1) 距离为 2 ，价格为 2
+- (1,2) 距离为 2 ，价格为 3
+- (1,1) 距离为 3
+- (0,1) 距离为 4
+所以，给定价格范围内排名最高的 2 件物品的坐标为 (2,1) 和 (1,2) 。
+</code></pre>
+<p><strong>示例 3：</strong></p>
+<p><img alt="题面示意图" src="https://assets.leetcode.com/uploads/2021/12/30/example3.png" /></p>
+<pre><code>输入：grid = [[1,1,1],[0,0,1],[2,3,4]], pricing = [2,3], start = [0,0], k = 3
+输出：[[2,1],[2,0]]
+解释：起点为 (0,0) 。
+价格范围为 [2,3] ，我们可以选择的物品坐标为 (2,0) 和 (2,1) 。
+这些物品的排名为：
+- (2,1) 距离为 5
+- (2,0) 距离为 6
+所以，给定价格范围内排名最高的 2 件物品的坐标为 (2,1) 和 (2,0) 。
+注意，k = 3 但给定价格范围内只有 2 件物品。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>m == grid.length</code></p>
+</li>
+<li>
+<p><code>n == grid[i].length</code></p>
+</li>
+<li>
+<p><code>1 &lt;= m, n &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>1 &lt;= m * n &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>0 &lt;= grid[i][j] &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>pricing.length == 2</code></p>
+</li>
+<li>
+<p><code>2 &lt;= low &lt;= high &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>start.length == 2</code></p>
+</li>
+<li>
+<p><code>0 &lt;= row &lt;= m - 1</code></p>
+</li>
+<li>
+<p><code>0 &lt;= col &lt;= n - 1</code></p>
+</li>
+<li>
+<p><code>grid[row][col] &gt; 0</code></p>
+</li>
+<li>
+<p><code>1 &lt;= k &lt;= m * n</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>价格范围内最高排名的 K 样物品</strong>。它被标记为「广度优先搜索、数组、矩阵、排序」，难度为「中等」。</p>
+<p>第一层思考：每次只需要当前最小/最大候选，而不需要完整排序。堆用局部有序性换取更低的维护成本；有序集合则支持排名与前后驱查询。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>堆与有序集合</strong>。形式化建模如下：</p>
+<p>堆维护偏序：父节点不大于（或不小于）子节点。插入与删除堆顶的代价为 $O(\log n)$，取极值为 $O(1)$。若只需前 $k$ 个候选，保留大小为 $k$ 的堆即可把空间压到 $O(k)$。</p>
+<p><img alt="堆与有序集合结构示意图" src="../assets/diagrams/heap.svg" /></p>
+<p><em>图：局部堆序：堆顶始终是当前最优候选。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>选择极值方向</li>
+<li>维护容量或堆序</li>
+<li>弹出无效候选</li>
+<li>取堆顶作为答案</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">from collections import deque
+class Solution:
+    def highestRankedKItems(self, grid, pricing, start, k):
+        m, n = len(grid), len(grid[0])
+        low, high = pricing
+        visited = {tuple(start)}
+        q = deque([(start[0], start[1], 0)])
+        items = []
+        while q:
+            r, c, d = q.popleft()
+            if low &lt;= grid[r][c] &lt;= high:
+                items.append((d, grid[r][c], r, c))
+            for dr, dc in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                nr, nc = r + dr, c + dc
+                if 0 &lt;= nr &lt; m and 0 &lt;= nc &lt; n and grid[nr][nc] != 0 and (nr, nc) not in visited:
+                    visited.add((nr, nc))
+                    q.append((nr, nc, d + 1))
+        items.sort()
+        return [[r, c] for _, _, r, c in items[:k]]
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 2 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>3 处循环；首个循环在第 9 行：<code>while q:</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>2 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>数组/表结构承载状态；哈希容器去重/索引；队列控制搜索顺序</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 19 行 <code>return [[r, c] for _, _, r, c in items[:k]]</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 堆与有序集合 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>堆序保证堆顶是当前极值；每次弹出后下沉恢复堆序，因此连续取出的序列单调。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(n log n)（堆操作）或 O(n log k)</li>
+<li><strong>空间</strong>：O(n) 或 O(k)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>堆顶为空</li>
+<li>相同优先级元素的稳定性</li>
+<li>容量 k 大于元素数</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：价格范围内最高排名的 K 样物品&quot;] --&gt; B[&quot;抽象：堆与有序集合&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>堆与有序集合</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="2145-count-the-hidden-sequences.html"><small>← 上一题</small><strong>2145. 统计隐藏数组数目</strong></a><a class="article-nav-link" href="2147-number-of-ways-to-divide-a-long-corridor.html"><small>下一题 →</small><strong>2147. 分隔长廊的方案数</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

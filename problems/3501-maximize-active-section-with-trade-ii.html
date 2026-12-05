@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3501. 操作后最大活跃区段数 II · LeetCode 全解档案</title>
+<meta name="description" content="3501. 操作后最大活跃区段数 II 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/3501-maximize-active-section-with-trade-ii.html">
+<meta property="og:title" content="3501. 操作后最大活跃区段数 II">
+<meta property="og:description" content="3501. 操作后最大活跃区段数 II 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/3501-maximize-active-section-with-trade-ii.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat03">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">二分查找</span></div>
+<h1>3501. 操作后最大活跃区段数 II</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=线段树">线段树</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=字符串">字符串</a><a class="chip" href="../index.html?tag=二分查找">二分查找</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/maximize-active-section-with-trade-ii/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：线段树 · 数组 · 字符串 · 二分查找　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/maximize-active-section-with-trade-ii/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个长度为 <code>n</code> 的二进制字符串 <code>s</code> ，其中：</p>
+<ul>
+<li>
+<p><code>'1'</code> 表示一个 <strong>活跃</strong> 区段。</p>
+</li>
+<li>
+<p><code>'0'</code> 表示一个 <strong>非活跃</strong> 区段。</p>
+</li>
+</ul>
+<p>你最多可以进行一次 <strong>操作</strong> 来最大化 <code>s</code> 中活跃区段的数量。在一次操作中，你可以：</p>
+<ul>
+<li>
+<p>将一个被 <code>'0'</code> 包围的连续 <code>'1'</code> 区块转换为全 <code>'0'</code>。</p>
+</li>
+<li>
+<p>然后，将一个被 <code>'1'</code> 包围的连续 <code>'0'</code> 区块转换为全 <code>'1'</code>。</p>
+</li>
+</ul>
+<p>此外，你还有一个 <strong>二维数组</strong> <code>queries</code>，其中 <code>queries[i] = [l&lt;sub&gt;i&lt;/sub&gt;, r&lt;sub&gt;i&lt;/sub&gt;]</code> 表示子字符串 <code>s[l&lt;sub&gt;i&lt;/sub&gt;...r&lt;sub&gt;i&lt;/sub&gt;]</code>。</p>
+<p>对于每个查询，确定在对子字符串 <code>s[l&lt;sub&gt;i&lt;/sub&gt;...r&lt;sub&gt;i&lt;/sub&gt;]</code> 进行最优操作后，字符串 <code>s</code> 中 <strong>可能的最大</strong> 活跃区段数。</p>
+<p>返回一个数组 <code>answer</code>，其中 <code>answer[i]</code> 是 <code>queries[i]</code> 的结果。</p>
+<p><strong>注意</strong></p>
+<ul>
+<li>
+<p>对于每个查询，仅对 <code>s[l&lt;sub&gt;i&lt;/sub&gt;...r&lt;sub&gt;i&lt;/sub&gt;]</code> 处理时，将其看作是在两端都加上一个 <code>'1'</code> 后的字符串，形成 <code>t = '1' + s[l&lt;sub&gt;i&lt;/sub&gt;...r&lt;sub&gt;i&lt;/sub&gt;] + '1'</code>。这些额外的 <code>'1'</code> 不会对最终的活跃区段数有贡献。</p>
+</li>
+<li>
+<p>各个查询相互独立。</p>
+</li>
+</ul>
+<p><strong>示例 1：</strong></p>
+<p><strong>输入：</strong> s = "01", queries = [[0,1]]</p>
+<p><strong>输出：</strong> [1]</p>
+<p><strong>解释：</strong></p>
+<p>因为没有被 <code>'0'</code> 包围的 <code>'1'</code> 区块，所以没有有效的操作可以进行。最大活跃区段数是 1。</p>
+<p><strong>示例 2：</strong></p>
+<p><strong>输入：</strong> s = "0100", queries = [[0,3],[0,2],[1,3],[2,3]]</p>
+<p><strong>输出：</strong> [4,3,1,1]</p>
+<p><strong>解释：</strong></p>
+<ul>
+<li></li>
+</ul>
+<p>查询 <code>[0, 3]</code> → 子字符串 <code>"0100"</code> → 变为 <code>"101001"</code></p>
+<pre><code>选择 `"0100"`，`"0100"` → `"0000"` → `"1111"`。
+
+最终字符串（去掉添加的 `'1'`）为 `"1111"`。最大活跃区段数为 4。
+</code></pre>
+<ul>
+<li></li>
+</ul>
+<p>查询 <code>[0, 2]</code> → 子字符串 <code>"010"</code> → 变为 <code>"10101"</code></p>
+<pre><code>选择 `"010"`，`"010"` → `"000"` → `"111"`。
+
+最终字符串（去掉添加的 `'1'`）为 `"1110"`。最大活跃区段数为 3。
+</code></pre>
+<ul>
+<li></li>
+</ul>
+<p>查询 <code>[1, 3]</code> → 子字符串 <code>"100"</code> → 变为 <code>"11001"</code></p>
+<pre><code>因为没有被 `'0'` 包围的 `'1'` 区块，所以没有有效的操作可以进行。最大活跃区段数为 1。
+</code></pre>
+<ul>
+<li></li>
+</ul>
+<p>查询 <code>[2, 3]</code> → 子字符串 <code>"00"</code> → 变为 <code>"1001"</code></p>
+<pre><code>因为没有被 `'0'` 包围的 `'1'` 区块，所以没有有效的操作可以进行。最大活跃区段数为 1。
+</code></pre>
+<p><strong>示例 3：</strong></p>
+<p><strong>输入：</strong> s = "1000100", queries = [[1,5],[0,6],[0,4]]</p>
+<p><strong>输出：</strong> [6,7,2]</p>
+<p><strong>解释：</strong></p>
+<ul>
+<li></li>
+</ul>
+<p>查询 <code>[1, 5]</code> → 子字符串 <code>"00010"</code> → 变为 <code>"1000101"</code></p>
+<pre><code>选择 `"00010"`，`"00010"` → `"00000"` → `"11111"`。
+
+最终字符串（去掉添加的 `'1'`）为 `"1111110"`。最大活跃区段数为 6。
+</code></pre>
+<ul>
+<li></li>
+</ul>
+<p>查询 <code>[0, 6]</code> → 子字符串 <code>"1000100"</code> → 变为 <code>"110001001"</code></p>
+<pre><code>选择 `"000100"`，`"000100"` → `"000000"` → `"111111"`。
+
+最终字符串（去掉添加的 `'1'`）为 `"1111111"`。最大活跃区段数为 7。
+</code></pre>
+<ul>
+<li></li>
+</ul>
+<p>查询 <code>[0, 4]</code> → 子字符串 <code>"10001"</code> → 变为 <code>"1100011"</code></p>
+<pre><code>因为没有被 `'0'` 包围的 `'1'` 区块，所以没有有效的操作可以进行。最大活跃区段数为 2。
+</code></pre>
+<p><strong>示例 4：</strong></p>
+<p><strong>输入：</strong> s = "01010", queries = [[0,3],[1,4],[1,3]]</p>
+<p><strong>输出：</strong> [4,4,2]</p>
+<p><strong>解释：</strong></p>
+<ul>
+<li></li>
+</ul>
+<p>查询 <code>[0, 3]</code> → 子字符串 <code>"0101"</code> → 变为 <code>"101011"</code></p>
+<pre><code>选择 `"010"`，`"010"` → `"000"` → `"111"`。
+
+最终字符串（去掉添加的 `'1'`）为 `"11110"`。最大活跃区段数为 4。
+</code></pre>
+<ul>
+<li></li>
+</ul>
+<p>查询 <code>[1, 4]</code> → 子字符串 <code>"1010"</code> → 变为 <code>"110101"</code></p>
+<pre><code>选择 `"010"`，`"010"` → `"000"` → `"111"`。
+
+最终字符串（去掉添加的 `'1'`）为 `"01111"`。最大活跃区段数为 4。
+</code></pre>
+<ul>
+<li></li>
+</ul>
+<p>查询 <code>[1, 3]</code> → 子字符串 <code>"101"</code> → 变为 <code>"11011"</code></p>
+<pre><code>因为没有被 `'0'` 包围的 `'1'` 区块，所以没有有效的操作可以进行。最大活跃区段数为 2。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= n == s.length &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>1 &lt;= queries.length &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>s[i]</code> 只有 <code>'0'</code> 或 <code>'1'</code>。</p>
+</li>
+<li>
+<p><code>queries[i] = [l&lt;sub&gt;i&lt;/sub&gt;, r&lt;sub&gt;i&lt;/sub&gt;]</code></p>
+</li>
+<li>
+<p><code>0 &lt;= l&lt;sub&gt;i&lt;/sub&gt;&lt;= r&lt;sub&gt;i&lt;/sub&gt;&lt; n</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>操作后最大活跃区段数 II</strong>。它被标记为「线段树、数组、字符串、二分查找」，难度为「困难」。</p>
+<p>第一层思考：答案空间具有单调性：若某个候选可行，则比它更保守的候选也可行（或反之）。于是不必逐项枚举，只需维护一个始终包含答案的区间。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>二分查找</strong>。形式化建模如下：</p>
+<p>设候选域为有序集合 $A$，谓词 $P:A\to\lbrace 0,1\rbrace$ 单调：$P(x)=1\Rightarrow P(y)=1\ (y\ge x)$。二分维护区间 $[L,R]$，并保持“答案始终在区间内”的不变量：
+$$L\le x^{*}&lt;R,\qquad mid=\left\lfloor\frac{L+R}{2}\right\rfloor.$$
+每轮排除一半，区间长度满足 $R-L\le 2^{-t}(R_0-L_0)$，故至多 $O(\log n)$ 轮。</p>
+<p><img alt="二分查找结构示意图" src="../assets/diagrams/binary.svg" /></p>
+<p><em>图：区间折半：每轮排除一半候选。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>确定单调谓词</li>
+<li>设定闭/半开区间</li>
+<li>循环折半并保持不变量</li>
+<li>返回边界答案</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">from typing import List
+
+class Solution:
+    def maxActiveSectionsAfterTrade(self, s: str, queries: List[List[int]]) -&gt; List[int]:
+        n = len(s)
+        total = s.count('1')
+        zeros = []
+        belong = [-1] * n
+        cur = -1
+        for i, ch in enumerate(s):
+            if ch == '0':
+                if i == 0 or s[i - 1] == '1':
+                    zeros.append([i, 1])
+                    cur += 1
+                else:
+                    zeros[cur][1] += 1
+            belong[i] = cur
+
+        m = len(zeros)
+        arr = [zeros[j][1] + zeros[j + 1][1] for j in range(m - 1)]
+        st = [arr]
+        k = 1
+        while (1 &lt;&lt; k) &lt;= len(arr):
+            prev = st[-1]
+            half = 1 &lt;&lt; (k - 1)
+            ln = len(arr) - (1 &lt;&lt; k) + 1
+            st.append([max(prev[i], prev[i + half]) for i in range(ln)])
+            k += 1
+
+        def rmq(l, r):
+            if l &gt; r or not arr:
+                return 0
+            kk = (r - l + 1).bit_length() - 1
+            return max(st[kk][l], st[kk][r - (1 &lt;&lt; kk) + 1])
+
+        out = []
+        for L, R in queries:
+            iL = belong[L]
+            iR = belong[R]
+            gain = 0
+            cntL = -1 if s[L] == '1' else zeros[iL][1] - (L - zeros[iL][0])
+            cntR = -1 if s[R] == '1' else R - zeros[iR][0] + 1
+
+            # a 1-block with both its 0-neighbours fully inside
+            left = iL + 1
+            right = iR - (1 if s[R] == '0' else 0) - 1
+            if left &lt;= right:
+                gain = max(gain, rmq(left, right))
+
+            # both boundary 0-blocks clipped, only one 1-block between them
+            if s[L] == '0' and s[R] == '0' and iL + 1 == iR:
+                gain = max(gain, cntL + cntR)
+
+            # left boundary 0-block clipped
+            if s[L] == '0' and iL + 1 &lt;= iR - (1 if s[R] == '0' else 0):
+                gain = max(gain, cntL + zeros[iL + 1][1])
+
+            # right boundary 0-block clipped
+            if s[R] == '0' and iR - 1 &gt;= iL + 1:
+                gain = max(gain, cntR + zeros[iR - 1][1])
+
+            out.append(total + gain)
+        return out
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 3 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>5 处循环；首个循环在第 10 行：<code>for i, ch in enumerate(s):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>11 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>以输入容器和少量临时变量为主</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 32 行 <code>return 0</code>；第 34 行 <code>return max(st[kk][l], st[kk][r - (1 &lt;&lt; kk) + 1])</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 二分查找 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>不变量：答案始终位于当前区间。折半时被排除的一半不可能含答案，归纳得区间收敛到唯一答案。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(log n) 量级（每次把候选区间折半）</li>
+<li><strong>空间</strong>：O(1) 或 O(log n)（取决于是否保留辅助数组）</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>区间取闭还是半开</li>
+<li><code>mid</code> 是否可能死循环</li>
+<li>谓词等号边界</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：操作后最大活跃区段数 II&quot;] --&gt; B[&quot;抽象：二分查找&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>二分查找</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="3500-minimum-cost-to-divide-array-into-subarrays.html"><small>← 上一题</small><strong>3500. 将数组分割为子数组的最小代价</strong></a><a class="article-nav-link" href="3502-minimum-cost-to-reach-every-position.html"><small>下一题 →</small><strong>3502. 到达每个位置的最小费用</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

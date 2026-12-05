@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1298. 你能从盒子里获得的最大糖果数 · LeetCode 全解档案</title>
+<meta name="description" content="1298. 你能从盒子里获得的最大糖果数 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/1298-maximum-candies-you-can-get-from-boxes.html">
+<meta property="og:title" content="1298. 你能从盒子里获得的最大糖果数">
+<meta property="og:description" content="1298. 你能从盒子里获得的最大糖果数 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/1298-maximum-candies-you-can-get-from-boxes.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat02">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">图论</span></div>
+<h1>1298. 你能从盒子里获得的最大糖果数</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=广度优先搜索">广度优先搜索</a><a class="chip" href="../index.html?tag=图">图</a><a class="chip" href="../index.html?tag=数组">数组</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/maximum-candies-you-can-get-from-boxes/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：广度优先搜索 · 图 · 数组　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/maximum-candies-you-can-get-from-boxes/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你 <code>n</code> 个盒子，每个盒子的格式为 <code>[status, candies, keys, containedBoxes]</code> ，其中：</p>
+<ul>
+<li>
+<p>状态字 <code>status[i]</code>：整数，如果 <code>box[i]</code> 是开的，那么是 <strong>1</strong>，否则是 <strong>0</strong>。</p>
+</li>
+<li>
+<p>糖果数 <code>candies[i]</code>: 整数，表示 <code>box[i]</code> 中糖果的数目。</p>
+</li>
+<li>
+<p>钥匙 <code>keys[i]</code>：数组，表示你打开 <code>box[i]</code> 后，可以得到一些盒子的钥匙，每个元素分别为该钥匙对应盒子的下标。</p>
+</li>
+<li>
+<p>内含的盒子 <code>containedBoxes[i]</code>：整数，表示放在 <code>box[i]</code> 里的盒子所对应的下标。</p>
+</li>
+</ul>
+<p>给你一个整数数组 <code>initialBoxes</code>，包含你最初拥有的盒子。你可以拿走每个 <strong>已打开盒子</strong>里的所有糖果，并且可以使用其中的钥匙去开启新的盒子，并且可以使用在其中发现的其他盒子。</p>
+<p>请你按照上述规则，返回可以获得糖果的 <strong>最大数目</strong>。</p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：status = [1,0,1,0], candies = [7,5,4,100], keys = [[],[],[1],[]], containedBoxes = [[1,2],[3],[],[]], initialBoxes = [0]
+输出：16
+解释：
+一开始你有盒子 0 。你将获得它里面的 7 个糖果和盒子 1 和 2。
+盒子 1 目前状态是关闭的，而且你还没有对应它的钥匙。所以你将会打开盒子 2 ，并得到里面的 4 个糖果和盒子 1 的钥匙。
+在盒子 1 中，你会获得 5 个糖果和盒子 3 ，但是你没法获得盒子 3 的钥匙所以盒子 3 会保持关闭状态。
+你总共可以获得的糖果数目 = 7 + 4 + 5 = 16 个。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：status = [1,0,0,0,0,0], candies = [1,1,1,1,1,1], keys = [[1,2,3,4,5],[],[],[],[],[]], containedBoxes = [[1,2,3,4,5],[],[],[],[],[]], initialBoxes = [0]
+输出：6
+解释：
+你一开始拥有盒子 0 。打开它你可以找到盒子 1,2,3,4,5 和它们对应的钥匙。
+打开这些盒子，你将获得所有盒子的糖果，所以总糖果数为 6 个。
+</code></pre>
+<p><strong>示例 3：</strong></p>
+<pre><code>输入：status = [1,1,1], candies = [100,1,100], keys = [[],[0,2],[]], containedBoxes = [[],[],[]], initialBoxes = [1]
+输出：1
+</code></pre>
+<p><strong>示例 4：</strong></p>
+<pre><code>输入：status = [1], candies = [100], keys = [[]], containedBoxes = [[]], initialBoxes = []
+输出：0
+</code></pre>
+<p><strong>示例 5：</strong></p>
+<pre><code>输入：status = [1,1,1], candies = [2,3,2], keys = [[],[],[]], containedBoxes = [[],[],[]], initialBoxes = [2,1,0]
+输出：7
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= status.length &lt;= 1000</code></p>
+</li>
+<li>
+<p><code>status.length == candies.length == keys.length == containedBoxes.length == n</code></p>
+</li>
+<li>
+<p><code>status[i]</code> 要么是 <code>0</code> 要么是 <code>1</code> 。</p>
+</li>
+<li>
+<p><code>1 &lt;= candies[i] &lt;= 1000</code></p>
+</li>
+<li>
+<p><code>0 &lt;= keys[i].length &lt;= status.length</code></p>
+</li>
+<li>
+<p><code>0 &lt;= keys[i][j] &lt; status.length</code></p>
+</li>
+<li>
+<p><code>keys[i]</code> 中的值都是互不相同的。</p>
+</li>
+<li>
+<p><code>0 &lt;= containedBoxes[i].length &lt;= status.length</code></p>
+</li>
+<li>
+<p><code>0 &lt;= containedBoxes[i][j] &lt; status.length</code></p>
+</li>
+<li>
+<p><code>containedBoxes[i]</code> 中的值都是互不相同的。</p>
+</li>
+<li>
+<p>每个盒子最多被一个盒子包含。</p>
+</li>
+<li>
+<p><code>0 &lt;= initialBoxes.length &lt;= status.length</code></p>
+</li>
+<li>
+<p><code>0 &lt;= initialBoxes[i] &lt; status.length</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>你能从盒子里获得的最大糖果数</strong>。它被标记为「广度优先搜索、图、数组」，难度为「困难」。</p>
+<p>第一层思考：把元素间关系写成边，问题就从“枚举组合”转为“在图上传播信息”。先确认是有向/无向、带权/无权，再选择遍历、最短路或连通性工具。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>图论</strong>。形式化建模如下：</p>
+<p>图 $G=(V,E)$，边权 $w:E\to\mathbb{R}$。BFS 按层扩展，满足
+$$dist[v]=dist[u]+1,\quad (u,v)\in E,$$
+得到无权图最短路；带权非负边使用 Dijkstra 的松弛
+$$dist[v]=\min(dist[v],dist[u]+w(u,v)).$$
+连通分量则等价于顶点集上的等价关系。</p>
+<p><img alt="图论结构示意图" src="../assets/diagrams/graph.svg" /></p>
+<p><em>图：图模型：顶点是对象，边是关系或代价。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>建图并确定边权</li>
+<li>选择 BFS/DFS/最短路</li>
+<li>维护距离或访问标记</li>
+<li>汇总连通块或目标点</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def maxCandies(self, status, candies, keys, containedBoxes, initialBoxes):
+        from collections import deque
+        have = set(initialBoxes)
+        opened = set()
+        q = deque(initialBoxes)
+        total = 0
+        while q:
+            b = q.popleft()
+            if b in opened or status[b] != 1:
+                continue
+            opened.add(b)
+            total += candies[b]
+            for key in keys[b]:
+                if status[key] != 1:
+                    status[key] = 1
+                    if key in have and key not in opened:
+                        q.append(key)
+            for box in containedBoxes[b]:
+                have.add(box)
+                if box not in opened:
+                    q.append(box)
+        return total
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>3 处循环；首个循环在第 8 行：<code>while q:</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>4 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引；队列控制搜索顺序</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 23 行 <code>return total</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 图论 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>BFS 按距离分层，首次到达即最短；Dijkstra 每次取出当前最小未确定点，非负边保证其距离不再被改进。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(|V| + |E|)（BFS/DFS）或 O(|E| log |V|)（最短路）</li>
+<li><strong>空间</strong>：O(|V| + |E|)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>重边与自环</li>
+<li>节点编号 0/1 基准</li>
+<li>非连通图</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：你能从盒子里获得的最大糖果数&quot;] --&gt; B[&quot;抽象：图论&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>图论</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="1297-maximum-number-of-occurrences-of-a-substring.html"><small>← 上一题</small><strong>1297. 子串的最大出现次数</strong></a><a class="article-nav-link" href="1299-replace-elements-with-greatest-element-on-right-side.html"><small>下一题 →</small><strong>1299. 将每个元素替换为右侧最大元素</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

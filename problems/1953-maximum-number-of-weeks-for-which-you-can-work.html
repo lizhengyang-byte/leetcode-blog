@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1953. 你可以工作的最大周数 · LeetCode 全解档案</title>
+<meta name="description" content="1953. 你可以工作的最大周数 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/1953-maximum-number-of-weeks-for-which-you-can-work.html">
+<meta property="og:title" content="1953. 你可以工作的最大周数">
+<meta property="og:description" content="1953. 你可以工作的最大周数 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/1953-maximum-number-of-weeks-for-which-you-can-work.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat17">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">数组与序列</span></div>
+<h1>1953. 你可以工作的最大周数</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=贪心">贪心</a><a class="chip" href="../index.html?tag=数组">数组</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/maximum-number-of-weeks-for-which-you-can-work/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：贪心 · 数组　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/maximum-number-of-weeks-for-which-you-can-work/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你 <code>n</code> 个项目，编号从 <code>0</code> 到 <code>n - 1</code> 。同时给你一个整数数组 <code>milestones</code> ，其中每个 <code>milestones[i]</code> 表示第 <code>i</code> 个项目中的阶段任务数量。</p>
+<p>你可以按下面两个规则参与项目中的工作：</p>
+<ul>
+<li>
+<p>每周，你将会完成 <strong>某一个</strong> 项目中的 <strong>恰好一个</strong> 阶段任务。你每周都 <strong>必须</strong> 工作。</p>
+</li>
+<li>
+<p>在 <strong>连续的</strong> 两周中，你 <strong>不能</strong> 参与并完成同一个项目中的两个阶段任务。</p>
+</li>
+</ul>
+<p>一旦所有项目中的全部阶段任务都完成，或者执行仅剩的一个阶段任务将会导致你违反上面的规则，你将 <strong>停止工作</strong>。注意，由于这些条件的限制，你可能无法完成所有阶段任务。</p>
+<p>返回在不违反上面规则的情况下你 <strong>最多</strong> 能工作多少周。</p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：milestones = [1,2,3]
+输出：6
+解释：一种可能的情形是：
+​​​​- 第 1 周，你参与并完成项目 0 中的一个阶段任务。
+- 第 2 周，你参与并完成项目 2 中的一个阶段任务。
+- 第 3 周，你参与并完成项目 1 中的一个阶段任务。
+- 第 4 周，你参与并完成项目 2 中的一个阶段任务。
+- 第 5 周，你参与并完成项目 1 中的一个阶段任务。
+- 第 6 周，你参与并完成项目 2 中的一个阶段任务。
+总周数是 6 。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：milestones = [5,2,1]
+输出：7
+解释：一种可能的情形是：
+- 第 1 周，你参与并完成项目 0 中的一个阶段任务。
+- 第 2 周，你参与并完成项目 1 中的一个阶段任务。
+- 第 3 周，你参与并完成项目 0 中的一个阶段任务。
+- 第 4 周，你参与并完成项目 1 中的一个阶段任务。
+- 第 5 周，你参与并完成项目 0 中的一个阶段任务。
+- 第 6 周，你参与并完成项目 2 中的一个阶段任务。
+- 第 7 周，你参与并完成项目 0 中的一个阶段任务。
+总周数是 7 。
+注意，你不能在第 8 周参与完成项目 0 中的最后一个阶段任务，因为这会违反规则。
+因此，项目 0 中会有一个阶段任务维持未完成状态。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>n == milestones.length</code></p>
+</li>
+<li>
+<p><code>1 &lt;= n &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>1 &lt;= milestones[i] &lt;= 10⁹</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>你可以工作的最大周数</strong>。它被标记为「贪心、数组」，难度为「中等」。</p>
+<p>第一层思考：数组问题的第一抓手是下标与区间。先明确要维护的是前缀、后缀、窗口还是差分，再决定扫描方向。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>数组与序列</strong>。形式化建模如下：</p>
+<p>数组 $a_0,\ldots,a_{n-1}$ 的前缀和定义为
+$$S_i=\sum_{j&lt;i}a_j,\qquad \sum_{j=l}^{r-1}a_j=S_r-S_l.$$
+差分是其逆运算：区间加 $x$ 只需修改 $d_l+=x,\ d_r-=x$，最后前缀还原。</p>
+<p><img alt="数组与序列结构示意图" src="../assets/diagrams/array.svg" /></p>
+<p><em>图：前缀和：区间和化为两个前缀之差。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>确定扫描方向</li>
+<li>维护前缀/差分/窗口</li>
+<li>逐元素更新</li>
+<li>输出区间结果</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def numberOfWeeks(self, milestones):
+        s=sum(milestones); m=max(milestones)
+        return s if m&lt;=s-m+1 else 2*(s-m)+1
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>没有显式循环，逻辑由常数次分支或库函数完成</td>
+</tr>
+<tr>
+<td>分支</td>
+<td>1 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>以输入容器和少量临时变量为主</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 4 行 <code>return s if m&lt;=s-m+1 else 2*(s-m)+1</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 数组与序列 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>前缀和归纳：$S_{i+1}=S_i+a_i$，故任意区间和可由两个前缀相减得到；差分与前缀互为逆运算。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(1) / O(n)，依输入规模而定</li>
+<li><strong>空间</strong>：O(1) 或 O(n)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>空数组</li>
+<li>单元素</li>
+<li>下标越界与负数下标</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：你可以工作的最大周数&quot;] --&gt; B[&quot;抽象：数组与序列&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>数组与序列</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="1952-three-divisors.html"><small>← 上一题</small><strong>1952. 三除数</strong></a><a class="article-nav-link" href="1954-minimum-garden-perimeter-to-collect-enough-apples.html"><small>下一题 →</small><strong>1954. 收集足够苹果的最小花园周长</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

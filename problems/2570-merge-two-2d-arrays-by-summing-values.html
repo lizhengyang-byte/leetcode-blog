@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2570. 合并两个二维数组 - 求和法 · LeetCode 全解档案</title>
+<meta name="description" content="2570. 合并两个二维数组 - 求和法 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/2570-merge-two-2d-arrays-by-summing-values.html">
+<meta property="og:title" content="2570. 合并两个二维数组 - 求和法">
+<meta property="og:description" content="2570. 合并两个二维数组 - 求和法 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/2570-merge-two-2d-arrays-by-summing-values.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat05">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 简单">简单</span><span class="chip cat">哈希表</span></div>
+<h1>2570. 合并两个二维数组 - 求和法</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=哈希表">哈希表</a><a class="chip" href="../index.html?tag=双指针">双指针</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/merge-two-2d-arrays-by-summing-values/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：简单　<strong>主题</strong>：数组 · 哈希表 · 双指针　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/merge-two-2d-arrays-by-summing-values/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你两个 <strong>二维</strong> 整数数组 <code>nums1</code> 和 <code>nums2.</code></p>
+<ul>
+<li>
+<p><code>nums1[i] = [id&lt;sub&gt;i&lt;/sub&gt;, val&lt;sub&gt;i&lt;/sub&gt;]</code> 表示编号为 <code>id&lt;sub&gt;i&lt;/sub&gt;</code> 的数字对应的值等于 <code>val&lt;sub&gt;i&lt;/sub&gt;</code> 。</p>
+</li>
+<li>
+<p><code>nums2[i] = [id&lt;sub&gt;i&lt;/sub&gt;, val&lt;sub&gt;i&lt;/sub&gt;]</code> 表示编号为 <code>id&lt;sub&gt;i&lt;/sub&gt;</code> 的数字对应的值等于 <code>val&lt;sub&gt;i&lt;/sub&gt;</code> 。</p>
+</li>
+</ul>
+<p>每个数组都包含 <strong>互不相同</strong> 的 id ，并按 id 以 <strong>递增</strong> 顺序排列。</p>
+<p>请你将两个数组合并为一个按 id 以递增顺序排列的数组，并符合下述条件：</p>
+<ul>
+<li>
+<p>只有在两个数组中至少出现过一次的 id 才能包含在结果数组内。</p>
+</li>
+<li>
+<p>每个 id 在结果数组中 <strong>只能出现一次</strong> ，并且其对应的值等于两个数组中该 id 所对应的值求和。如果某个数组中不存在该 id ，则假定其对应的值等于 <code>0</code> 。</p>
+</li>
+</ul>
+<p>返回结果数组。返回的数组需要按 id 以递增顺序排列。</p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：nums1 = [[1,2],[2,3],[4,5]], nums2 = [[1,4],[3,2],[4,1]]
+输出：[[1,6],[2,3],[3,2],[4,6]]
+解释：结果数组中包含以下元素：
+- id = 1 ，对应的值等于 2 + 4 = 6 。
+- id = 2 ，对应的值等于 3 。
+- id = 3 ，对应的值等于 2 。
+- id = 4 ，对应的值等于 5 + 1 = 6 。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：nums1 = [[2,4],[3,6],[5,5]], nums2 = [[1,3],[4,3]]
+输出：[[1,3],[2,4],[3,6],[4,3],[5,5]]
+解释：不存在共同 id ，在结果数组中只需要包含每个 id 和其对应的值。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= nums1.length, nums2.length &lt;= 200</code></p>
+</li>
+<li>
+<p><code>nums1[i].length == nums2[j].length == 2</code></p>
+</li>
+<li>
+<p><code>1 &lt;= id&lt;sub&gt;i&lt;/sub&gt;, val&lt;sub&gt;i&lt;/sub&gt;&lt;= 1000</code></p>
+</li>
+<li>
+<p>数组中的 id 互不相同</p>
+</li>
+<li>
+<p>数据均按 id 以严格递增顺序排列</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>合并两个二维数组 - 求和法</strong>。它被标记为「数组、哈希表、双指针」，难度为「简单」。</p>
+<p>第一层思考：需要频繁回答“这个值出现过吗/出现几次/上次在哪里”。哈希表把查询从线性比较降为期望常数时间，用空间换时间。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>哈希表</strong>。形式化建模如下：</p>
+<p>把值域 $U$ 映射到桶数组 $B[0..m-1]$：
+$$h:U\to\lbrace 0,\ldots,m-1\rbrace.$$
+理想均匀假设下，单次查找的期望代价为 $O(1+\alpha)$，其中 $\alpha=n/m$ 为装载因子。若用链地址法，桶内比较次数服从参数很小的分布。</p>
+<p><img alt="哈希表结构示意图" src="../assets/diagrams/hash.svg" /></p>
+<p><em>图：桶与链地址法：键经哈希进入桶，冲突串成链。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>选择键与值</li>
+<li>边扫描边插入/查询</li>
+<li>命中时更新答案</li>
+<li>处理重复键</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def mergeArrays(self, nums1, nums2):
+        d={}
+        for i,v in nums1: d[i]=d.get(i,0)+v
+        for i,v in nums2: d[i]=d.get(i,0)+v
+        return [[k,d[k]] for k in sorted(d)]
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>3 处循环；首个循环在第 4 行：<code>for i,v in nums1: d[i]=d.get(i,0)+v</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>0 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 6 行 <code>return [[k,d[k]] for k in sorted(d)]</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 哈希表 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>每个键经同一哈希函数落入唯一桶；插入与查询访问同一桶，故能找回全部同键记录。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：期望 O(n)，最坏 O(n²)（哈希退化时）</li>
+<li><strong>空间</strong>：O(n)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>键是否存在与键值为 0 的区分</li>
+<li>重复元素计数</li>
+<li>哈希冲突与最坏复杂度</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：合并两个二维数组 - 求和法&quot;] --&gt; B[&quot;抽象：哈希表&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>哈希表</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="2569-handling-sum-queries-after-update.html"><small>← 上一题</small><strong>2569. 更新数组后处理求和查询</strong></a><a class="article-nav-link" href="2571-minimum-operations-to-reduce-an-integer-to-0.html"><small>下一题 →</small><strong>2571. 将整数减少到零需要的最少操作数</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

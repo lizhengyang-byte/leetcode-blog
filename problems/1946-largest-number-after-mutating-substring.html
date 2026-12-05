@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1946. 子字符串突变后可能得到的最大整数 · LeetCode 全解档案</title>
+<meta name="description" content="1946. 子字符串突变后可能得到的最大整数 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/1946-largest-number-after-mutating-substring.html">
+<meta property="og:title" content="1946. 子字符串突变后可能得到的最大整数">
+<meta property="og:description" content="1946. 子字符串突变后可能得到的最大整数 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/1946-largest-number-after-mutating-substring.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat07">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">字符串</span></div>
+<h1>1946. 子字符串突变后可能得到的最大整数</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=贪心">贪心</a><a class="chip" href="../index.html?tag=数组">数组</a><a class="chip" href="../index.html?tag=字符串">字符串</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/largest-number-after-mutating-substring/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：贪心 · 数组 · 字符串　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/largest-number-after-mutating-substring/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个字符串 <code>num</code> ，该字符串表示一个大整数。另给你一个长度为 <code>10</code> 且 <strong>下标从 0 开始</strong> 的整数数组 <code>change</code> ，该数组将 <code>0-9</code> 中的每个数字映射到另一个数字。更规范的说法是，数字 <code>d</code> 映射为数字 <code>change[d]</code> 。</p>
+<p>你可以选择 <strong>突变</strong> <code>num</code> 的任一子字符串。<strong>突变</strong> 子字符串意味着将每位数字 <code>num[i]</code> 替换为该数字在 <code>change</code> 中的映射（也就是说，将 <code>num[i]</code> 替换为 <code>change[num[i]]</code>）。</p>
+<p>请你找出在对 <code>num</code> 的任一子字符串执行突变操作（也可以不执行）后，可能得到的 <strong>最大整数</strong> ，并用字符串表示返回。</p>
+<p><strong>子字符串</strong> 是字符串中的一个连续序列。</p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：num = &quot;132&quot;, change = [9,8,5,0,3,6,4,2,6,8]
+输出：&quot;832&quot;
+解释：替换子字符串 &quot;1&quot;：
+- 1 映射为 change[1] = 8 。
+因此 &quot;132&quot; 变为 &quot;832&quot; 。
+&quot;832&quot; 是可以构造的最大整数，所以返回它的字符串表示。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：num = &quot;021&quot;, change = [9,4,3,5,7,2,1,9,0,6]
+输出：&quot;934&quot;
+解释：替换子字符串 &quot;021&quot;：
+- 0 映射为 change[0] = 9 。
+- 2 映射为 change[2] = 3 。
+- 1 映射为 change[1] = 4 。
+因此，&quot;021&quot; 变为 &quot;934&quot; 。
+&quot;934&quot; 是可以构造的最大整数，所以返回它的字符串表示。 
+</code></pre>
+<p><strong>示例 3：</strong></p>
+<pre><code>输入：num = &quot;5&quot;, change = [1,4,7,5,3,2,5,6,9,4]
+输出：&quot;5&quot;
+解释：&quot;5&quot; 已经是可以构造的最大整数，所以返回它的字符串表示。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= num.length &lt;= 10⁵</code></p>
+</li>
+<li>
+<p><code>num</code> 仅由数字 <code>0-9</code> 组成</p>
+</li>
+<li>
+<p><code>change.length == 10</code></p>
+</li>
+<li>
+<p><code>0 &lt;= change[d] &lt;= 9</code></p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>子字符串突变后可能得到的最大整数</strong>。它被标记为「贪心、数组、字符串」，难度为「中等」。</p>
+<p>第一层思考：字符串问题的核心是“前缀/后缀/模式”的复用。哈希、KMP、字典树或后缀结构都是把重复比较压缩成可复用的信息。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>字符串</strong>。形式化建模如下：</p>
+<p>字符串 $s=s_0s_1\cdots s_{n-1}$ 的前缀函数定义为
+$$\pi[i]=\max\lbrace k&lt;i: s[0..k-1]=s[i-k+1..i]\rbrace.$$
+它刻画“既是前缀又是后缀”的最长长度，使模式匹配在均摊 $O(n)$ 内完成。</p>
+<p><img alt="字符串结构示意图" src="../assets/diagrams/string.svg" /></p>
+<p><em>图：前缀复用：预处理模式，文本指针不回溯。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>确定前缀/模式结构</li>
+<li>预处理哈希或前缀函数</li>
+<li>线性扫描匹配</li>
+<li>汇总匹配位置</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">class Solution:
+    def maximumNumber(self, num, change):
+        a=list(num); started=False
+        for i,ch in enumerate(num):
+            d=int(ch); m=change[d]
+            if not started:
+                if m&gt;d: a[i]=str(m); started=True
+            else:
+                if m&gt;=d: a[i]=str(m)
+                else: break
+        return ''.join(a)
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>1 处循环；首个循环在第 4 行：<code>for i,ch in enumerate(num):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>5 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>以输入容器和少量临时变量为主</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 11 行 <code>return ''.join(a)</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 字符串 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>前缀函数保持“最长真前缀等于后缀”的定义；失配时沿 border 链回退不会跳过可行长度。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(n)（一次扫描）或 O(n log n)</li>
+<li><strong>空间</strong>：O(n)（前缀/后缀结构）</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>空串</li>
+<li>大小写与字符集</li>
+<li>前缀函数下标偏移</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：子字符串突变后可能得到的最大整数&quot;] --&gt; B[&quot;抽象：字符串&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>字符串</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="1945-sum-of-digits-of-string-after-convert.html"><small>← 上一题</small><strong>1945. 字符串转化后的各位数字之和</strong></a><a class="article-nav-link" href="1947-maximum-compatibility-score-sum.html"><small>下一题 →</small><strong>1947. 最大兼容性评分和</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

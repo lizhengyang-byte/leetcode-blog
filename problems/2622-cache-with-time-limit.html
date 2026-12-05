@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2622. 有时间限制的缓存 · LeetCode 全解档案</title>
+<meta name="description" content="2622. 有时间限制的缓存 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/2622-cache-with-time-limit.html">
+<meta property="og:title" content="2622. 有时间限制的缓存">
+<meta property="og:description" content="2622. 有时间限制的缓存 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/2622-cache-with-time-limit.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat17">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 中等">中等</span><span class="chip cat">综合算法</span></div>
+<h1>2622. 有时间限制的缓存</h1>
+<div class="tagrow"></div>
+<div class="meta-line">语言：JavaScript</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/cache-with-time-limit/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：中等　<strong>主题</strong>：算法　<strong>代码</strong>：JavaScript　<a href="https://leetcode.cn/problems/cache-with-time-limit/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>编写一个类，它允许获取和设置键-值对，并且每个键都有一个 <strong>过期时间</strong> 。</p>
+<p>该类有三个公共方法：</p>
+<p><code>set(key, value, duration)</code> ：接收参数为整型键 <code>key</code> 、整型值 <code>value</code> 和以毫秒为单位的持续时间 <code>duration</code> 。一旦 <code>duration</code> 到期后，这个键就无法访问。如果相同的未过期键已经存在，该方法将返回 <code>true</code> ，否则返回 <code>false</code> 。如果该键已经存在，则它的值和持续时间都应该被覆盖。</p>
+<p><code>get(key)</code> ：如果存在一个未过期的键，它应该返回这个键相关的值。否则返回 <code>-1</code> 。</p>
+<p><code>count()</code> ：返回未过期键的总数。</p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入： 
+actions = [&quot;TimeLimitedCache&quot;, &quot;set&quot;, &quot;get&quot;, &quot;count&quot;, &quot;get&quot;]
+values = [[], [1, 42, 100], [1], [], [1]]
+timeDelays = [0, 0, 50, 50, 150]
+输出： [null, false, 42, 1, -1]
+解释：
+在 t=0 时，缓存被构造。
+在 t=0 时，添加一个键值对 (1: 42) ，过期时间为 100ms 。因为该值不存在，因此返回false。
+在 t=50 时，请求 key=1 并返回值 42。
+在 t=50 时，调用 count() ，缓存中有一个未过期的键。
+在 t=100 时，key=1 到期。
+在 t=150 时，调用 get(1) ，返回 -1，因为缓存是空的。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：
+actions = [&quot;TimeLimitedCache&quot;, &quot;set&quot;, &quot;set&quot;, &quot;get&quot;, &quot;get&quot;, &quot;get&quot;, &quot;count&quot;]
+values = [[], [1, 42, 50], [1, 50, 100], [1], [1], [1], []]
+timeDelays = [0, 0, 40, 50, 120, 200, 250]
+输出： [null, false, true, 50, 50, -1]
+解释：
+在 t=0 时，缓存被构造。
+在 t=0 时，添加一个键值对 (1: 42) ，过期时间为 50ms。因为该值不存在，因此返回false。
+当 t=40 时，添加一个键值对 (1: 50) ，过期时间为 100ms。因为一个未过期的键已经存在，返回 true 并覆盖这个键的旧值。
+在 t=50 时，调用 get(1) ，返回 50。
+在 t=120 时，调用 get(1) ，返回 50。
+在 t=140 时，key=1 过期。
+在 t=200 时，调用 get(1) ，但缓存为空，因此返回 -1。
+在 t=250 时，count() 返回0 ，因为缓存是空的，没有未过期的键。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>0 &lt;= key, value &lt;= 10⁹</code></p>
+</li>
+<li>
+<p><code>0 &lt;= duration &lt;= 1000</code></p>
+</li>
+<li>
+<p><code>1 &lt;= actions.length &lt;= 100</code></p>
+</li>
+<li>
+<p><code>actions.length === values.length</code></p>
+</li>
+<li>
+<p><code>actions.length === timeDelays.length</code></p>
+</li>
+<li>
+<p><code>0 &lt;= timeDelays[i] &lt;= 1450</code></p>
+</li>
+<li>
+<p><code>actions[i]</code> 是 "TimeLimitedCache"、"set"、"get" 和 "count" 中的一个。</p>
+</li>
+<li>
+<p>第一个操作始终是 "TimeLimitedCache" 而且一定会以 0 毫秒的延迟立即执行</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>有时间限制的缓存</strong>。它被标记为「基础算法」，难度为「中等」。</p>
+<p>第一层思考：先把输入、输出与约束形式化，再寻找可复用的子结构；用不变量约束每一步，最后检查边界与复杂度。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>综合算法</strong>。形式化建模如下：</p>
+<p>将问题抽象为状态空间 $(X,\to)$，解是一条从初始状态到目标状态的路径。若状态数为 $N$、平均分支为 $b$，朴素搜索代价约为 $O(b^d)$；利用记忆化或单调性可把已计算状态折叠为 $O(N)$。</p>
+<p><img alt="综合算法结构示意图" src="../assets/diagrams/general.svg" /></p>
+<p><em>图：四步框架：形式化、建模、求解、验证。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>形式化输入输出</li>
+<li>选择状态表示</li>
+<li>迭代或递归求解</li>
+<li>验证边界</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-javascript">var TimeLimitedCache = function() {
+    this.m = new Map();
+};
+
+TimeLimitedCache.prototype.set = function(key, value, duration) {
+    const now = Date.now();
+    const old = this.m.get(key);
+    const existed = old !== undefined &amp;&amp; old.exp &gt; now;
+    this.m.set(key, {v: value, exp: now + duration});
+    return existed;
+};
+
+TimeLimitedCache.prototype.get = function(key) {
+    const e = this.m.get(key);
+    if (!e) return -1;
+    if (Date.now() &gt;= e.exp) {
+        this.m.delete(key);
+        return -1;
+    }
+    return e.v;
+};
+
+TimeLimitedCache.prototype.count = function() {
+    const now = Date.now();
+    let n = 0;
+    for (const [k, e] of this.m) {
+        if (e.exp &gt; now) n++;
+        else this.m.delete(k);
+    }
+    return n;
+};
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 1 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>1 处循环；首个循环在第 26 行：<code>for (const [k, e] of this.m) {</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>4 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>数组/表结构承载状态；哈希容器去重/索引</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 10 行 <code>return existed;</code>；第 15 行 <code>if (!e) return -1;</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 综合算法 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>对状态数或递归深度归纳：初始状态正确；每次转移只依赖已证明正确的状态，终止时得到目标解。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(n)（线性扫描）</li>
+<li><strong>空间</strong>：O(1) 或 O(n)</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>输入为空</li>
+<li>答案不存在</li>
+<li>极端数据规模</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：有时间限制的缓存&quot;] --&gt; B[&quot;抽象：综合算法&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>综合算法</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="2621-sleep.html"><small>← 上一题</small><strong>2621. 睡眠函数</strong></a><a class="article-nav-link" href="2623-memoize.html"><small>下一题 →</small><strong>2623. 记忆函数</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3008. 找出数组中的美丽下标 II · LeetCode 全解档案</title>
+<meta name="description" content="3008. 找出数组中的美丽下标 II 的题意、数学模型、代码解析与复杂度分析。">
+<link rel="canonical" href="https://lizhengyang-byte.github.io/leetcode-blog/problems/3008-find-beautiful-indices-in-the-given-array-ii.html">
+<meta property="og:title" content="3008. 找出数组中的美丽下标 II">
+<meta property="og:description" content="3008. 找出数组中的美丽下标 II 的题意、数学模型、代码解析与复杂度分析。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lizhengyang-byte.github.io/leetcode-blog/problems/3008-find-beautiful-indices-in-the-given-array-ii.html">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']]}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body class="article-page cat03">
+<header class="topbar"><a class="brand" href="../index.html">LeetCode 全解档案</a><nav><a href="../index.html">题目索引</a><a href="../about.html">关于</a></nav></header>
+<main class="article-wrap">
+<aside class="article-meta">
+<a class="back" href="../index.html">← 返回索引</a>
+<div class="badge-row"><span class="diff 困难">困难</span><span class="chip cat">二分查找</span></div>
+<h1>3008. 找出数组中的美丽下标 II</h1>
+<div class="tagrow"><a class="chip" href="../index.html?tag=双指针">双指针</a><a class="chip" href="../index.html?tag=字符串">字符串</a><a class="chip" href="../index.html?tag=二分查找">二分查找</a><a class="chip" href="../index.html?tag=String Matching">String Matching</a><a class="chip" href="../index.html?tag=哈希函数">哈希函数</a><a class="chip" href="../index.html?tag=滚动哈希">滚动哈希</a><a class="chip" href="../index.html?tag=KMP 算法">KMP 算法</a><a class="chip" href="../index.html?tag=Boyer–Moore 算法">Boyer–Moore 算法</a></div>
+<div class="meta-line">语言：Python 3</div>
+<a class="source" target="_blank" rel="noopener" href="https://leetcode.cn/problems/find-beautiful-indices-in-the-given-array-ii/">LeetCode 原题 ↗</a>
+</aside>
+<article class="prose"><blockquote>
+<p><strong>难度</strong>：困难　<strong>主题</strong>：双指针 · 字符串 · 二分查找 · String Matching · 哈希函数 · 滚动哈希 · KMP 算法 · Boyer–Moore 算法　<strong>代码</strong>：Python 3　<a href="https://leetcode.cn/problems/find-beautiful-indices-in-the-given-array-ii/">原题链接</a></p>
+</blockquote>
+<h2 id="_1">一、题意与约束</h2>
+<p>给你一个下标从 <strong>0</strong> 开始的字符串 <code>s</code> 、字符串 <code>a</code> 、字符串 <code>b</code> 和一个整数 <code>k</code> 。</p>
+<p>如果下标 <code>i</code> 满足以下条件，则认为它是一个 <strong>美丽下标</strong> ：</p>
+<ul>
+<li>
+<p><code>0 &lt;= i &lt;= s.length - a.length</code></p>
+</li>
+<li>
+<p><code>s[i..(i + a.length - 1)] == a</code></p>
+</li>
+<li>
+<p>存在下标 <code>j</code> 使得：</p>
+</li>
+<li>
+<p><code>0 &lt;= j &lt;= s.length - b.length</code></p>
+</li>
+<li>
+<p><code>s[j..(j + b.length - 1)] == b</code></p>
+</li>
+<li>
+<p><code>|j - i| &lt;= k</code></p>
+</li>
+</ul>
+<p>以数组形式按<strong>从小到大排序</strong>返回美丽下标。</p>
+<p><strong>示例 1：</strong></p>
+<pre><code>输入：s = &quot;isawsquirrelnearmysquirrelhouseohmy&quot;, a = &quot;my&quot;, b = &quot;squirrel&quot;, k = 15
+输出：[16,33]
+解释：存在 2 个美丽下标：[16,33]。
+- 下标 16 是美丽下标，因为 s[16..17] == &quot;my&quot; ，且存在下标 4 ，满足 s[4..11] == &quot;squirrel&quot; 且 |16 - 4| &lt;= 15 。
+- 下标 33 是美丽下标，因为 s[33..34] == &quot;my&quot; ，且存在下标 18 ，满足 s[18..25] == &quot;squirrel&quot; 且 |33 - 18| &lt;= 15 。
+因此返回 [16,33] 作为结果。
+</code></pre>
+<p><strong>示例 2：</strong></p>
+<pre><code>输入：s = &quot;abcd&quot;, a = &quot;a&quot;, b = &quot;a&quot;, k = 4
+输出：[0]
+解释：存在 1 个美丽下标：[0]。
+- 下标 0 是美丽下标，因为 s[0..0] == &quot;a&quot; ，且存在下标 0 ，满足 s[0..0] == &quot;a&quot; 且 |0 - 0| &lt;= 4 。
+因此返回 [0] 作为结果。
+</code></pre>
+<p><strong>提示：</strong></p>
+<ul>
+<li>
+<p><code>1 &lt;= k &lt;= s.length &lt;= 5 * 10⁵</code></p>
+</li>
+<li>
+<p><code>1 &lt;= a.length, b.length &lt;= 5 * 10⁵</code></p>
+</li>
+<li>
+<p><code>s</code>、<code>a</code>、和 <code>b</code> 只包含小写英文字母。</p>
+</li>
+</ul>
+<h2 id="_2">二、思考过程</h2>
+<p>先抓住题目的对象与目标：<strong>找出数组中的美丽下标 II</strong>。它被标记为「双指针、字符串、二分查找、String Matching」，难度为「困难」。</p>
+<p>第一层思考：答案空间具有单调性：若某个候选可行，则比它更保守的候选也可行（或反之）。于是不必逐项枚举，只需维护一个始终包含答案的区间。</p>
+<p>第二层思考：不要急着写完整代码，先把“可复用的中间结果”找出来。若暴力枚举会重复计算同一子结构，就用记忆化、前缀和或哈希把结果存下来；若答案具有单调性，就用二分或双指针缩小搜索空间。</p>
+<p>第三层思考：确定一个<strong>不变量</strong>——循环每推进一步，它都必须成立。这个不变量既是正确性的骨架，也是边界条件的检查表。最后用题目样例手工走一遍，确认初始状态、转移和终止状态都没有漏项。</p>
+<h2 id="_3">三、数学模型与数学原理</h2>
+<p>本题归入 <strong>二分查找</strong>。形式化建模如下：</p>
+<p>设候选域为有序集合 $A$，谓词 $P:A\to\lbrace 0,1\rbrace$ 单调：$P(x)=1\Rightarrow P(y)=1\ (y\ge x)$。二分维护区间 $[L,R]$，并保持“答案始终在区间内”的不变量：
+$$L\le x^{*}&lt;R,\qquad mid=\left\lfloor\frac{L+R}{2}\right\rfloor.$$
+每轮排除一半，区间长度满足 $R-L\le 2^{-t}(R_0-L_0)$，故至多 $O(\log n)$ 轮。</p>
+<p><img alt="二分查找结构示意图" src="../assets/diagrams/binary.svg" /></p>
+<p><em>图：区间折半：每轮排除一半候选。</em></p>
+<h2 id="_4">四、算法设计</h2>
+<ol>
+<li>确定单调谓词</li>
+<li>设定闭/半开区间</li>
+<li>循环折半并保持不变量</li>
+<li>返回边界答案</li>
+</ol>
+<h2 id="_5">五、代码实现</h2>
+<pre><code class="language-python3">
+class Solution:
+    def beautifulIndices(self, s: str, a: str, b: str, k: int) -&gt; List[int]:
+        import bisect
+        def occurrences(pat):
+            m = len(pat)
+            if m &gt; len(s):
+                return []
+            pi = [0] * m
+            for i in range(1, m):
+                j = pi[i - 1]
+                while j and pat[i] != pat[j]:
+                    j = pi[j - 1]
+                if pat[i] == pat[j]:
+                    j += 1
+                pi[i] = j
+            res = []
+            j = 0
+            for i, ch in enumerate(s):
+                while j and ch != pat[j]:
+                    j = pi[j - 1]
+                if ch == pat[j]:
+                    j += 1
+                if j == m:
+                    res.append(i - m + 1)
+                    j = pi[j - 1]
+            return res
+        A = occurrences(a)
+        B = occurrences(b)
+        out = []
+        for i in A:
+            pos = bisect.bisect_left(B, i - k)
+            if pos &lt; len(B) and B[pos] &lt;= i + k:
+                out.append(i)
+        return out
+
+</code></pre>
+<h2 id="_6">六、代码解析</h2>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入口</td>
+<td>第 2 行定义主入口/主体结构</td>
+</tr>
+<tr>
+<td>迭代</td>
+<td>5 处循环；首个循环在第 10 行：<code>for i in range(1, m):</code></td>
+</tr>
+<tr>
+<td>分支</td>
+<td>5 处条件判断；用于处理边界、命中或状态转移</td>
+</tr>
+<tr>
+<td>数据结构</td>
+<td>以输入容器和少量临时变量为主</td>
+</tr>
+<tr>
+<td>返回</td>
+<td>第 8 行 <code>return []</code>；第 27 行 <code>return res</code></td>
+</tr>
+</tbody>
+</table>
+<p>代码的骨架是“维护 二分查找 所需的状态，再按约束逐步推进”。阅读时先盯住状态容器，再盯住每次更新：<strong>任何一次更新都必须让不变量继续成立</strong>。</p>
+<h2 id="_7">七、正确性论证</h2>
+<p>不变量：答案始终位于当前区间。折半时被排除的一半不可能含答案，归纳得区间收敛到唯一答案。</p>
+<h2 id="_8">八、复杂度分析</h2>
+<ul>
+<li><strong>时间</strong>：O(log n) 量级（每次把候选区间折半）</li>
+<li><strong>空间</strong>：O(1) 或 O(log n)（取决于是否保留辅助数组）</li>
+</ul>
+<blockquote>
+<p>复杂度按算法标签与代码结构推导；常数因子和语言实现会影响实测时间。</p>
+</blockquote>
+<h2 id="_9">九、边界与易错点</h2>
+<ul>
+<li>区间取闭还是半开</li>
+<li><code>mid</code> 是否可能死循环</li>
+<li>谓词等号边界</li>
+</ul>
+<h2 id="_10">十、算法地图</h2>
+<pre><code class="language-mermaid">flowchart LR
+    A[&quot;读题：找出数组中的美丽下标 II&quot;] --&gt; B[&quot;抽象：二分查找&quot;]
+    B --&gt; C[&quot;维护不变量&quot;]
+    C --&gt; D[&quot;编码与边界&quot;]
+    D --&gt; E[&quot;样例验证&quot;]
+    E --&gt; F[&quot;复杂度复核&quot;]
+</code></pre>
+<h2 id="_11">十一、小结</h2>
+<ul>
+<li>先识别 <strong>二分查找</strong> 的结构，再选择状态表示。</li>
+<li>把不变量写进循环，把边界写进初始化。</li>
+<li>代码通过后再复核复杂度，避免“能过样例但过不了极限数据”。</li>
+</ul></article>
+<nav class="article-nav"><a class="article-nav-link" href="3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k.html"><small>← 上一题</small><strong>3007. 价值和小于等于 K 的最大数字</strong></a><a class="article-nav-link" href="3010-divide-an-array-into-subarrays-with-minimum-cost-i.html"><small>下一题 →</small><strong>3010. 将数组分成最小总代价的子数组 I</strong></a></nav>
+</main>
+<footer class="footer"><p>LeetCode 全解档案 · 3724 道免费题 · 生成于 2026-12-05</p><p>题目版权归 LeetCode 所有，题解内容仅供学习。</p></footer>
+<script src="../assets/app.js"></script>
+</body></html>
