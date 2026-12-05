@@ -570,7 +570,7 @@ def page_html(p, markdown_text, deep=False, prev_p=None, next_p=None):
     fn = f"{p['id'].replace(' ', '')}-{p['slug']}"
     def nav(q, label):
         if not q:
-            return '<span class="article-nav-empty"></span>'
+            return ''
         qfn = f"{q['id'].replace(' ', '')}-{q['slug']}"
         return (f'<a class="article-nav-link" href="{qfn}.html"><small>{label}</small>'
                 f'<strong>{html.escape(str(q["id"]) + ". " + q["title_cn"])}</strong></a>')
