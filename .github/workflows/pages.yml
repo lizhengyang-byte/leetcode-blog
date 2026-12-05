@@ -20,14 +20,31 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Apply pending refinements
+        run: |
+          if [ -f refinements.patch ]; then
+            git apply refinements.patch
+            echo "refinements applied"
+          fi
       - name: Install dependencies
         run: pip install -r requirements.txt
-      - name: Build site from corpus
+      - name: Build site and markdown
         run: |
-          if [ ! -f docs/index.html ]; then
-            python generate.py --data data/corpus.json --out docs --posts posts
-          fi
+          python generate.py --data data/corpus.json --out docs --posts posts
           touch docs/.nojekyll
+      - name: Commit refreshed source and markdown
+        run: |
+          git config user.name "leetcode-archive-bot"
+          git config user.email "leetcode-archive-bot@users.noreply.github.com"
+          git config http.postBuffer 524288000
+          git add generate.py assets/style.css posts
+          if [ -f refinements.patch ]; then git rm refinements.patch; fi
+          if git diff --cached --quiet; then
+            echo "No source or markdown changes"
+          else
+            git commit -m "docs: refine pages and refresh markdown [skip ci]"
+            git push
+          fi
       - name: Publish to gh-pages
         uses: peaceiris/actions-gh-pages@v4
         with:
