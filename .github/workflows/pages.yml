@@ -22,10 +22,11 @@ jobs:
           python-version: '3.11'
       - name: Apply pending refinements
         run: |
-          if [ -f refinements.patch ]; then
-            patch -p1 --fuzz=3 < refinements.patch
-            echo "refinements applied"
-          fi
+          for p in refinements*.patch; do
+            [ -f "$p" ] || continue
+            patch -p1 --fuzz=3 < "$p"
+            echo "applied $p"
+          done
       - name: Install dependencies
         run: pip install -r requirements.txt
       - name: Build site and markdown
@@ -38,7 +39,10 @@ jobs:
           git config user.email "leetcode-archive-bot@users.noreply.github.com"
           git config http.postBuffer 524288000
           git add generate.py assets/style.css posts
-          if [ -f refinements.patch ]; then git rm refinements.patch; fi
+          for p in refinements*.patch; do
+            [ -f "$p" ] || continue
+            git rm "$p"
+          done
           if git diff --cached --quiet; then
             echo "No source or markdown changes"
           else
