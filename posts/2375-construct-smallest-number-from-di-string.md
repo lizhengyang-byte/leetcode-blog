@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["栈", "贪心", "字符串", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/construct-smallest-number-from-di-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2375. 根据模式串构造最小数字

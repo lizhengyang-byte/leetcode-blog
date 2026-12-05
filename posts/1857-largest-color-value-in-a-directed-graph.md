@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["图", "拓扑排序", "记忆化", "哈希表", "字符串", "动态规划", "计数", "有向无环图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-color-value-in-a-directed-graph/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1857. 有向图中最大颜色值

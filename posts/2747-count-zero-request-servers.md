@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "排序", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-zero-request-servers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2747. 统计没有收到请求的服务器数目

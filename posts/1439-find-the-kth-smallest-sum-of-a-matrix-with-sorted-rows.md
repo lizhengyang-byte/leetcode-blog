@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找", "矩阵", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-kth-smallest-sum-of-a-matrix-with-sorted-rows/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1439. 有序矩阵中的第 k 个最小数组和

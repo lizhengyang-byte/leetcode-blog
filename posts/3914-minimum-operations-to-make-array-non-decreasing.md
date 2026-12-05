@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-array-non-decreasing/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3914. 使数组非递减需要的最小累计值

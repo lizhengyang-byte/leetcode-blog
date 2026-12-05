@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "链表", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/double-a-number-represented-as-a-linked-list/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2816. 翻倍以链表形式表示的数字

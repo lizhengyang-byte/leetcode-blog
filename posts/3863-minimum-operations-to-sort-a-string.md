@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-sort-a-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3863. 将一个字符串排序的最小操作次数

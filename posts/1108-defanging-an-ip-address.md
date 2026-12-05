@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/defanging-an-ip-address/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1108. IP 地址无效化

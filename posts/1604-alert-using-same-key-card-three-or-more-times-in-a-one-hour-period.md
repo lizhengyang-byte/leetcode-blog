@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1604. 警告一小时内使用相同员工卡大于等于三次的人

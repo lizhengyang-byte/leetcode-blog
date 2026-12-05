@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "双指针", "枚举", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-integer-added-to-array-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3132. 找出与数组相加的整数 II

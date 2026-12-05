@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-degree-of-a-connected-trio-in-a-graph/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1761. 一个图中连通三元组的最小度数

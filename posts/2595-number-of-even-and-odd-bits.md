@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-even-and-odd-bits/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2595. 奇偶位数

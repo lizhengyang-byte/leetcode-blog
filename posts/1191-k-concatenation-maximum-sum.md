@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/k-concatenation-maximum-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1191. K 次串联后最大子数组之和

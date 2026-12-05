@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-grid-of-region-average/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3030. 找出网格的区域平均强度

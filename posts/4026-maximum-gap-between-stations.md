@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-gap-between-stations/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4026. 工位的最大间隔

@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/valid-mountain-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 941. 有效的山脉数组

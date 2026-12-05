@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["字典树", "数组", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/iSwD2y/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 065. 单词的压缩编码

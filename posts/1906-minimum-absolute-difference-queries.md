@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-absolute-difference-queries/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1906. 查询差绝对值的最小值

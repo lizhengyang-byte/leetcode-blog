@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["线段树", "数组", "二分查找", "扫描线"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/separate-squares-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3454. 分割正方形 II

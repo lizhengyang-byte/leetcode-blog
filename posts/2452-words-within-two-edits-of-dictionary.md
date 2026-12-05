@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["字典树", "数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/words-within-two-edits-of-dictionary/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2452. 距离字典两次编辑以内的单词

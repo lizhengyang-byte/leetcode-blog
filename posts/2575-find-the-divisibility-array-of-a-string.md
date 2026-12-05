@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-divisibility-array-of-a-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2575. 找出字符串的可整除数组

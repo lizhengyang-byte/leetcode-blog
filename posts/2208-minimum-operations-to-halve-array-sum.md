@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-halve-array-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2208. 将数组和减半的最少操作次数

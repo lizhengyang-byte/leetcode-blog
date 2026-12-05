@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数学", "二分查找", "组合数学", "最大公约数", "数论", "容斥原理", "欧几里得算法", "最小公倍数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/ugly-number-iii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1201. 丑数 III

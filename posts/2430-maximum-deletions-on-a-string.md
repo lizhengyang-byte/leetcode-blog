@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["字符串", "动态规划", "String Matching", "哈希函数", "滚动哈希"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-deletions-on-a-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2430. 对字母串可执行的最大删除数

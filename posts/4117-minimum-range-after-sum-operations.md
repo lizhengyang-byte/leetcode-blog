@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-range-after-sum-operations/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4117. 求和操作以后的最小极差

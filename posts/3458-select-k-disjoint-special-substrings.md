@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "哈希表", "字符串", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/select-k-disjoint-special-substrings/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3458. 选择 K 个互不重叠的特殊子字符串

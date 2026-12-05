@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/apply-operations-to-make-all-array-elements-equal-to-zero/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2772. 使数组中的所有元素都等于零

@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-initial-energy-to-finish-tasks/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1665. 完成所有任务的最少初始能量

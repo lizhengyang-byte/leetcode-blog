@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-value-of-concatenated-binary-segments/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3897. 连接二进制片段得到的最大值

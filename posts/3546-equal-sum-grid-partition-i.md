@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "枚举", "矩阵", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/equal-sum-grid-partition-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3546. 等和矩阵分割 I

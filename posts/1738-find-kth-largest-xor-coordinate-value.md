@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["位运算", "数组", "分治", "矩阵", "前缀和", "快速选择", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-kth-largest-xor-coordinate-value/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1738. 找出第 K 大的异或坐标值

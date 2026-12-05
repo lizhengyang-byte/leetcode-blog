@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/unique-substrings-in-wraparound-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 467. 环绕字符串中唯一的子字符串

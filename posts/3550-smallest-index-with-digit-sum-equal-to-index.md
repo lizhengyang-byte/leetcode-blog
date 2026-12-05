@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-index-with-digit-sum-equal-to-index/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3550. 数位和等于下标的最小下标

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/determine-if-two-strings-are-close/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1657. 确定两个字符串是否接近

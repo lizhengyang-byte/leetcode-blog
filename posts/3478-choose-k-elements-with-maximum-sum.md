@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["数组", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/choose-k-elements-with-maximum-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3478. 选出和最大的 K 个元素

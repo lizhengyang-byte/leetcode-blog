@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "广度优先搜索"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/pythagorean-distance-nodes-in-a-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3820. 树上的勾股距离节点

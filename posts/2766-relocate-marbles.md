@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "排序", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/relocate-marbles/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2766. 重新放置石块

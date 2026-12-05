@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串", "String Matching"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/counting-words-with-a-given-prefix/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2185. 统计包含给定前缀的字符串

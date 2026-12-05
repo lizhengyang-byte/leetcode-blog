@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["贪心", "数组", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-running-time-of-n-computers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2141. 同时运行 N 台电脑的最长时间

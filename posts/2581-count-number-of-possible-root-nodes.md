@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "数组", "哈希表", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-number-of-possible-root-nodes/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2581. 统计可能的树根数目

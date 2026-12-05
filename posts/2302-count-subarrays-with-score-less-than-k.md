@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-subarrays-with-score-less-than-k/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2302. 统计得分小于 K 的子数组数目

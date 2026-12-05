@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/range-addition-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 598. 区间加法 II

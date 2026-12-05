@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/concatenate-non-zero-digits-and-multiply-by-sum-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3754. 连接非零数字并乘以其数字和 I

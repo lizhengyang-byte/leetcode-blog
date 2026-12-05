@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组", "双指针", "扫描线"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/interval-list-intersections/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 986. 区间列表的交集

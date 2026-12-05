@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "数学", "动态规划", "组合数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-integers-with-popcount-depth-equal-to-k-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3621. 位计数深度为 K 的整数数目 I

@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["设计", "队列", "数组", "数据流"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/qIsx9U/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 041. 数据流中的移动平均值

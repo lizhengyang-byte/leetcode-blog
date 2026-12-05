@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["栈", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-all-adjacent-duplicates-in-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1047. 删除字符串中的所有相邻重复项

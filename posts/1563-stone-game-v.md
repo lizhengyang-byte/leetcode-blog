@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "数学", "动态规划", "博弈论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/stone-game-v/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1563. 石子游戏 V

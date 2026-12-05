@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/classes-with-at-least-5-students/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 596. 至少 5 名学生的课

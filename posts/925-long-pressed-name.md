@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/long-pressed-name/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 925. 长按键入

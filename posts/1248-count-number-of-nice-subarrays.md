@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "数学", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-number-of-nice-subarrays/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1248. 统计「优美子数组」

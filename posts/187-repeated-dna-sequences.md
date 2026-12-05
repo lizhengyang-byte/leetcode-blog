@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["位运算", "哈希表", "字符串", "滑动窗口", "哈希函数", "滚动哈希", "Boyer–Moore 算法", "扩展 KMP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/repeated-dna-sequences/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 187. 重复的DNA序列

@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "枚举", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/make-a-square-with-the-same-color/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3127. 构造相同颜色的正方形

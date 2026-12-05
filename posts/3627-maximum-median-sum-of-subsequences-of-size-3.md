@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-median-sum-of-subsequences-of-size-3/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3627. 中位数之和的最大值

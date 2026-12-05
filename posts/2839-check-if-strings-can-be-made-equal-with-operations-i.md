@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-strings-can-be-made-equal-with-operations-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2839. 判断通过操作能否让字符串相等 I

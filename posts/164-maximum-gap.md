@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "桶排序", "基数排序", "排序", "抽屉原理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-gap/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 164. 最大间距

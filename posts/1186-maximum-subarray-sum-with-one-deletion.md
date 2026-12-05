@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-subarray-sum-with-one-deletion/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1186. 删除一次得到子数组最大和

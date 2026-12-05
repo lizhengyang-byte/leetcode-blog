@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学", "组合数学", "费马小定理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-infection-sequences/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2954. 统计感冒序列的数目

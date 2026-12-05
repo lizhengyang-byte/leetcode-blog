@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-balanced-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3340. 检查平衡字符串

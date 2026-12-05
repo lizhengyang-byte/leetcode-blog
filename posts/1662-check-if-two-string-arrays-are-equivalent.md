@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-two-string-arrays-are-equivalent/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1662. 检查两个字符串数组是否相等

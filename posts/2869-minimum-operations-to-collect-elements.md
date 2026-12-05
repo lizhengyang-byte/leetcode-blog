@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["位运算", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-collect-elements/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2869. 收集元素的最少操作次数

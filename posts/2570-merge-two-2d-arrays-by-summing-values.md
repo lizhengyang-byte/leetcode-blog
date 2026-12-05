@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/merge-two-2d-arrays-by-summing-values/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2570. 合并两个二维数组 - 求和法

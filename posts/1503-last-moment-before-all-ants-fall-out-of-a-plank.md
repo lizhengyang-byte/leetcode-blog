@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["脑筋急转弯", "数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/last-moment-before-all-ants-fall-out-of-a-plank/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1503. 所有蚂蚁掉下来前的最后一刻

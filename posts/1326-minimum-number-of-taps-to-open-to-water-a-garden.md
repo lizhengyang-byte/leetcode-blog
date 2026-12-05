@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-taps-to-open-to-water-a-garden/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1326. 灌溉花园的最少水龙头数目

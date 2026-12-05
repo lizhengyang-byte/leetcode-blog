@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rank-transform-of-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1331. 数组序号转换

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "数组", "哈希表", "动态规划", "位掩码"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-incompatibility/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1681. 最小不兼容性

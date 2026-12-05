@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/biggest-single-number/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 619. 只出现一次的最大数字

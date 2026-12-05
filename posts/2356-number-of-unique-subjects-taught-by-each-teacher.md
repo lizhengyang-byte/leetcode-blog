@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-unique-subjects-taught-by-each-teacher/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2356. 每位教师所教授的科目种类的数量

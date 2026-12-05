@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-performance-of-a-team/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1383. 最大的团队表现值

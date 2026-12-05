@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "位运算", "数组", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-good-subarrays/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3878. 统计好子数组

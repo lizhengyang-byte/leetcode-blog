@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-to-type-word-using-special-typewriter/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1974. 使用特殊打字机键入单词的最少时间

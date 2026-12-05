@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-alternating-subarray-sum-with-one-deletion/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4072. 一次删除后的最大交替子数组和

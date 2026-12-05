@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["数组", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-k-sum-of-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2386. 找出数组的第 K 大和

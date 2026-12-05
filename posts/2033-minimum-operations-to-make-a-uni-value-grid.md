@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学", "矩阵", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-a-uni-value-grid/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2033. 获取单值网格的最小操作数

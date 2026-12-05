@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/determine-if-string-halves-are-alike/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1704. 判断字符串的两半是否相似

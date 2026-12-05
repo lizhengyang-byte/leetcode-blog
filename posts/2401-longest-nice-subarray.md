@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["位运算", "数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-nice-subarray/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2401. 最长优雅子数组

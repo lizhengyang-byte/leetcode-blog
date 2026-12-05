@@ -7,7 +7,7 @@ category: "Shell"
 tags: ["Shell"]
 language: "Bash"
 source: "https://leetcode.cn/problems/valid-phone-numbers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 193. 有效电话号码

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/non-negative-integers-without-consecutive-ones/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 600. 不含连续1的非负整数

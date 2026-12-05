@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["广度优先搜索", "数组", "矩阵", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/trapping-rain-water-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 407. 接雨水 II

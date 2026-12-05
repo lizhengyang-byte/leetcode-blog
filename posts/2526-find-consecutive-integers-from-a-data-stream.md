@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["设计", "队列", "哈希表", "计数", "数据流"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-consecutive-integers-from-a-data-stream/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2526. 找到数据流中的连续整数

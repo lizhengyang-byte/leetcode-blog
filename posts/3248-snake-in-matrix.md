@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/snake-in-matrix/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3248. 矩阵中的蛇

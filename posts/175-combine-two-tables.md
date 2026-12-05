@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/combine-two-tables/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 175. 组合两个表

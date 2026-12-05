@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/1GxJYY/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 68. 美观的花束

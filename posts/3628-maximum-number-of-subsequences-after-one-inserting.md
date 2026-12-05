@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "字符串", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-subsequences-after-one-inserting/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3628. 插入一个字母的最大子序列数

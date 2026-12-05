@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-good-cyclic-rotations/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4044. 统计好循环移位的数量

@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-common-prefix-between-adjacent-strings-after-removals/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3598. 相邻字符串之间的最长公共前缀

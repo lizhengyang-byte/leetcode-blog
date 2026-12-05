@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-of-unfinished-tasks-after-each-shift/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4012. 统计每个班次结束后的未完成任务数

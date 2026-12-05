@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-complement/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 476. 数字的补数

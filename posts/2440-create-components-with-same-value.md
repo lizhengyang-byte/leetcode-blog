@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "数组", "数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/create-components-with-same-value/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2440. 创建价值相同的连通块

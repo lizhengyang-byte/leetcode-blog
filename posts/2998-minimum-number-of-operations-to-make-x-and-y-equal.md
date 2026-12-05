@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["广度优先搜索", "记忆化", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-operations-to-make-x-and-y-equal/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2998. 使 X 和 Y 相等的最少操作次数

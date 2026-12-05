@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-total-sum-of-k-selected-elements/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3974. K 个元素的最大总和

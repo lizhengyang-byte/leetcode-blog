@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-delete-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4123. 删除数组的最小代价

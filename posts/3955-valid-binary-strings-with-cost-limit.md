@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["位运算", "字符串", "回溯", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/valid-binary-strings-with-cost-limit/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3955. 成本限制的有效二进制字符串

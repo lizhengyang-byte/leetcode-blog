@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["图", "拓扑排序", "动态规划", "最短路", "Dijkstra 算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-to-arrive-at-destination/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1976. 到达目的地的方案数

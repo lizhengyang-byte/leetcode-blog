@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学", "最大公约数", "数论", "欧几里得算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-greatest-common-divisor-of-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1979. 找出数组的最大公约数

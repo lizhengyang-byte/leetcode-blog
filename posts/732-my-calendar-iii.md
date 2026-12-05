@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["设计", "线段树", "二分查找", "有序集合", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/my-calendar-iii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 732. 我的日程安排表 III

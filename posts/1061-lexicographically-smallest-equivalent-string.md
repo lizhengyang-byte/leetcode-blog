@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-smallest-equivalent-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1061. 按字典序排列最小的等效字符串

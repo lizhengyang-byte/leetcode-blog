@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "位运算", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-xor-product/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2939. 最大异或乘积

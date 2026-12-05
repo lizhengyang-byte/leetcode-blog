@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["树", "深度优先搜索", "二叉树", "String Matching", "哈希函数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/subtree-of-another-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 572. 另一棵树的子树

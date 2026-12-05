@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["字符串", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/valid-permutations-for-di-sequence/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 903. DI 序列的有效排列

@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/opLdQZ/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 056. 两数之和 IV - 输入二叉搜索树

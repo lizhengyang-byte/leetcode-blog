@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-vowel-strings-in-range/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2586. 统计范围内的元音字符串数

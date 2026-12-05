@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["设计", "树状数组", "线段树", "数组", "二分查找", "摩尔投票算法", "Sqrt Decomposition"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/online-majority-element-in-subarray/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1157. 子数组中占绝大多数的元素

@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "双指针", "前缀和", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/divide-intervals-into-minimum-number-of-groups/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2406. 将区间分为最少组数

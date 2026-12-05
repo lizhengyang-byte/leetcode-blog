@@ -7,7 +7,7 @@ category: "图论"
 tags: ["树", "深度优先搜索", "广度优先搜索", "并查集", "图", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reachable-nodes-with-restrictions/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2368. 受限条件下可到达节点的数目

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["位运算", "哈希表", "字符串", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-longest-substring-containing-vowels-in-even-counts/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1371. 每个元音包含偶数次的最长子字符串

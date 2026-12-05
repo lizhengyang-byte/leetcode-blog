@@ -7,7 +7,7 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "并查集", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/detect-cycles-in-2d-grid/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1559. 二维网格图中探测环

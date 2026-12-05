@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["贪心", "数组", "计数", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-increment-to-make-array-unique/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 945. 使数组唯一的最小增量

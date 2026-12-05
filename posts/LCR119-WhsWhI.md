@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/WhsWhI/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 119. 最长连续序列

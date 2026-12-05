@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/replace-all-digits-with-characters/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1844. 将所有数字用字符替换

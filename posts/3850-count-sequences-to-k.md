@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["记忆化", "数组", "数学", "动态规划", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-sequences-to-k/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3850. 统计结果等于 K 的序列数目

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["栈", "贪心", "数组", "哈希表", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-elegance-of-a-k-length-subsequence/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2813. 子序列最大优雅度

@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-k-or-of-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2917. 找出数组中的 K-or 值

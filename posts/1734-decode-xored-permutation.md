@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/decode-xored-permutation/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1734. 解码异或后的排列

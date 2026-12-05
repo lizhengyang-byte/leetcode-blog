@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/list-the-products-ordered-in-a-period/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1327. 列出指定时间段内所有的下单产品

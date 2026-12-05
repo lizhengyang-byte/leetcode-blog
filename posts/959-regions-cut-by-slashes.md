@@ -7,7 +7,7 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "并查集", "数组", "哈希表", "矩阵", "平面图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/regions-cut-by-slashes/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 959. 由斜杠划分区域

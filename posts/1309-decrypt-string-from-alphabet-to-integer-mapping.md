@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/decrypt-string-from-alphabet-to-integer-mapping/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1309. 解码字母到整数映射

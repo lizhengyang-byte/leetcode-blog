@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sign-of-the-product-of-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1822. 数组元素积的符号

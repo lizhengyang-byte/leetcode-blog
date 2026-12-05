@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["贪心", "数组", "双指针", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-greatness-of-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2592. 最大化数组的伟大值

@@ -7,7 +7,7 @@ category: "图论"
 tags: ["位运算", "并查集", "数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/K8GULz/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 49. 环形闯关游戏

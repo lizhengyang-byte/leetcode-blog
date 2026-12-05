@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/latest-time-by-replacing-hidden-digits/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1736. 替换隐藏数字得到的最晚时间

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["线段树", "数组", "二分查找", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/fruits-into-baskets-iii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3479. 水果成篮 III

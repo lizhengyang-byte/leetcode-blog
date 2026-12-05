@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/event-emitter/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2694. 事件发射器

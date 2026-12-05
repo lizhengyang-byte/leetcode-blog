@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "排序", "模拟", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/mark-elements-on-array-by-performing-queries/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3080. 执行操作标记数组中的元素

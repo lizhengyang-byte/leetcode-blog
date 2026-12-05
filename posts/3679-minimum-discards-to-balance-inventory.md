@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "计数", "滑动窗口", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-discards-to-balance-inventory/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3679. 使库存平衡的最少丢弃次数

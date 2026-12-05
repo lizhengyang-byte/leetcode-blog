@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "哈希表", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-arithmetic-subsequence-of-given-difference/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1218. 最长定差子序列

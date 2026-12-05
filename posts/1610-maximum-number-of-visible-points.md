@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["几何", "数组", "数学", "排序", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-visible-points/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1610. 可见点的最大数目

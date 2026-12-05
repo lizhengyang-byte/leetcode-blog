@@ -7,7 +7,7 @@ category: "图论"
 tags: ["广度优先搜索", "图", "数组", "矩阵", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/6UEx57/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 56. 信物传送

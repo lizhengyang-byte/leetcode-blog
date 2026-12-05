@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["递归", "Minimax", "数组", "数学", "动态规划", "博弈论", "零和博弈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/predict-the-winner/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 486. 预测赢家

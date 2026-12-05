@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串", "Counting Sort", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-palindromic-rearrangement-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3517. 最小回文排列 I

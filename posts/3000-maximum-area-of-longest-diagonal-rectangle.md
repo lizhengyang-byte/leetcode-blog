@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-area-of-longest-diagonal-rectangle/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3000. 对角线最长的矩形的面积

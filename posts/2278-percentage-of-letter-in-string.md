@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/percentage-of-letter-in-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2278. 字母在字符串中的百分比

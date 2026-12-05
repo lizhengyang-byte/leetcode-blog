@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["深度优先搜索", "数组", "字符串", "回溯", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/word-search/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 79. 单词搜索

@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-elements-to-add-to-form-a-given-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1785. 构成特定和需要添加的最少元素

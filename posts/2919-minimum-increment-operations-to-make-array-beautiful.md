@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-increment-operations-to-make-array-beautiful/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2919. 使数组变美的最小增量运算数

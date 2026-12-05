@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "数学", "动态规划", "组合数学", "数论", "质因数分解", "费马小定理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-ways-to-make-array-with-product/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1735. 生成乘积数组的方案数

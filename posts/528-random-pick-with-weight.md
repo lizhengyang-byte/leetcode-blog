@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "数学", "二分查找", "前缀和", "随机化"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/random-pick-with-weight/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 528. 按权重随机选择

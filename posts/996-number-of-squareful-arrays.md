@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "数组", "哈希表", "数学", "动态规划", "回溯", "位掩码"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-squareful-arrays/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 996. 平方数组的数目

@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "设计", "队列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/yong-liang-ge-zhan-shi-xian-dui-lie-lcof/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 125. 图书整理 II

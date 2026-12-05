@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-missing-and-repeated-values/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2965. 找出缺失和重复的数字

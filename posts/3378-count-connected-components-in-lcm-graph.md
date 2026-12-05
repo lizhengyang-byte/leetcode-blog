@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "数组", "哈希表", "数学", "最大公约数", "数论", "欧几里得算法", "最小公倍数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-connected-components-in-lcm-graph/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3378. 统计最小公倍数图中的连通块数目

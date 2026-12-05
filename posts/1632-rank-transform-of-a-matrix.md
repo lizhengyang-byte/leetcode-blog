@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "图", "拓扑排序", "数组", "矩阵", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rank-transform-of-a-matrix/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1632. 矩阵转换后的排名

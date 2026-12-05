@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-valid-pair-of-adjacent-digits-in-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3438. 找到字符串中合法的相邻数字

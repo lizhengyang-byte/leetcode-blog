@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "图", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-for-k-connected-components/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3608. 包含 K 个连通分量需要的最小时间

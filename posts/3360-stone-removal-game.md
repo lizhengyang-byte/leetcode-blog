@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/stone-removal-game/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3360. 移除石头游戏

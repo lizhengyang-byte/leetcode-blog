@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/binary-tree-right-side-view/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 199. 二叉树的右视图

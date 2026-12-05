@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "数组", "数学", "最大公约数", "数论", "质因数分解", "欧几里得算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/greatest-common-divisor-traversal/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2709. 最大公约数遍历

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["字典树", "数组", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-uncommon-substring-in-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3076. 数组中的最短非公共子字符串

@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/sales-person/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 607. 销售员

@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数学", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-punishment-number-of-an-integer/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2698. 求一个整数的惩罚数

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/most-popular-video-creator/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2456. 最流行的视频创作者

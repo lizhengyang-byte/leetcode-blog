@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["哈希表", "字符串", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-substrings-with-k-frequency-characters-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3325. 字符至少出现 K 次的子字符串 I

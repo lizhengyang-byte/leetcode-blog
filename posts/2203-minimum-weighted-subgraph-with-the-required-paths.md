@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-weighted-subgraph-with-the-required-paths/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2203. 包含要求路径的最小带权子图

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["栈", "数组", "二分查找", "有序集合", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/132-pattern/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 456. 132 模式

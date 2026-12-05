@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "哈希表", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-sum-after-divisible-sum-deletions/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3654. 删除可整除和后的最小数组和

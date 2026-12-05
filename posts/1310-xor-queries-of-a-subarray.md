@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "数组", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/xor-queries-of-a-subarray/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1310. 子数组异或查询

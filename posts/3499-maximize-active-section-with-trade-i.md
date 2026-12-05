@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-active-section-with-trade-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3499. 操作后最大活跃区段数 I

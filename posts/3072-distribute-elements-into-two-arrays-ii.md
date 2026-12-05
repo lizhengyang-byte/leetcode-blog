@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树状数组", "线段树", "数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/distribute-elements-into-two-arrays-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3072. 将元素分配到两个数组中 II

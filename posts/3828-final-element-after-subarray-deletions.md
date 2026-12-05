@@ -7,7 +7,7 @@ category: "数学"
 tags: ["脑筋急转弯", "数组", "数学", "博弈论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/final-element-after-subarray-deletions/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3828. 删除子数组后的最终元素

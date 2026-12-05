@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["位运算", "数组", "哈希表", "字符串", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/naming-a-company/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2306. 公司命名

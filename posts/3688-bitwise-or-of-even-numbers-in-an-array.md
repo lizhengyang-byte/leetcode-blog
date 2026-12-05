@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/bitwise-or-of-even-numbers-in-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3688. 偶数的按位或运算

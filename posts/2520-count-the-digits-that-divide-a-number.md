@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-digits-that-divide-a-number/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2520. 统计能整除数字的位数

@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/project-employees-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1075. 项目员工 I

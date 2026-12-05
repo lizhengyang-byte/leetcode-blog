@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "二分查找", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-meeting-earnings-with-idle-gaps/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4068. 考虑空闲时间的会议最大收益

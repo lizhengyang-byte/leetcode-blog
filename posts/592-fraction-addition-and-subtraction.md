@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数学", "字符串", "最大公约数", "模拟", "欧几里得算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/fraction-addition-and-subtraction/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 592. 分数加减运算

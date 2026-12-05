@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-dominant-nodes-in-a-binary-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3997. 统计二叉树中支配节点的数量

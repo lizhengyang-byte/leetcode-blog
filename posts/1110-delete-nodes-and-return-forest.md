@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["树", "深度优先搜索", "数组", "哈希表", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/delete-nodes-and-return-forest/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1110. 删点成林

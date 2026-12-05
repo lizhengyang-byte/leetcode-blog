@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["位运算", "数组", "数学", "二分查找", "组合数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kth-smallest-amount-with-single-denomination-combination/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3116. 单面值组合的第 K 小金额

@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "链表", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/next-greater-node-in-linked-list/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1019. 链表中的下一个更大节点

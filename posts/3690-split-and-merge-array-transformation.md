@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/split-and-merge-array-transformation/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3690. 拆分合并数组

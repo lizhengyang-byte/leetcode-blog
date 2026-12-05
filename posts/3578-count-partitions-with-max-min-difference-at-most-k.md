@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["队列", "数组", "动态规划", "前缀和", "滑动窗口", "Monotonic Queue"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-partitions-with-max-min-difference-at-most-k/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3578. 统计极差最大为 K 的分割方式数

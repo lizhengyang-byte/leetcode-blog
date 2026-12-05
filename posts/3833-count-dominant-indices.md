@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-dominant-indices/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3833. 统计主导元素下标数

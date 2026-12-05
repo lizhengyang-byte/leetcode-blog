@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "位运算", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-bitwise-xor-after-rearrangement/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3849. 重新排列后的最大按位异或值

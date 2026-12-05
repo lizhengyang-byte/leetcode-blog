@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["双指针", "字符串", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-smallest-palindromic-permutation-greater-than-target/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3734. 大于目标字符串的最小字典序回文排列

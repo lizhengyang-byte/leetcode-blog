@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/second-minimum-node-in-a-binary-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 671. 二叉树中第二小的节点

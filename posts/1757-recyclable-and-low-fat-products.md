@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/recyclable-and-low-fat-products/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1757. 可回收且低脂的产品

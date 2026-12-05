@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-alternating-subarray-after-removing-at-most-one-element/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3830. 移除至多一个元素后的最长交替子数组

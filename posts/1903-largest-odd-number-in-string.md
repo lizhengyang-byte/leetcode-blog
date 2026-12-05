@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-odd-number-in-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1903. 字符串中的最大奇数

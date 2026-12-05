@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["深度优先搜索", "广度优先搜索", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/ji-qi-ren-de-yun-dong-fan-wei-lcof/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 130. 衣橱整理

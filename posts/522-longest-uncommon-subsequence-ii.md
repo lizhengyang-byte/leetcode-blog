@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "双指针", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-uncommon-subsequence-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 522. 最长特殊序列 II

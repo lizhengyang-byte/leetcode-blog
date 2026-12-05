@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["贪心", "数组", "Counting Sort", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/array-partition/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 561. 数组拆分

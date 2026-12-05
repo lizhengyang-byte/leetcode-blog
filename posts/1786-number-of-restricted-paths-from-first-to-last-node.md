@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["图", "拓扑排序", "动态规划", "最短路", "Dijkstra 算法", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-restricted-paths-from-first-to-last-node/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1786. 从第一个节点出发到最后一个节点的受限路径数

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["设计", "数组", "哈希表", "矩阵", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-neighbor-sum-service/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3242. 设计相邻元素求和服务

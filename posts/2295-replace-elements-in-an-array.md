@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/replace-elements-in-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2295. 替换数组中的元素

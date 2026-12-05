@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longer-contiguous-segments-of-ones-than-zeros/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1869. 哪种连续子字符串更长

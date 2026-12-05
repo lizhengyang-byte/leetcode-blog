@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["贪心", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-swaps-to-arrange-a-binary-grid/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1536. 排布二进制网格的最少交换次数

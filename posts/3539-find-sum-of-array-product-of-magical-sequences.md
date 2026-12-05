@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "数组", "数学", "动态规划", "位掩码", "组合数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-sum-of-array-product-of-magical-sequences/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3539. 魔法序列的数组乘积之和

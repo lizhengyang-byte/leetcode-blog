@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-days-spent-together/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2409. 统计共同度过的日子数

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "哈希表", "二分查找", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-square-streak-in-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2501. 数组中最长的方波

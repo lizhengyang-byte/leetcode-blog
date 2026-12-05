@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数学", "字符串", "线性代数", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/solve-the-equation/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 640. 求解方程

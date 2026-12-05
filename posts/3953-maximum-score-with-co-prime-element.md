@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "组合数学", "枚举", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-score-with-co-prime-element/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3953. 互质元素的最大得分

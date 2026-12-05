@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "递归", "记忆化", "动态规划", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/all-possible-full-binary-trees/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 894. 所有可能的真二叉树

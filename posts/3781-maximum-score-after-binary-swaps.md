@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "数组", "字符串", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-score-after-binary-swaps/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3781. 二进制交换后的最大分数

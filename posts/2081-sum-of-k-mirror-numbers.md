@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-k-mirror-numbers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2081. k 镜像数字的和

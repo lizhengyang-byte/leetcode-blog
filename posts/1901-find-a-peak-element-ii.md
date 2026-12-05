@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-a-peak-element-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1901. 寻找峰值 II

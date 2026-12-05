@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划", "排序", "最长上升子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/best-team-with-no-conflicts/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1626. 无矛盾的最佳球队

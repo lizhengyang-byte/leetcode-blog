@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-square-sum-triples/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1925. 统计平方和三元组的数目

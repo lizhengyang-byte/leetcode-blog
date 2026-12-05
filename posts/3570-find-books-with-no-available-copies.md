@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-books-with-no-available-copies/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3570. 查找无可用副本的书籍

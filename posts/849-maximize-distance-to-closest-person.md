@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-distance-to-closest-person/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 849. 到最近的人的最大距离

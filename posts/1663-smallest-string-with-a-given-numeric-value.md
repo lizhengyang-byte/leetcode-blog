@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-string-with-a-given-numeric-value/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1663. 具有给定数值的最小字符串

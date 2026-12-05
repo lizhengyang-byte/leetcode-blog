@@ -7,7 +7,7 @@ category: "图论"
 tags: ["栈", "并查集", "数组", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/subarray-with-elements-greater-than-varying-threshold/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2334. 元素值大于变化阈值的子数组

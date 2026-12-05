@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/get-maximum-in-generated-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1646. 获取生成数组中的最大值

@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/return-length-of-arguments-passed/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2703. 返回传递的参数的长度

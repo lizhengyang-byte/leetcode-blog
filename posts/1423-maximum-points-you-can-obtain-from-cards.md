@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-points-you-can-obtain-from-cards/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1423. 可获得的最大点数

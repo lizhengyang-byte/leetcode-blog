@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-sensors-to-cover-grid/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3648. 覆盖网格的最少传感器数目

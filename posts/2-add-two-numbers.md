@@ -7,7 +7,7 @@ category: "数学"
 tags: ["递归", "链表", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/add-two-numbers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2. 两数相加

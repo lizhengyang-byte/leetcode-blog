@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/trips-and-users/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 262. 行程和用户

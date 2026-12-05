@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-seconds-to-equalize-a-circular-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2808. 使循环数组所有元素相等的最少秒数

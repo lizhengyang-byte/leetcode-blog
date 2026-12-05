@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["栈", "设计", "哈希表", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/dinner-plate-stacks/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1172. 餐盘栈

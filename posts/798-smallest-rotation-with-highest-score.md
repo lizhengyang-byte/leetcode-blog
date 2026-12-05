@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-rotation-with-highest-score/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 798. 得分最高的最小轮调

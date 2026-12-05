@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-non-overlapping-subarrays-with-sum-equals-target/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1546. 和为目标值且不重叠的非空子数组的最大数目

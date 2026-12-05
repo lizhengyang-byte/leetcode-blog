@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/k-th-smallest-remaining-even-integer-in-subarray-queries/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3911. 移除子数组元素后第 K 小偶数

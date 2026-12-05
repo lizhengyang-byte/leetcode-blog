@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["栈", "树状数组", "线段树", "数组", "二分查找", "分治", "排序", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-shadow-pairs-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4055. 统计影子数对 II

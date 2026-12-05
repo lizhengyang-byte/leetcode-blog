@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学", "概率统计"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/statistics-from-a-large-sample/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1093. 大样本统计

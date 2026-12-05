@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["图", "动态规划", "最短路", "Dijkstra 算法", "Floyd 算法", "Bellman–Ford 算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1334. 阈值距离内邻居最少的城市

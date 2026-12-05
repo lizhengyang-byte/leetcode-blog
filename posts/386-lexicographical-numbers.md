@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["深度优先搜索", "字典树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographical-numbers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 386. 字典序排数

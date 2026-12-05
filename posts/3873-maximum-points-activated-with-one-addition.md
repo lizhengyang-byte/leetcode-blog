@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-points-activated-with-one-addition/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3873. 添加一个点后可激活的最大点数

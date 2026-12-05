@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["队列", "数组", "分治", "动态规划", "Monotonic Queue"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-sum-circular-subarray/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 918. 环形子数组的最大和

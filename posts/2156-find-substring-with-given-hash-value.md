@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["字符串", "滑动窗口", "哈希函数", "滚动哈希"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-substring-with-given-hash-value/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2156. 查找给定哈希值的子串

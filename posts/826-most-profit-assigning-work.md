@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["贪心", "数组", "双指针", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/most-profit-assigning-work/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 826. 安排工作以达到最大收益

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "哈希表", "二分查找", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-latest-group-of-size-m/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1562. 查找大小为 M 的最新分组

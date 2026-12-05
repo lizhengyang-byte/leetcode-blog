@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["贪心", "数组", "数学", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-groups-with-increasing-length/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2790. 长度递增组的最大数目

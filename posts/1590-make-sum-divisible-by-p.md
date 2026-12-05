@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/make-sum-divisible-by-p/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1590. 使数组和能被 P 整除

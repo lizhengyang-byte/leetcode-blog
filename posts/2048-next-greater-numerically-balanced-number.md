@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "数学", "回溯", "计数", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/next-greater-numerically-balanced-number/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2048. 下一个更大的数值平衡数

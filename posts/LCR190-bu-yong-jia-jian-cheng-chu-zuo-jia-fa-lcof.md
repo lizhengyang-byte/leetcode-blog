@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/bu-yong-jia-jian-cheng-chu-zuo-jia-fa-lcof/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 190. 加密运算

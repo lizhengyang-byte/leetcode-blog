@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/DFPeFJ/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 35. 电动车游城市

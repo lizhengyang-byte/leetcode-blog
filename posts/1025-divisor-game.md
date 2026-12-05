@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["脑筋急转弯", "数学", "动态规划", "博弈论", "无偏博弈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/divisor-game/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1025. 除数博弈

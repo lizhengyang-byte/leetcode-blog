@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树状数组", "线段树", "数组", "动态规划", "最长上升子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-longest-increasing-subsequence/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 673. 最长递增子序列的个数

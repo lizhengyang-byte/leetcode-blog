@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["栈", "数组", "双指针", "二分查找", "Cartesian Tree", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-score-of-a-good-subarray/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1793. 好子数组的最大分数

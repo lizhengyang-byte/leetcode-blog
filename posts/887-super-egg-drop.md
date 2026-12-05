@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数学", "二分查找", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/super-egg-drop/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 887. 鸡蛋掉落

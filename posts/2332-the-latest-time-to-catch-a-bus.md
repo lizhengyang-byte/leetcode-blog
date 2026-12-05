@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "双指针", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/the-latest-time-to-catch-a-bus/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2332. 坐上公交的最晚时间

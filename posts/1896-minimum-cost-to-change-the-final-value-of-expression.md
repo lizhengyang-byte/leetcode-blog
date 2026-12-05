@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["栈", "数学", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-change-the-final-value-of-expression/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1896. 反转表达式值的最少操作次数

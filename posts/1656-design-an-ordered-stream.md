@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["设计", "数组", "哈希表", "数据流"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-an-ordered-stream/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1656. 设计有序流

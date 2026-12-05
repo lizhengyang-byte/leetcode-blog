@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/hand-of-straights/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 846. 一手顺子

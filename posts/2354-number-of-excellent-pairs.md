@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["位运算", "数组", "哈希表", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-excellent-pairs/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2354. 优质数对的数目

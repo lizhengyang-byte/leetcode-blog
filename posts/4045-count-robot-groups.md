@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-robot-groups/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4045. 统计机器人组数

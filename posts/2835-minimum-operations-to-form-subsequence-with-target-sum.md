@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-form-subsequence-with-target-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2835. 使子序列的和等于目标的最少操作次数

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["双指针", "二分查找", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-smallest-string-after-reverse/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3722. 反转后字典序最小的字符串

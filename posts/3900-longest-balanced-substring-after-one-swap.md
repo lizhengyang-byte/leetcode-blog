@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-balanced-substring-after-one-swap/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3900. 一次交换后的最长平衡子串

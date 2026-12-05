@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "数学", "动态规划", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-numbers-with-units-digit-k/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2310. 个位数字为 K 的整数之和

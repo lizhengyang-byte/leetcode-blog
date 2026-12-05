@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串", "回溯", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/ambiguous-coordinates/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 816. 模糊坐标

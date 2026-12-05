@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-consistently-improving-employees/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3580. 寻找持续进步的员工

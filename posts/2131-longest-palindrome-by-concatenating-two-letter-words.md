@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-palindrome-by-concatenating-two-letter-words/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2131. 连接两字母单词得到的最长回文串

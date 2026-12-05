@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["队列", "数组", "Monotonic Queue"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-subarrays-with-cost-less-than-or-equal-to-k/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3835. 开销小于等于 K 的子数组数目

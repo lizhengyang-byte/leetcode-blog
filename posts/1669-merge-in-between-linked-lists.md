@@ -7,7 +7,7 @@ category: "链表与指针"
 tags: ["链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/merge-in-between-linked-lists/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1669. 合并两个链表

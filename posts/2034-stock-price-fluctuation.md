@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["设计", "哈希表", "数据流", "有序集合", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/stock-price-fluctuation/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2034. 股票价格波动

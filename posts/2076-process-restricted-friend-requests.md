@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/process-restricted-friend-requests/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2076. 处理含限制条件的好友请求

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "记忆化", "数学", "动态规划", "位掩码", "博弈论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/can-i-win/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 464. 我能赢吗

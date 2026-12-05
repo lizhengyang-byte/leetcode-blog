@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["设计", "数组", "矩阵", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/O4NDxx/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 013. 二维区域和检索 - 矩阵不可变

@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-total-subarray-value-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3689. 最大子数组总值 I

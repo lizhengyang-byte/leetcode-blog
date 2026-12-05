@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["位运算", "广度优先搜索", "数组", "哈希表", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-moves-to-clean-the-classroom/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3568. 清理教室的最少移动

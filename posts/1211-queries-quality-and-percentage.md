@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/queries-quality-and-percentage/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1211. 查询结果的质量和占比

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["字符串", "String Matching", "Manacher 算法", "哈希函数", "滚动哈希", "KMP 算法", "扩展 KMP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-palindrome/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 214. 最短回文串

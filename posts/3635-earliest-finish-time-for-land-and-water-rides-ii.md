@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["贪心", "数组", "双指针", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/earliest-finish-time-for-land-and-water-rides-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3635. 最早完成陆地和水上游乐设施的时间 II

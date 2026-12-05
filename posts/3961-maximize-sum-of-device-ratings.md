@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-sum-of-device-ratings/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3961. 设备评分的最大和

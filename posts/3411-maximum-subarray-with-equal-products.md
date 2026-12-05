@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "数学", "枚举", "数论", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-subarray-with-equal-products/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3411. 最长乘积等价子数组

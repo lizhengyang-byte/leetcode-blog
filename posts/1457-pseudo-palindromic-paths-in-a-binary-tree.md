@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["位运算", "树", "深度优先搜索", "广度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/pseudo-palindromic-paths-in-a-binary-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1457. 二叉树中的伪回文路径

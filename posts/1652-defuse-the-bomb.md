@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/defuse-the-bomb/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1652. 拆炸弹

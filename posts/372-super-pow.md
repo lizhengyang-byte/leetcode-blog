@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数学", "分治", "欧拉函数", "欧拉定理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/super-pow/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 372. 超级次方

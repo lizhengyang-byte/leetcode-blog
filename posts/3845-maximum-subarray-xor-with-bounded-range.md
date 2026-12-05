@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["位运算", "字典树", "队列", "数组", "前缀和", "滑动窗口", "Monotonic Queue"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-subarray-xor-with-bounded-range/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3845. 最大子数组异或值

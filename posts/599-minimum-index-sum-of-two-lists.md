@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-index-sum-of-two-lists/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 599. 两个列表的最小索引总和

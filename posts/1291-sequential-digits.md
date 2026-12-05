@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sequential-digits/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1291. 顺次数

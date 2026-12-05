@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-absolute-difference-between-two-values/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3880. 两个值之间的最小绝对差值

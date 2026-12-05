@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "数学", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-manhattan-distance-after-k-changes/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3443. K 次修改后的最大曼哈顿距离

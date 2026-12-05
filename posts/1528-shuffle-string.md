@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shuffle-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1528. 重新排列字符串

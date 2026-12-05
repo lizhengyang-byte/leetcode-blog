@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串", "String Matching"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/string-matching-in-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1408. 数组中的字符串匹配

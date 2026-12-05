@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/duplicate-zeros/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1089. 复写零

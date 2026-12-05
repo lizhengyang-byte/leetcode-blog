@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["栈", "数组", "单调栈", "区间最值查询"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-rectangle-in-histogram/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 84. 柱状图中最大的矩形

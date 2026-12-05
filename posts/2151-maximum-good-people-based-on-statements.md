@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["位运算", "数组", "回溯", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-good-people-based-on-statements/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2151. 基于陈述统计最多好人数

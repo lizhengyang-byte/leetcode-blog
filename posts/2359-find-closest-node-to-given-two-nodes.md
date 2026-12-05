@@ -7,7 +7,7 @@ category: "图论"
 tags: ["深度优先搜索", "图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-closest-node-to-given-two-nodes/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2359. 找到离给定两个节点最近的节点

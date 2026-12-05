@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-good-subarrays/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2537. 统计好子数组的数目

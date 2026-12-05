@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["位运算", "数组", "双指针", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-binary-palindrome/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3766. 将数字变成二进制回文数的最少操作

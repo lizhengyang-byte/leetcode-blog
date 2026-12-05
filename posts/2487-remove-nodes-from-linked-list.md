@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "递归", "链表", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-nodes-from-linked-list/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2487. 从链表中移除节点

@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["栈", "字符串", "括号序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-outermost-parentheses/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1021. 删除最外层的括号

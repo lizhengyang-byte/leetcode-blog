@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["设计", "数组", "哈希表", "数学", "随机化"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/insert-delete-getrandom-o1-duplicates-allowed/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 381. O(1) 时间插入、删除和获取随机元素 - 允许重复

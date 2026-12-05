@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数学", "字符串", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/expression-add-operators/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 282. 给表达式添加运算符

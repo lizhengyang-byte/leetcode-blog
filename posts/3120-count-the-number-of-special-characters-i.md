@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-special-characters-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3120. 统计特殊字母的数量 I

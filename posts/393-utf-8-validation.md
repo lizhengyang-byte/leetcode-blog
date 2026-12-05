@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/utf-8-validation/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 393. UTF-8 编码验证

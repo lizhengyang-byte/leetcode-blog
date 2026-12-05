@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "数组", "动态规划", "位掩码", "矩阵", "二分图", "图的匹配", "最小费用流", "SSP 算法", "网络流"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-connect-two-groups-of-points/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1595. 连通两组点的最小成本

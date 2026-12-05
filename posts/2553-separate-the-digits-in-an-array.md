@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/separate-the-digits-in-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2553. 分割数组中数字的数位

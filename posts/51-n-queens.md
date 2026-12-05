@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "回溯", "X 算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/n-queens/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 51. N 皇后

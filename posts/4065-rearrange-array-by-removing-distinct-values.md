@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数", "有序集合", "排序", "模拟", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rearrange-array-by-removing-distinct-values/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4065. 移除不同值重排数组

@@ -7,7 +7,7 @@ category: "图论"
 tags: ["广度优先搜索", "图", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-houses-at-a-certain-distance-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3015. 按距离统计房屋对数目 I

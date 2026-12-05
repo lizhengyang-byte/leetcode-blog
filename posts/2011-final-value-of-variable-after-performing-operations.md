@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/final-value-of-variable-after-performing-operations/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2011. 执行操作后的变量值

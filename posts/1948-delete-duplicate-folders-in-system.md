@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["深度优先搜索", "字典树", "数组", "哈希表", "字符串", "排序", "哈希函数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/delete-duplicate-folders-in-system/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1948. 删除系统中的重复文件夹

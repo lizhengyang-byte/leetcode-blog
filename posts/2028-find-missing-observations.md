@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-missing-observations/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2028. 找出缺失的观测数据

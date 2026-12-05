@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "动态规划", "树形 DP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-score-after-applying-operations-on-a-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2925. 在树上执行操作以后得到的最大分数

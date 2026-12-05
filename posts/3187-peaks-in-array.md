@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树状数组", "线段树", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/peaks-in-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3187. 数组中的峰值

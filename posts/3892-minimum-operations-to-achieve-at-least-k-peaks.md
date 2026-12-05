@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-achieve-at-least-k-peaks/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3892. 产生至少 K 个峰值的最少操作次数

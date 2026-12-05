@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-product-of-three-numbers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 628. 三个数的最大乘积

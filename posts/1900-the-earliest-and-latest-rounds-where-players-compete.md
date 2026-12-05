@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["记忆化", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/the-earliest-and-latest-rounds-where-players-compete/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1900. 最佳运动员的比拼回合

@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/k-th-nearest-obstacle-queries/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3275. 第 K 近障碍物查询

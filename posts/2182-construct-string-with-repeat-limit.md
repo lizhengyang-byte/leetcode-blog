@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "哈希表", "字符串", "计数", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/construct-string-with-repeat-limit/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2182. 构造限制重复的字符串

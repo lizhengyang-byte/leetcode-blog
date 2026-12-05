@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-original-array-of-prefix-xor/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2433. 找出前缀异或的原始数组

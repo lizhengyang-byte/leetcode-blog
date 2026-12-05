@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-stable-subsequences/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3686. 稳定子序列的数量

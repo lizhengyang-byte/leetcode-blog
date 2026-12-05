@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["字符串", "二分查找", "后缀数组", "Suffix Tree", "滑动窗口", "哈希函数", "滚动哈希", "Boyer–Moore 算法", "扩展 KMP", "Suffix Automato"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-duplicate-substring/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1044. 最长重复子串

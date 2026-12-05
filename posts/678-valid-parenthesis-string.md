@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["栈", "贪心", "字符串", "动态规划", "括号序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/valid-parenthesis-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 678. 有效的括号字符串

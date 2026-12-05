@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "数组", "动态规划", "位掩码", "二分图", "图的匹配", "完美匹配"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-to-wear-different-hats-to-each-other/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1434. 每个人戴不同帽子的方案数

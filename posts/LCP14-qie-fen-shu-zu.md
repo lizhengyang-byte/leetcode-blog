@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "数学", "动态规划", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/qie-fen-shu-zu/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 14. 切分数组

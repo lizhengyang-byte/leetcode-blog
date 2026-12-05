@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-pulse-value-after-one-subarray-rotation/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4058. 一个子数组循环移动后的最大脉冲值

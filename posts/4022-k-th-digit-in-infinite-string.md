@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数学", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/k-th-digit-in-infinite-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4022. 无限字符串里第 K 个数字

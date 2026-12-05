@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "贪心", "数组", "双指针", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/create-maximum-number/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 321. 拼接最大数

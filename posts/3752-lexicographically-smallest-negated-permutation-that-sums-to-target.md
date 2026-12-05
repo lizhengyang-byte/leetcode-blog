@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "数组", "数学", "双指针", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-smallest-negated-permutation-that-sums-to-target/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3752. 字典序最小和为目标值且绝对值是排列的数组

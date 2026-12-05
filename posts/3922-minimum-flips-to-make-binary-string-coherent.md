@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-flips-to-make-binary-string-coherent/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3922. 使二进制字符串连贯的最少翻转次数

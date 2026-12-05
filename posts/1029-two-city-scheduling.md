@@ -7,7 +7,7 @@ category: "图论"
 tags: ["贪心", "数组", "匈牙利算法", "排序", "SSP 算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/two-city-scheduling/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1029. 两地调度

@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["数组", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/unique-middle-element/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3978. 唯一中间元素

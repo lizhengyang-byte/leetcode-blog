@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "矩阵", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-sum-with-at-most-k-elements/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3462. 提取至多 K 个元素的最大总和

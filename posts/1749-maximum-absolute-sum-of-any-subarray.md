@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-absolute-sum-of-any-subarray/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1749. 任意子数组和的绝对值的最大值

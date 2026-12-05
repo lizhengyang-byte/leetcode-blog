@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["树", "深度优先搜索", "数组", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-subtree-sizes-after-changes/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3331. 修改后子树的大小

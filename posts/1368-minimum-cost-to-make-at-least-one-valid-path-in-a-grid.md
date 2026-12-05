@@ -7,7 +7,7 @@ category: "图论"
 tags: ["广度优先搜索", "图", "数组", "矩阵", "最短路", "Dijkstra 算法", "堆", "0-1 BFS"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1368. 使网格图至少有一条有效路径的最小代价

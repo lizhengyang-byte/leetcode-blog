@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/unique-email-addresses/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 929. 独特的电子邮件地址

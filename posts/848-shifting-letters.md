@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shifting-letters/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 848. 字母移位

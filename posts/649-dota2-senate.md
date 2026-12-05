@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "队列", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/dota2-senate/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 649. Dota2 参议院

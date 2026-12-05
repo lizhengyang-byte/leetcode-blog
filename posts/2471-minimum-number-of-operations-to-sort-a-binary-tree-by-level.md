@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "广度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-operations-to-sort-a-binary-tree-by-level/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2471. 逐层排序二叉树所需的最少操作数目

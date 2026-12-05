@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/mice-and-cheese/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2611. 老鼠和奶酪

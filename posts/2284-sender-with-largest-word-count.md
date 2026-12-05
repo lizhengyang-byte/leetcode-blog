@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sender-with-largest-word-count/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2284. 最多单词数的发件人

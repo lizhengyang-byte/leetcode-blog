@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["栈", "贪心", "数组", "动态规划", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-increments-on-subarrays-to-form-a-target-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1526. 形成目标数组的子数组最少增加次数

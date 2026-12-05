@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "并查集", "数组", "字符串", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-string-with-lcp/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2573. 找出对应 LCP 矩阵的字符串

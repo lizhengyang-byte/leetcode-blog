@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["设计", "数组", "哈希表", "字符串", "有序集合", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-a-food-rating-system/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2353. 设计食物评分系统

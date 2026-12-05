@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "哈希表", "双指针", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/k-diff-pairs-in-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 532. 数组中的 k-diff 数对

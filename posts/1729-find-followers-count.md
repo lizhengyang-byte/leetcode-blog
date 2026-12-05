@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/find-followers-count/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1729. 求关注者的数量

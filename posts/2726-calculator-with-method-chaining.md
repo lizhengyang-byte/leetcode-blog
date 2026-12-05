@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/calculator-with-method-chaining/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2726. 使用方法链的计算器

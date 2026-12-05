@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-stable-subarrays/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3748. 统计稳定子数组的数目

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数学", "动态规划", "概率统计"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/soup-servings/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 808. 分汤

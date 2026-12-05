@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["队列", "数组", "二分查找", "动态规划", "前缀和", "滑动窗口", "Monotonic Queue"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-sum-of-m-non-overlapping-subarrays-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3957. M 个非重叠子数组最大和 II

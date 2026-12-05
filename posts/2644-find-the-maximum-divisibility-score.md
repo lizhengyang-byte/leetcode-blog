@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-maximum-divisibility-score/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2644. 找出可整除性得分最大的整数

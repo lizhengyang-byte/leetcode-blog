@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["位运算", "数组", "字符串", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-length-of-a-concatenated-string-with-unique-characters/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1239. 串联字符串的最大长度

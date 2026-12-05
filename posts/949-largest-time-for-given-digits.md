@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串", "回溯", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-time-for-given-digits/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 949. 给定数字能组成的最大时间

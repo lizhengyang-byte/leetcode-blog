@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-of-interesting-subarrays/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2845. 统计趣味子数组的数目

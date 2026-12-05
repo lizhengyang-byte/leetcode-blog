@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["树", "深度优先搜索", "Binary Search Tree", "数组", "二分查找", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/closest-nodes-queries-in-a-binary-search-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2476. 二叉搜索树最近节点查询

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "数组", "二分查找", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-the-maximum-difference-of-pairs/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2616. 最小化数对的最大差值

@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["栈", "深度优先搜索", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/mini-parser/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 385. 迷你语法分析器

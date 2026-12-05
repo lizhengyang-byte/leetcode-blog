@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["字符串", "枚举", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-difference-between-even-and-odd-frequency-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3445. 奇偶频次间的最大差值 II

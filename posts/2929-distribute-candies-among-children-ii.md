@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数学", "组合数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/distribute-candies-among-children-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2929. 给小朋友们分糖果 II

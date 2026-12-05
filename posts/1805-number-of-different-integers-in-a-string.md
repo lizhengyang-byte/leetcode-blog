@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-different-integers-in-a-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1805. 字符串中不同整数的数目

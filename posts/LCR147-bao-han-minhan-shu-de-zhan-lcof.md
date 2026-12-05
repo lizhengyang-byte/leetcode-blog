@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "设计"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/bao-han-minhan-shu-de-zhan-lcof/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 147. 最小栈

@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/managers-with-at-least-5-direct-reports/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 570. 至少有5名直接下属的经理

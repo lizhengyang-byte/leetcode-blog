@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-subarrays-where-max-element-appears-at-least-k-times/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2962. 统计最大元素出现至少 K 次的子数组

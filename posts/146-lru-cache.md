@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["设计", "哈希表", "链表", "双向链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lru-cache/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 146. LRU 缓存

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-array-pairs-are-divisible-by-k/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1497. 检查数组对是否可以被 k 整除

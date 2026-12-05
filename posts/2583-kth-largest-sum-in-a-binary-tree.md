@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "广度优先搜索", "二叉树", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kth-largest-sum-in-a-binary-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2583. 二叉树中的第 K 大层和

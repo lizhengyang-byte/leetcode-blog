@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["线段树", "数组", "有序集合", "扫描线"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rectangle-area-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 850. 矩形面积 II

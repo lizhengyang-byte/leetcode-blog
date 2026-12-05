@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "数学", "组合数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-count-of-good-integers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3272. 统计好整数的数目

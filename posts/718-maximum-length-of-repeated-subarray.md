@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "二分查找", "动态规划", "滑动窗口", "哈希函数", "滚动哈希"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-length-of-repeated-subarray/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 718. 最长重复子数组

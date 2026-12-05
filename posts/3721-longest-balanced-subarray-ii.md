@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["线段树", "数组", "哈希表", "分治", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-balanced-subarray-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3721. 最长平衡子数组 II

@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图", "数组", "哈希表", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/construct-2d-grid-matching-graph-layout/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3311. 构造符合图结构的二维矩阵

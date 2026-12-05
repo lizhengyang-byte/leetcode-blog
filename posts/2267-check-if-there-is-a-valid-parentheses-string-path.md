@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划", "矩阵", "括号序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-there-is-a-valid-parentheses-string-path/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2267. 检查是否有合法括号字符串路径

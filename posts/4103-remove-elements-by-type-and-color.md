@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-elements-by-type-and-color/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4103. 按类型和颜色删除元素

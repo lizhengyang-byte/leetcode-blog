@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "数组", "数学", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/append-k-integers-with-minimal-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2195. 向数组中追加 K 个整数

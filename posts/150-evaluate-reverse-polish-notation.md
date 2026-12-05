@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/evaluate-reverse-polish-notation/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 150. 逆波兰表达式求值

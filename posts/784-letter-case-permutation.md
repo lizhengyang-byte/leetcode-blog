@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["位运算", "字符串", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/letter-case-permutation/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 784. 字母大小写全排列

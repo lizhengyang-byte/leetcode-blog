@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/subtract-the-product-and-sum-of-digits-of-an-integer/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1281. 整数的各位积和之差

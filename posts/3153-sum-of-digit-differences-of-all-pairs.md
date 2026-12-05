@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-digit-differences-of-all-pairs/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3153. 所有数对中数位差之和

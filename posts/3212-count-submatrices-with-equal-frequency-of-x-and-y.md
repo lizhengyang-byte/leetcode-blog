@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-submatrices-with-equal-frequency-of-x-and-y/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3212. 统计 X 和 Y 频数相等的子矩阵数量

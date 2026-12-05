@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/add-edges-to-make-degrees-of-all-nodes-even/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2508. 添加边使所有节点度数都为偶数

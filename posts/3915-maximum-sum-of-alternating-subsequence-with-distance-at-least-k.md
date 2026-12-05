@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["线段树", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-sum-of-alternating-subsequence-with-distance-at-least-k/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3915. 距离至少为 K 的交替子序列的最大和

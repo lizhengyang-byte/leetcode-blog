@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/coordinate-with-maximum-network-quality/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1620. 网络信号最好的坐标

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["树", "深度优先搜索", "广度优先搜索", "Binary Search Tree", "哈希表", "双指针", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/two-sum-iv-input-is-a-bst/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 653. 两数之和 IV - 输入二叉搜索树

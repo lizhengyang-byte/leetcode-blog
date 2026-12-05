@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["字典树", "字符串", "后缀数组", "Suffix Tree", "哈希函数", "滚动哈希", "Suffix Automato"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/distinct-echo-substrings/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1316. 不同的循环子字符串

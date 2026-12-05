@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "线段树", "队列", "数组", "二分查找", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-sum-of-values-by-dividing-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3117. 划分数组得到最小的值之和

@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "排序", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/robot-collisions/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2751. 机器人碰撞

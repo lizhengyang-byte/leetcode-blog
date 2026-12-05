@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["字典树", "数组", "字符串", "回溯", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/word-search-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 212. 单词搜索 II

@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-numbers-of-function-calls-to-make-target-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1558. 得到目标数组的最少函数调用次数

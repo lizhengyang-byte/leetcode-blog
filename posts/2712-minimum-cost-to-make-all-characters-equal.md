@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-make-all-characters-equal/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2712. 使所有字符相等的最小成本

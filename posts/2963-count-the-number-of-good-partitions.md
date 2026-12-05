@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "组合数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-good-partitions/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2963. 统计好分割方案的数目

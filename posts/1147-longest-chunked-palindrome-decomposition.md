@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "双指针", "字符串", "动态规划", "哈希函数", "滚动哈希"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-chunked-palindrome-decomposition/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1147. 段式回文

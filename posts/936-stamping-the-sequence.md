@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["栈", "贪心", "队列", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/stamping-the-sequence/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 936. 戳印序列

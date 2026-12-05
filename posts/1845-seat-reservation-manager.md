@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["设计", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/seat-reservation-manager/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1845. 座位预约管理系统

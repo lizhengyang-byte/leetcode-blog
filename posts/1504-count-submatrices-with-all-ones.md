@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["栈", "数组", "动态规划", "矩阵", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-submatrices-with-all-ones/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1504. 统计全 1 子矩形

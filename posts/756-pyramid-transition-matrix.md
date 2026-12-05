@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["位运算", "哈希表", "字符串", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/pyramid-transition-matrix/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 756. 金字塔转换矩阵

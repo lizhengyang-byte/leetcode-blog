@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["树", "深度优先搜索", "设计", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/throne-inheritance/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1600. 王位继承顺序

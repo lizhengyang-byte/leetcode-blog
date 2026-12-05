@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找", "排序", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-beauty-of-an-array-after-applying-operation/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2779. 数组的最大美丽值

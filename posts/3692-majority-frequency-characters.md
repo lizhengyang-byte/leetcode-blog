@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/majority-frequency-characters/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3692. 众数频率字符

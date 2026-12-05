@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "字符串", "二分查找", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/plates-between-candles/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2055. 蜡烛之间的盘子

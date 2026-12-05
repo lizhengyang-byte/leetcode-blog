@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-width-of-columns-of-a-grid/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2639. 查询网格图中每一列的宽度

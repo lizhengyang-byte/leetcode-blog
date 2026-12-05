@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-digit-appearances/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3895. 统计数字出现总次数

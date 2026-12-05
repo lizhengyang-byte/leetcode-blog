@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["贪心", "数组", "双指针", "二分查找", "枚举", "前缀和", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-total-beauty-of-the-gardens/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2234. 花园的最大总美丽值

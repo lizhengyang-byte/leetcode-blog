@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["数组", "前缀和", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/make-array-elements-equal-to-zero/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3354. 使数组元素等于零

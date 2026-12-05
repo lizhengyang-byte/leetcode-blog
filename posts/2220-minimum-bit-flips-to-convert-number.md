@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-bit-flips-to-convert-number/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2220. 转换数字的最少位翻转次数

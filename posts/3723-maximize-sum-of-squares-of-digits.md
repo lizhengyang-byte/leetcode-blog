@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-sum-of-squares-of-digits/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3723. 数位平方和的最大值

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "树", "深度优先搜索", "数组", "二分查找", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-weighted-median-node-in-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3585. 树中找到带权中位节点

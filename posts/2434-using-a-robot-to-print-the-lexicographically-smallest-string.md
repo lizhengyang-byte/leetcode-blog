@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["栈", "贪心", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/using-a-robot-to-print-the-lexicographically-smallest-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2434. 使用机器人打印字典序最小的字符串

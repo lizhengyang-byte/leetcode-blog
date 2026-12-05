@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["广度优先搜索", "数组", "哈希表", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/grid-teleportation-traversal/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3552. 网格传送门旅游

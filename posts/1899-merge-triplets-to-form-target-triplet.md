@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/merge-triplets-to-form-target-triplet/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1899. 合并若干三元组以形成目标三元组

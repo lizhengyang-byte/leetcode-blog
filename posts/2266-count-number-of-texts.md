@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["哈希表", "数学", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-number-of-texts/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2266. 统计打字方案数

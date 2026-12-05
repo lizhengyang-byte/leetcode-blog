@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "Counting Sort", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/how-many-numbers-are-smaller-than-the-current-number/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1365. 有多少小于当前数字的数字

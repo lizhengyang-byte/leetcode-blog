@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rotate-image/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 48. 旋转图像

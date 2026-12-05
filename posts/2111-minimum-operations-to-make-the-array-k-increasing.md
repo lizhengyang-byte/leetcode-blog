@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "二分查找", "最长上升子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-the-array-k-increasing/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2111. 使数组 K 递增的最少操作次数

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "图", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-the-total-price-of-the-trips/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2646. 最小化旅行的价格总和

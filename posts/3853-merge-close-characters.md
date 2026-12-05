@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/merge-close-characters/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3853. 合并靠近字符

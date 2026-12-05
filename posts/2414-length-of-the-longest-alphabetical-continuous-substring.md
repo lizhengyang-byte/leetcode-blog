@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/length-of-the-longest-alphabetical-continuous-substring/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2414. 最长的字母序连续子字符串的长度

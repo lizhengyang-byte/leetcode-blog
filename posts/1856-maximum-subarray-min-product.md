@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "Cartesian Tree", "前缀和", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-subarray-min-product/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1856. 子数组最小乘积的最大值

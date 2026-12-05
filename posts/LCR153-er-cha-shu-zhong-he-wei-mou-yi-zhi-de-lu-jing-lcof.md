@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "回溯", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/er-cha-shu-zhong-he-wei-mou-yi-zhi-de-lu-jing-lcof/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 153. 二叉树中和为目标值的路径

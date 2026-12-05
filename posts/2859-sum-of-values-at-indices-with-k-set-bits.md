@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-values-at-indices-with-k-set-bits/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2859. 计算 K 置位下标对应元素的和

@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1414. 和为 K 的最少斐波那契数字数目

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "数组", "动态规划", "回溯", "位掩码"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/matchsticks-to-square/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 473. 火柴拼正方形

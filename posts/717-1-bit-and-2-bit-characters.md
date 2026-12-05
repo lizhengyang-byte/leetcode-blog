@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/1-bit-and-2-bit-characters/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 717. 1 比特与 2 比特字符

@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["线段树", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/handling-sum-queries-after-update/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2569. 更新数组后处理求和查询

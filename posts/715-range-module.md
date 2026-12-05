@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["设计", "线段树", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/range-module/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 715. Range 模块

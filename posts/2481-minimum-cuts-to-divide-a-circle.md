@@ -7,7 +7,7 @@ category: "数学"
 tags: ["几何", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cuts-to-divide-a-circle/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2481. 分割圆的最少切割次数

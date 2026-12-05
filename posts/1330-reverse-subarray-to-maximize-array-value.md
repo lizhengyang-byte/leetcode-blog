@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reverse-subarray-to-maximize-array-value/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1330. 翻转子数组得到最大的数组值

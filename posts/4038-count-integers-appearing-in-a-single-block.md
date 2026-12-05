@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-integers-appearing-in-a-single-block/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4038. 计算单个区间中出现的整数数量

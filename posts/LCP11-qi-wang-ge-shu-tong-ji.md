@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "概率统计"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/qi-wang-ge-shu-tong-ji/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 11. 期望个数统计

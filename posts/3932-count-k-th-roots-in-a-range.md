@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数学", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-k-th-roots-in-a-range/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3932. 统计区间内的完全 K 次幂数量

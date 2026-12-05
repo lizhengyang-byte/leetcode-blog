@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["栈", "数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/crawler-log-folder/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1598. 文件夹操作日志搜集器

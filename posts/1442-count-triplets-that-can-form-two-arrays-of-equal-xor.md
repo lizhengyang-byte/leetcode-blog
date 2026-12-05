@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["位运算", "数组", "哈希表", "数学", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-triplets-that-can-form-two-arrays-of-equal-xor/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1442. 形成两个异或相等数组的三元组数目

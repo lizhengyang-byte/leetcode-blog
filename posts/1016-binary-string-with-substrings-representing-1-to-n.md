@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["位运算", "哈希表", "字符串", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/binary-string-with-substrings-representing-1-to-n/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1016. 子串能表示从 1 到 N 数字的二进制串

@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-items-matching-a-rule/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1773. 统计匹配检索规则的物品数量

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["设计", "队列", "数组", "哈希表", "二分查找", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/implement-router/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3508. 设计路由器

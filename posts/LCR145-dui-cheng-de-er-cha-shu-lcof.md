@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/dui-cheng-de-er-cha-shu-lcof/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 145. 判断对称二叉树

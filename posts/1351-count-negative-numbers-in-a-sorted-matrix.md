@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-negative-numbers-in-a-sorted-matrix/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1351. 统计有序矩阵中的负数

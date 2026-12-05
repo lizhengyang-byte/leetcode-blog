@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["动态规划", "图的着色"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/painting-a-grid-with-three-different-colors/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1931. 用三种不同颜色为网格涂色

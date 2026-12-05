@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["设计", "数组", "哈希表", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/online-election/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 911. 在线选举

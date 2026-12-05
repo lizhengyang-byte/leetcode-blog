@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-palindrome/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 409. 最长回文串

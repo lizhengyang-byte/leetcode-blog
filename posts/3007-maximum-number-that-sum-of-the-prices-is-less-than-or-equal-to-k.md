@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "数学", "二分查找", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3007. 价值和小于等于 K 的最大数字

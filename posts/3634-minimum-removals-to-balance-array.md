@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找", "排序", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-removals-to-balance-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3634. 使数组平衡的最少移除数目

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["设计", "线段树", "数组", "哈希表", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/range-frequency-queries/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2080. 区间内查询数字的频率

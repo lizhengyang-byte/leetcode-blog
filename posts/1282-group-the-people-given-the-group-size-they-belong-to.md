@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/group-the-people-given-the-group-size-they-belong-to/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1282. 用户分组

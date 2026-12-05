@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树状数组", "数组", "动态规划", "枚举", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-increasing-quadruplets/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2552. 统计上升四元组

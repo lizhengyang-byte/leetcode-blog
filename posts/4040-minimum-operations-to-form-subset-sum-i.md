@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-form-subset-sum-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4040. 构造子集和的最少操作次数 I

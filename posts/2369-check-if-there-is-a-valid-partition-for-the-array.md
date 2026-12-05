@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-there-is-a-valid-partition-for-the-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2369. 检查数组是否存在有效划分

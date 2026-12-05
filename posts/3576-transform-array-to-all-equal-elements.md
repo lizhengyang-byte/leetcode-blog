@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/transform-array-to-all-equal-elements/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3576. 数组元素相等转换

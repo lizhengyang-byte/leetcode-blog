@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-the-total-height-of-unique-towers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3301. 高度互不相同的最大塔高和

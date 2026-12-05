@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["设计", "计数", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-parking-system/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1603. 设计停车系统

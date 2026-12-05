@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["队列", "数组", "二分查找", "前缀和", "滑动窗口", "Monotonic Queue", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-subarray-with-sum-at-least-k/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 862. 和至少为 K 的最短子数组

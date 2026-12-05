@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "图", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-maximum-component-cost/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3613. 最小化连通分量的最大成本

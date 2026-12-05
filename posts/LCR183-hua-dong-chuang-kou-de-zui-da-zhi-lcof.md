@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["队列", "数组", "滑动窗口", "Monotonic Queue", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/hua-dong-chuang-kou-de-zui-da-zhi-lcof/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 183. 望远镜中最高的海拔

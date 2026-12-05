@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["数组", "前缀和", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-minimum-amount-of-time-to-brew-potions/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3494. 酿造药水需要的最少总时间

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["贪心", "数组", "二分查找", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-initial-strength-to-defeat-all-monsters/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4008. 击败所有怪物的最小初始强度

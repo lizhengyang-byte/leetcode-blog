@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/determine-if-a-cell-is-reachable-at-a-given-time/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2849. 判断能否在给定时间到达单元格

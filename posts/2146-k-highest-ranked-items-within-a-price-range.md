@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["广度优先搜索", "数组", "矩阵", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/k-highest-ranked-items-within-a-price-range/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2146. 价格范围内最高排名的 K 样物品

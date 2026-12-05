@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "树状数组", "线段树", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-path-in-a-weighted-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3515. 带权树中的最短路径

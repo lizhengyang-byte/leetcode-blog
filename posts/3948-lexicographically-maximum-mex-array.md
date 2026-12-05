@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "队列", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-maximum-mex-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3948. 字典序最大的 MEX 数组

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "树", "数组", "动态规划", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/make-costs-of-paths-equal-in-a-binary-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2673. 使二叉树所有路径值相等的最小代价

@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "图", "数组", "哈希表", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/path-existence-queries-in-a-graph-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3532. 针对图的路径存在性查询 I

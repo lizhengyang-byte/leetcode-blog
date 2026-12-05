@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/gcd-of-odd-and-even-sums/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3658. 奇数和与偶数和的最大公约数

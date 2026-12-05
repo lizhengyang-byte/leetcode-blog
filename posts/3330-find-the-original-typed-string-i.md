@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-original-typed-string-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3330. 找到初始输入字符串 I

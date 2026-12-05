@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/existence-of-a-substring-in-a-string-and-its-reverse/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3083. 字符串及其反转中是否存在同一子字符串

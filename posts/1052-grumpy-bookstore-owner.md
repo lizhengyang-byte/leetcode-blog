@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/grumpy-bookstore-owner/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1052. 爱生气的书店老板

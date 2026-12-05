@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["递归", "记忆化", "数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/fibonacci-number/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 509. 斐波那契数

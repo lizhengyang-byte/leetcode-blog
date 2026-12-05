@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-string-is-a-prefix-of-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1961. 检查字符串是否为数组前缀

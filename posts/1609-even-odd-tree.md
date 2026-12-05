@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "广度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/even-odd-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1609. 奇偶树

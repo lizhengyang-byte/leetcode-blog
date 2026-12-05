@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/toeplitz-matrix/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 766. 托普利茨矩阵

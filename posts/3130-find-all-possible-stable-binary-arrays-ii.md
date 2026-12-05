@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-all-possible-stable-binary-arrays-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3130. 找出所有稳定的二进制数组 II

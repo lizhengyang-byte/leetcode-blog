@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/generate-fibonacci-sequence/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2648. 生成斐波那契数列

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-the-number-is-fascinating/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2729. 判断一个数是否迷人

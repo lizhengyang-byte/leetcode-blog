@@ -7,7 +7,7 @@ category: "图论"
 tags: ["树", "深度优先搜索", "图", "拓扑排序", "数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-path-with-different-adjacent-characters/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2246. 相邻字符不同的最长路径

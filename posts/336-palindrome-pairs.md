@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["字典树", "数组", "哈希表", "字符串", "哈希函数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/palindrome-pairs/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 336. 回文对

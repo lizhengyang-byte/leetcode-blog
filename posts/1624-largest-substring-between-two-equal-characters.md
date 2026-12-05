@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-substring-between-two-equal-characters/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1624. 两个相同字符之间的最长子字符串

@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-replacements-to-sort-the-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2366. 将数组排序的最少替换次数

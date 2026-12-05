@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "树", "深度优先搜索", "数组", "数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-to-assign-edge-weights-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3559. 给边赋权值的方案数 II

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "双指针", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-distance-value-between-two-arrays/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1385. 两个数组间的距离值

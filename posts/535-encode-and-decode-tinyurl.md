@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["设计", "哈希表", "字符串", "哈希函数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/encode-and-decode-tinyurl/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 535. TinyURL 的加密与解密

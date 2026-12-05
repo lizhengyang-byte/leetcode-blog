@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["树状数组", "线段树", "数组", "二分查找", "分治", "有序集合", "归并排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-good-triplets-in-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2179. 统计数组中好三元组数目

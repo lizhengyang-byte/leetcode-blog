@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数学", "动态规划", "组合数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-to-reach-a-position-after-exactly-k-steps/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2400. 恰好移动 k 步到达某一位置的方法数目

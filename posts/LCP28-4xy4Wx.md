@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "双指针", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/4xy4Wx/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 28. 采购方案

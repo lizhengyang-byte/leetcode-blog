@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-first-palindromic-string-in-the-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2108. 找出数组中的第一个回文字符串

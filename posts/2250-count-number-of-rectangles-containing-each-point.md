@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["树状数组", "数组", "哈希表", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-number-of-rectangles-containing-each-point/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2250. 统计包含每个点的矩形数目

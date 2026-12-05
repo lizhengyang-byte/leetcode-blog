@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学", "数论", "最小公倍数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-maximum-factor-score-of-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3334. 数组的最大因子得分

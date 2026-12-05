@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "计数", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-subarrays-with-k-distinct-integers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3859. 统计包含 K 个不同整数的子数组

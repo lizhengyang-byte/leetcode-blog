@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["图", "数组", "动态规划", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-to-reach-target-with-limited-power/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3977. 有限电量到达目标节点的最少时间

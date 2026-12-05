@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/absolute-difference-between-maximum-and-minimum-k-elements/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3774. 最大和最小 K 个元素的绝对差

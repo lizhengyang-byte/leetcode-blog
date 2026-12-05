@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "脑筋急转弯", "数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/construct-the-longest-new-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2745. 构造最长的新字符串

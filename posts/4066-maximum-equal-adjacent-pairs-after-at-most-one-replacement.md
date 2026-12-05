@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-equal-adjacent-pairs-after-at-most-one-replacement/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4066. 至多一次替换后的最大相邻相等元素对数

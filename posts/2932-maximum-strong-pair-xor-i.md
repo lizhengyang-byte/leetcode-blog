@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["位运算", "字典树", "数组", "哈希表", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-strong-pair-xor-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2932. 找出强数对的最大异或值 I

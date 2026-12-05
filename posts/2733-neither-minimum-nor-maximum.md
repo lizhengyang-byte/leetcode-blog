@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/neither-minimum-nor-maximum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2733. 既不是最小值也不是最大值

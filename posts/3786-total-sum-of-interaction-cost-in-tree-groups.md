@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/total-sum-of-interaction-cost-in-tree-groups/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3786. 树组的交互代价总和

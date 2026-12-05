@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-square-submatrices-with-all-ones/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1277. 统计全为 1 的正方形子矩阵

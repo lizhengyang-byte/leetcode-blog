@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/strong-password-checker-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2299. 强密码检验器 II

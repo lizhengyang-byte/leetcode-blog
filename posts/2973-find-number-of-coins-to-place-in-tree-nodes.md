@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "动态规划", "排序", "树形 DP", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-number-of-coins-to-place-in-tree-nodes/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2973. 树中每个节点放置的金币数目

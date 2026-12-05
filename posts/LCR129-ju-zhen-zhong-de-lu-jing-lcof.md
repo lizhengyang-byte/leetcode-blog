@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串", "回溯", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/ju-zhen-zhong-de-lu-jing-lcof/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 129. 字母迷宫

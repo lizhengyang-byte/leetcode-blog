@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/make-number-of-distinct-characters-equal/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2531. 使字符串中不同字符的数目相等

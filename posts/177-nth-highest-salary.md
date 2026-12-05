@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/nth-highest-salary/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 177. 第N高的薪水

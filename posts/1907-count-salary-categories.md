@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-salary-categories/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1907. 按分类统计薪水

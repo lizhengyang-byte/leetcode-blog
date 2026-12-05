@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["数组", "模拟", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/take-gifts-from-the-richest-pile/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2558. 从数量最多的堆取走礼物

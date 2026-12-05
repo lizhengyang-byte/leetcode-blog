@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-resilient-subarray-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4075. 最长有韧性的子数组 I

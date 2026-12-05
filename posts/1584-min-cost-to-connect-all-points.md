@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "图", "数组", "Kruskal 算法", "最小生成树", "Prim 算法", "Boruvka 算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/min-cost-to-connect-all-points/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1584. 连接所有点的最小费用

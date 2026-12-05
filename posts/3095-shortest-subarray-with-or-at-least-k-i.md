@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["位运算", "数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-subarray-with-or-at-least-k-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3095. 或值至少为 K 的最短子数组 I

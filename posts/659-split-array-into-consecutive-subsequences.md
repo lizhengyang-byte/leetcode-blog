@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/split-array-into-consecutive-subsequences/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 659. 分割数组为连续子序列

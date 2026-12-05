@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["树状数组", "线段树", "数组", "分治"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-integers-with-popcount-depth-equal-to-k-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3624. 位计数深度为 K 的整数数目 II

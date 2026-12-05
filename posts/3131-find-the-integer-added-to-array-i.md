@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-integer-added-to-array-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3131. 找出与数组相加的整数 I

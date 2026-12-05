@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-consecutive-cards-to-pick-up/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2260. 必须拿起的最小连续卡牌数

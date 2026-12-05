@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/array-prototype-last/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2619. 数组原型对象的最后一个元素

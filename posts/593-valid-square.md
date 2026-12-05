@@ -7,7 +7,7 @@ category: "数学"
 tags: ["几何", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/valid-square/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 593. 有效的正方形

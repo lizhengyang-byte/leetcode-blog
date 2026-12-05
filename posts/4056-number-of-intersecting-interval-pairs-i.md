@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-intersecting-interval-pairs-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4056. 统计相交区间对 I

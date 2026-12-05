@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rearrange-words-in-a-sentence/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1451. 重新排列句子中的单词

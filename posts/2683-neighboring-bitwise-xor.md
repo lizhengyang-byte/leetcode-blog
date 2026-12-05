@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/neighboring-bitwise-xor/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2683. 相邻值的按位异或

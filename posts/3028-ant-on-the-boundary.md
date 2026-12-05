@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["数组", "前缀和", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/ant-on-the-boundary/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3028. 边界上的蚂蚁

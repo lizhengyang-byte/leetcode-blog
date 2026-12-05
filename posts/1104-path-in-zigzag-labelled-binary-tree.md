@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "数学", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/path-in-zigzag-labelled-binary-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1104. 二叉树寻路

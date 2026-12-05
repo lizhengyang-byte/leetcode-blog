@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/card-flipping-game/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 822. 翻转卡片游戏

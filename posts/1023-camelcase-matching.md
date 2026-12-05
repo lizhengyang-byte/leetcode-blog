@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["字典树", "数组", "双指针", "字符串", "String Matching"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/camelcase-matching/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1023. 驼峰式匹配

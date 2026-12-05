@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["设计", "树状数组", "线段树", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/booking-concert-tickets-in-groups/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2286. 以组为单位订音乐会的门票

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["Reservoir Sampling", "哈希表", "数学", "随机化"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/random-pick-index/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 398. 随机数索引

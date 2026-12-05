@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["栈", "贪心", "数组", "动态规划", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-balanced-shipments/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3638. 平衡装运的最大数量

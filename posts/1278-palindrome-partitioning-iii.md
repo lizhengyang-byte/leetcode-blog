@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/palindrome-partitioning-iii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1278. 分割回文串 III

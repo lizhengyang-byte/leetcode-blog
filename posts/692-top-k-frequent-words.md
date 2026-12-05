@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["字典树", "数组", "哈希表", "字符串", "桶排序", "计数", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/top-k-frequent-words/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 692. 前K个高频单词

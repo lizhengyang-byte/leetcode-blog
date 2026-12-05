@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["二分查找", "交互"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/first-bad-version/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 278. 第一个错误的版本

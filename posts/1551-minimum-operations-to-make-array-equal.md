@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-array-equal/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1551. 使数组中所有元素相等的最小操作数

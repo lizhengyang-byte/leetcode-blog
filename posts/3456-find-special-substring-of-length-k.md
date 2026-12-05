@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-special-substring-of-length-k/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3456. 找出长度为 K 的特殊子字符串

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-alternating-subsequence-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1911. 最大交替子序列和

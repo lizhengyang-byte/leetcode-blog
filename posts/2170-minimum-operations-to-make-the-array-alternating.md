@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-the-array-alternating/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2170. 使数组变成交替数组的最少操作数

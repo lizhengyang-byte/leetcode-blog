@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/alternating-digit-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2544. 交替数字和

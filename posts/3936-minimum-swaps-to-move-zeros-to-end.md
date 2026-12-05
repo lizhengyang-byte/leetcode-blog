@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-swaps-to-move-zeros-to-end/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3936. 将 0 移到末尾的最少交换次数

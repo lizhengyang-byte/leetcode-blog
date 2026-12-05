@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["栈", "记忆化", "数组", "哈希表", "数学", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/the-score-of-students-solving-math-expression/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2019. 解出数学表达式的学生分数

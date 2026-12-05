@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["栈", "递归", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/parse-lisp-expression/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 736. Lisp 语法解析

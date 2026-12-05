@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/combinations/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 77. 组合

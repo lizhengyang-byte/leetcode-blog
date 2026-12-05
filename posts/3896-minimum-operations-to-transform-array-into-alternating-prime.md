@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "数学", "双指针", "二分查找", "数论", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-transform-array-into-alternating-prime/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3896. 将数组转换为交替质数数组的最少操作次数

@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kids-with-the-greatest-number-of-candies/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1431. 拥有最多糖果的孩子

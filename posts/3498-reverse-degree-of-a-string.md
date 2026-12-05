@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reverse-degree-of-a-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3498. 字符串的反转度

@@ -7,7 +7,7 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "并查集", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-fish-in-a-grid/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2658. 网格图中鱼的最大数目

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/flip-columns-for-maximum-number-of-equal-rows/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1072. 按列翻转得到最大值等行数

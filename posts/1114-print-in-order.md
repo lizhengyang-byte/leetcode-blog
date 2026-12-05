@@ -7,7 +7,7 @@ category: "设计"
 tags: ["多线程"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/print-in-order/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1114. 按序打印

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["深度优先搜索", "设计", "字典树", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/implement-magic-dictionary/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 676. 实现一个魔法字典

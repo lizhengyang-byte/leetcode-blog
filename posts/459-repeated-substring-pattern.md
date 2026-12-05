@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串", "String Matching", "KMP 算法", "扩展 KMP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/repeated-substring-pattern/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 459. 重复的子字符串

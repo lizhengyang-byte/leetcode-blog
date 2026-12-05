@@ -7,7 +7,7 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/unit-conversion-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3528. 单位转换 I

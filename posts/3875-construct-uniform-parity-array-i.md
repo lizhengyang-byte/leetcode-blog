@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/construct-uniform-parity-array-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3875. 构造奇偶一致的数组 I

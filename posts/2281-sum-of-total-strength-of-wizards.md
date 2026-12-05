@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "前缀和", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-total-strength-of-wizards/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2281. 巫师的总力量和

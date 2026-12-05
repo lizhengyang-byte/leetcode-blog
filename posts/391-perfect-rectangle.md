@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["几何", "数组", "哈希表", "数学", "扫描线"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/perfect-rectangle/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 391. 完美矩形

@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-bit-changes-to-make-two-integers-equal/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3226. 使两个整数相等的位更改次数

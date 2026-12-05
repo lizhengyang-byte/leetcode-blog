@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "哈希表", "二叉树", "树形 DP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/most-frequent-subtree-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 508. 出现次数最多的子树元素和

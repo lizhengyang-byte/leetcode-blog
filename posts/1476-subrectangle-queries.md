@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["设计", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/subrectangle-queries/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1476. 子矩形查询

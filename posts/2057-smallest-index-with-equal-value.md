@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-index-with-equal-value/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2057. 值相等的最小索引

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["链表", "分治", "堆", "归并排序", "锦标赛排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/merge-k-sorted-lists/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 23. 合并 K 个升序链表

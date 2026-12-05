@@ -7,7 +7,7 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "并查集", "数组", "计数", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-servers-that-communicate/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1267. 统计参与通信的服务器

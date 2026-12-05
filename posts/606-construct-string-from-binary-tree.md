@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "字符串", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/construct-string-from-binary-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 606. 根据二叉树创建字符串

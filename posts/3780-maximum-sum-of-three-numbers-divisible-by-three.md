@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-sum-of-three-numbers-divisible-by-three/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3780. 能被 3 整除的三元组最大和

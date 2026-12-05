@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索", "数组", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/height-of-binary-tree-after-subtree-removal-queries/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2458. 移除子树后的二叉树高度

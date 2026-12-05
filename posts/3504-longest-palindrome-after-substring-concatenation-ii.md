@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["双指针", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-palindrome-after-substring-concatenation-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3504. 子字符串连接后的最长回文串 II

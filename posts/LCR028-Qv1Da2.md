@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["深度优先搜索", "链表", "双向链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/Qv1Da2/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 028. 扁平化多级双向链表

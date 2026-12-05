@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["贪心", "Minimax", "数组", "数学", "博弈论", "排序", "堆", "零和博弈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/stone-game-vi/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1686. 石子游戏 VI

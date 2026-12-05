@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-adjacent-swaps-to-alternate-parity/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3587. 最小相邻交换至奇偶交替

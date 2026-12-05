@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["哈希表", "字符串", "动态规划", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/partition-string-into-minimum-beautiful-substrings/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2767. 将字符串分割为最少的美丽子字符串

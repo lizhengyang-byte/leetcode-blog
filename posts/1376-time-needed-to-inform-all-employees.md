@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/time-needed-to-inform-all-employees/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1376. 通知所有员工所需的时间

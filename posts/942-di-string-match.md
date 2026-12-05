@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "数组", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/di-string-match/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 942. 增减字符串匹配

@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["贪心", "数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3091. 执行操作使数据元素之和大于等于 K

@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/customers-who-bought-all-products/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1045. 买下所有产品的客户

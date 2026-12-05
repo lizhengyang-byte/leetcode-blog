@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/counter-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2665. 计数器 II

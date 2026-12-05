@@ -7,7 +7,7 @@ category: "数学"
 tags: ["脑筋急转弯", "数组", "数学", "组合数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-computer-unlocking-permutations/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3577. 统计计算机解锁顺序排列数

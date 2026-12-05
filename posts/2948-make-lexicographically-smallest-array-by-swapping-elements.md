@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/make-lexicographically-smallest-array-by-swapping-elements/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2948. 交换得到字典序最小的数组

@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["线段树", "数组", "字符串", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-substring-of-one-repeating-character/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2213. 由单个字符重复的最长子字符串

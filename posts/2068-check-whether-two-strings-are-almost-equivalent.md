@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-whether-two-strings-are-almost-equivalent/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2068. 检查两个字符串是否几乎相等

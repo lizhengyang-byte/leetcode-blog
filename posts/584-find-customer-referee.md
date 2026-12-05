@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/find-customer-referee/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 584. 寻找用户推荐人

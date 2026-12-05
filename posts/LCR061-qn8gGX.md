@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/qn8gGX/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 061. 查找和最小的 K 对数字

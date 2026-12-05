@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "设计", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-a-stack-with-increment-operation/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1381. 设计一个支持增量操作的栈

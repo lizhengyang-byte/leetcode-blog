@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-moves-to-equal-array-elements-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 462. 最小操作次数使数组元素相等 II

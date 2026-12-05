@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/difference-between-peaks-and-valleys/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4088. 峰值与谷值的差

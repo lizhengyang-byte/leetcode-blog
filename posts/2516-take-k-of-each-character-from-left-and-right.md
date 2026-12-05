@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["哈希表", "字符串", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/take-k-of-each-character-from-left-and-right/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2516. 每种字符至少取 K 个

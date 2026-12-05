@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图", "数组", "最短路", "Dijkstra 算法", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/path-with-maximum-probability/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1514. 概率最大的路径

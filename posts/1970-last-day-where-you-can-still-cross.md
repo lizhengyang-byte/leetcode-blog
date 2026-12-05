@@ -7,7 +7,7 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "并查集", "数组", "二分查找", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/last-day-where-you-can-still-cross/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1970. 你能穿过矩阵的最后一天

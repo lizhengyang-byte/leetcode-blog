@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["栈", "线段树", "队列", "数组", "滑动窗口", "Monotonic Queue", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-non-decreasing-subarrays-after-k-operations/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3420. 统计 K 次操作以内得到非递减子数组的数目

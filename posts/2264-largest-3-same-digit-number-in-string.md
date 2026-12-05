@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-3-same-digit-number-in-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2264. 字符串中最大的 3 位相同数字

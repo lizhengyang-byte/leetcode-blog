@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/D9PW8w/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 62. 交通枢纽

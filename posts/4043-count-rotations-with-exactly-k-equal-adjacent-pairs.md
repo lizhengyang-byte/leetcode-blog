@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["字符串", "枚举", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-rotations-with-exactly-k-equal-adjacent-pairs/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4043. 恰好有 K 对相等相邻字符的循环移位数量

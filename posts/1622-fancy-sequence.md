@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["设计", "线段树", "数学", "数论", "费马小定理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/fancy-sequence/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1622. 奇妙序列

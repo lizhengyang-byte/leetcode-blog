@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "有序集合", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-deviation-in-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1675. 数组的最小偏移量

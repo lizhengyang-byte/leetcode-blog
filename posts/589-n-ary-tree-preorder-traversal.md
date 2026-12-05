@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["栈", "树", "深度优先搜索"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/n-ary-tree-preorder-traversal/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 589. N 叉树的前序遍历

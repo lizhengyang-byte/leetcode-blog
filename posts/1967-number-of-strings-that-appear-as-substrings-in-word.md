@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-strings-that-appear-as-substrings-in-word/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1967. 作为子字符串出现在单词中的字符串数目

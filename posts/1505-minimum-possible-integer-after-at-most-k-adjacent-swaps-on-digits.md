@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["贪心", "树状数组", "线段树", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1505. 最多 K 次交换相邻数位后得到的最小整数

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-nice-pairs-in-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1814. 统计一个数组中好对子的数目

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["位运算", "树", "二分查找", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-complete-tree-nodes/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 222. 完全二叉树的节点个数

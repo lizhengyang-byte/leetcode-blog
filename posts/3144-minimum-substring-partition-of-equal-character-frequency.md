@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["哈希表", "字符串", "动态规划", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-substring-partition-of-equal-character-frequency/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3144. 分割字符频率相等的最少子字符串

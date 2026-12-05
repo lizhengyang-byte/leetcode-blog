@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-balanced-integers-in-a-range/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3791. 给定范围内平衡整数的数目

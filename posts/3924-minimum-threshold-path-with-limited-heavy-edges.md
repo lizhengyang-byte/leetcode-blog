@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-threshold-path-with-limited-heavy-edges/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3924. 有限重边的最小阈值路径

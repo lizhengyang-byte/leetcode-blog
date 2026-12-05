@@ -7,7 +7,7 @@ category: "数学"
 tags: ["几何", "数学", "最大公约数", "数论", "最小公倍数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/mirror-reflection/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 858. 镜面反射

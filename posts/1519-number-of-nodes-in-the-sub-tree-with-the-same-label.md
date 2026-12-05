@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "广度优先搜索", "哈希表", "计数", "树形 DP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-nodes-in-the-sub-tree-with-the-same-label/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1519. 子树中标签相同的节点数

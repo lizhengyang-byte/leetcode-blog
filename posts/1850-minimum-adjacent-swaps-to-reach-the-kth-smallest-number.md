@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-adjacent-swaps-to-reach-the-kth-smallest-number/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1850. 邻位交换的最小次数

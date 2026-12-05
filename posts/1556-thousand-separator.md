@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/thousand-separator/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1556. 千位分隔数

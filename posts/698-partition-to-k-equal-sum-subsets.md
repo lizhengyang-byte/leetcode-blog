@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "记忆化", "数组", "动态规划", "回溯", "位掩码"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/partition-to-k-equal-sum-subsets/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 698. 划分为k个相等的子集

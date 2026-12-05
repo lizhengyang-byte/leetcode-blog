@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "MySQL"
 source: "https://leetcode.cn/problems/most-common-course-pairs/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3764. 最常见的课程组合

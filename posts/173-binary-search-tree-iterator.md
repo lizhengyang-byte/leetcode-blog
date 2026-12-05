@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["栈", "树", "设计", "Binary Search Tree", "二叉树", "迭代器"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/binary-search-tree-iterator/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 173. 二叉搜索树迭代器

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["位运算", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-xor-of-numbers-which-appear-twice/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3158. 求出出现两次数字的 XOR 值

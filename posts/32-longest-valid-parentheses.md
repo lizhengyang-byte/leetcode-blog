@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["栈", "字符串", "动态规划", "括号序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-valid-parentheses/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 32. 最长有效括号

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划", "回溯", "背包问题", "0-1 背包"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/target-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 494. 目标和

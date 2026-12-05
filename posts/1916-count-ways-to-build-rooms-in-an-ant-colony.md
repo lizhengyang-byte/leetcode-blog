@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "图", "拓扑排序", "数组", "数学", "动态规划", "组合数学", "树形 DP", "费马小定理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-ways-to-build-rooms-in-an-ant-colony/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1916. 统计为蚁群构筑房间的不同顺序

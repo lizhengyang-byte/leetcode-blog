@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["数组", "排序", "快速排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-product-difference-between-two-pairs/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1913. 两个数对之间的最大乘积差

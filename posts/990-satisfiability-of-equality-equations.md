@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "图", "数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/satisfiability-of-equality-equations/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 990. 等式方程的可满足性

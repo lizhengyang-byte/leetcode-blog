@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/best-reachable-tower/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3809. 最好可到达的塔

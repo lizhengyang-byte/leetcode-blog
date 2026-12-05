@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-dominant-elements/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4120. 统计优势元素的数量

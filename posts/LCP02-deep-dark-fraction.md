@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学", "数论", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/deep-dark-fraction/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 02. 分式化简

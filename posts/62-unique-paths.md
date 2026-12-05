@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数学", "动态规划", "组合数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/unique-paths/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 62. 不同路径

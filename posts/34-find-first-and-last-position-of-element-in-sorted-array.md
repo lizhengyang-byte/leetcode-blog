@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 34. 在排序数组中查找元素的第一个和最后一个位置

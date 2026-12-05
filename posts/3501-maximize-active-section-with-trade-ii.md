@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["线段树", "数组", "字符串", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-active-section-with-trade-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3501. 操作后最大活跃区段数 II

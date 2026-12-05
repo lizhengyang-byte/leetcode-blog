@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["树状数组", "线段树", "数组", "分治", "前缀和", "归并排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-subarrays-with-even-odd-ratio-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4011. 按奇偶比统计子数组 I

@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-pushes-to-type-word-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3014. 输入单词需要的最少按键次数 I

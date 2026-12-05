@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/best-poker-hand/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2347. 最好的扑克手牌

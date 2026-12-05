@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["深度优先搜索", "广度优先搜索", "图", "动态规划", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/cheapest-flights-within-k-stops/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 787. K 站中转内最便宜的航班

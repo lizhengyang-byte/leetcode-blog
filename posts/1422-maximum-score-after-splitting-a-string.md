@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-score-after-splitting-a-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1422. 分割字符串的最大得分

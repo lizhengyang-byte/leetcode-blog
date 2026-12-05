@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/widest-possible-fence/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4007. 栅栏的最宽宽度

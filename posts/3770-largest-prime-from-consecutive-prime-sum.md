@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-prime-from-consecutive-prime-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3770. 可表示为连续质数和的最大质数

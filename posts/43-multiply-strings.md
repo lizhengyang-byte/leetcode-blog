@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数学", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/multiply-strings/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 43. 字符串相乘

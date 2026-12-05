@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-operations-to-make-word-k-periodic/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3137. K 周期字符串需要的最少操作次数

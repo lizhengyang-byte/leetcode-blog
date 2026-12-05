@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "枚举", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/divide-an-array-into-subarrays-with-minimum-cost-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3010. 将数组分成最小总代价的子数组 I

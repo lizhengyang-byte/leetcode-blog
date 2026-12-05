@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "数组", "哈希表", "字符串", "动态规划", "回溯", "位掩码", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-score-words-formed-by-letters/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1255. 得分最高的单词集合

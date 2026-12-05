@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "设计", "哈希表", "二分查找", "数据流", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/data-stream-as-disjoint-intervals/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 352. 将数据流变为多个不相交区间

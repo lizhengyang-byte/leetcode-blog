@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-operations-to-move-all-balls-to-each-box/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1769. 移动所有球到每个盒子所需的最小操作数

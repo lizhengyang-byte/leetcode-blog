@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["线段树", "数组", "哈希表", "分治", "计数", "前缀和", "归并排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-subarrays-with-majority-element-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3737. 统计主要元素子数组数目 I

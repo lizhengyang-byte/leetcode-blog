@@ -7,7 +7,7 @@ category: "图论"
 tags: ["广度优先搜索", "并查集", "数组", "双指针", "矩阵", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-points-from-grid-queries/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2503. 矩阵查询可获得的最大分数

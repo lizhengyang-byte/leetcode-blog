@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-of-buying-candies-with-discount/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2144. 打折购买糖果的最小开销

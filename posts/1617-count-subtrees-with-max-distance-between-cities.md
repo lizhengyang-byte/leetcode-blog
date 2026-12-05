@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "树", "动态规划", "位掩码", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-subtrees-with-max-distance-between-cities/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1617. 统计子树中城市之间最大距离

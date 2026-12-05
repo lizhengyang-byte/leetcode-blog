@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/groups-of-special-equivalent-strings/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 893. 特殊等价字符串组

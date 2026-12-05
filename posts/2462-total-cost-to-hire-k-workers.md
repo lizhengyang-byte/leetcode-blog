@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["数组", "双指针", "模拟", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/total-cost-to-hire-k-workers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2462. 雇佣 K 位工人的总代价

@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "字符串", "二叉树", "最近公共祖先", "Binary Lifting"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/step-by-step-directions-from-a-binary-tree-node-to-another/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2096. 从二叉树一个节点到另一个节点每一步的方向

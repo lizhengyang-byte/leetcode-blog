@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/two-furthest-houses-with-different-colors/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2078. 两栋颜色不同且距离最远的房子

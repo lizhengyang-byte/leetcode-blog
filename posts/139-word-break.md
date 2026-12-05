@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["字典树", "记忆化", "数组", "哈希表", "字符串", "动态规划", "Brute-Force Search"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/word-break/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 139. 单词拆分

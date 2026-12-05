@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-valid-substrings-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4102. 统计有效子字符串 I

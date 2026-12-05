@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "数学", "字符串", "博弈论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-game/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1927. 求和游戏

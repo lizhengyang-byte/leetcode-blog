@@ -7,7 +7,7 @@ category: "图论"
 tags: ["广度优先搜索", "并查集", "数组", "二分查找", "矩阵", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-safest-path-in-a-grid/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2812. 找出最安全路径

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["深度优先搜索", "广度优先搜索", "图", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-edge-reversals-so-every-node-is-reachable/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2858. 可以到达每一个节点的最少边反转次数

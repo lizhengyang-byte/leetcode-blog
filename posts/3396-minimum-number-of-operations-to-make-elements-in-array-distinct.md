@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-operations-to-make-elements-in-array-distinct/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3396. 使数组元素互不相同所需的最少操作次数

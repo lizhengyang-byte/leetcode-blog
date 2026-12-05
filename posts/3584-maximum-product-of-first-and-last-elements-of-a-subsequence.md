@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-product-of-first-and-last-elements-of-a-subsequence/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3584. 子序列首尾元素的最大乘积

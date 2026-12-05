@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "二叉树", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/k-th-largest-perfect-subtree-size-in-binary-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3319. 第 K 大的完美二叉子树的大小

@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["数组", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/diagonal-traverse-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1424. 对角线遍历 II

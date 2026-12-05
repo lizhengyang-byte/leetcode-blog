@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-k-divisible-components/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2872. 可以被 K 整除连通块的最大数目

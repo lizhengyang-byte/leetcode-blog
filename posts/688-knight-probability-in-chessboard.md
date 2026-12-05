@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/knight-probability-in-chessboard/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 688. 骑士在棋盘上的概率

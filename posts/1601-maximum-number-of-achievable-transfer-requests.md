@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["位运算", "数组", "回溯", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-achievable-transfer-requests/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1601. 最多可达成的换楼请求数目

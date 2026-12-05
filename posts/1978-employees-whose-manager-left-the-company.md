@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/employees-whose-manager-left-the-company/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1978. 上级经理已离职的公司员工

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-candies-allocated-to-k-children/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2226. 每个小孩最多能分到多少糖果

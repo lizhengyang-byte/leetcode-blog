@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串", "回溯", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-valid-move-combinations-on-chessboard/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2056. 棋盘上有效移动组合的数目

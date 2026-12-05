@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-palindrome-length-from-subsequences/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1771. 由子序列构造的最长回文串的长度

@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["贪心", "数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reschedule-meetings-for-maximum-free-time-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3440. 重新安排会议得到最多空余时间 II

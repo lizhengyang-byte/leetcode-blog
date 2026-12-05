@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-subarrays-with-loose-bounds/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4089. 统计宽界子数组的数目

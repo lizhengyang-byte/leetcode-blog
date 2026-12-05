@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "枚举", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-minimum-area-to-cover-all-ones-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3197. 包含所有 1 的最小矩形面积 II

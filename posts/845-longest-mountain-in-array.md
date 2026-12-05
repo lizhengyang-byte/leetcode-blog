@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "双指针", "动态规划", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-mountain-in-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 845. 数组中的最长山脉

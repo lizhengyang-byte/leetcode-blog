@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/most-frequent-number-following-key-in-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2190. 数组中紧跟 key 之后出现最频繁的数字

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "双指针", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/friends-of-appropriate-ages/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 825. 适龄的朋友

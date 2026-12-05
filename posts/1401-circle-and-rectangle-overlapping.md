@@ -7,7 +7,7 @@ category: "数学"
 tags: ["几何", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/circle-and-rectangle-overlapping/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1401. 圆和矩形是否有重叠

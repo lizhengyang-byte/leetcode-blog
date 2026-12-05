@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/transform-binary-string-using-subsequence-sort/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3998. 使用子序列排序转换二进制字符串

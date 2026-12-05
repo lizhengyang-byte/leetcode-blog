@@ -7,7 +7,7 @@ category: "设计"
 tags: ["设计", "数组", "迭代器"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/peeking-iterator/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 284. 窥视迭代器

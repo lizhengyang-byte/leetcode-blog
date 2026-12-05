@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["位运算", "数组", "回溯", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/UEcfPD/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 51. 烹饪料理

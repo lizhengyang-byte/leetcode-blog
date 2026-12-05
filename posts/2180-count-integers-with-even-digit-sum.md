@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-integers-with-even-digit-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2180. 统计各位数字之和为偶数的整数个数

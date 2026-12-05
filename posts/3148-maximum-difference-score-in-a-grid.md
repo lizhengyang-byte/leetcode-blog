@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-difference-score-in-a-grid/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3148. 矩阵中的最大得分

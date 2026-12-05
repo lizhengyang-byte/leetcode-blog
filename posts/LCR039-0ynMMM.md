@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/0ynMMM/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 039. 柱状图中最大的矩形

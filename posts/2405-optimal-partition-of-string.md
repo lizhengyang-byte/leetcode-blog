@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/optimal-partition-of-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2405. 子字符串的最优划分

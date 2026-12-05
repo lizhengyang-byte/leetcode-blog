@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "数学", "动态规划", "数论", "素性测试", "筛法", "素数筛法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-valid-paths-in-a-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2867. 统计树中的合法路径数目

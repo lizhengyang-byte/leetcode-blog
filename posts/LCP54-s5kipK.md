@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图", "数组", "双连通分量"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/s5kipK/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 54. 夺回据点

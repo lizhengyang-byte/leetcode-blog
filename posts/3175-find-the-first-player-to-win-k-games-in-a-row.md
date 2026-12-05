@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-first-player-to-win-k-games-in-a-row/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3175. 找到连续赢 K 场比赛的第一位玩家

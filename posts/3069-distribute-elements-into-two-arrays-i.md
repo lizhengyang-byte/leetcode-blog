@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["数组", "双指针", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/distribute-elements-into-two-arrays-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3069. 将元素分配到两个数组中 I

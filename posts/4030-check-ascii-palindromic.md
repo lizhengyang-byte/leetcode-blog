@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["位运算", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-ascii-palindromic/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4030. 判断 ASCII 值回文

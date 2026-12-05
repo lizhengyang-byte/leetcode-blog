@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/split-array-by-prime-indices/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3618. 根据质数下标分割数组

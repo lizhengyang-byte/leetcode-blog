@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "哈希表", "动态规划", "背包问题", "滑动窗口", "多重背包"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-of-sub-multisets-with-bounded-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2902. 和带限制的子多重集合的数目

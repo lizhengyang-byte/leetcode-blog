@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/adding-two-negabinary-numbers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1073. 负二进制数相加

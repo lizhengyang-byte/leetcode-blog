@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-to-remove-all-cars-containing-illegal-goods/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2167. 移除所有载有违禁货物车厢所需的最少时间

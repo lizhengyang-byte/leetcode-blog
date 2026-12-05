@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "哈希表", "二分查找", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-arithmetic-subsequence/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1027. 最长等差数列

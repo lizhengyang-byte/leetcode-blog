@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["贪心", "数组", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-score-of-numbers-in-ranges/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3281. 范围内整数的最大得分

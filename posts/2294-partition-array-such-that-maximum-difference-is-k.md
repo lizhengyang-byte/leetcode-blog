@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/partition-array-such-that-maximum-difference-is-k/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2294. 划分数组使最大差为 K

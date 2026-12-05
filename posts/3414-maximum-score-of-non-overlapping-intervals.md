@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "二分查找", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-score-of-non-overlapping-intervals/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3414. 不重叠区间的最大得分

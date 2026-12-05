@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-integers-with-maximum-digit-range/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3982. 最大数字范围的整数之和

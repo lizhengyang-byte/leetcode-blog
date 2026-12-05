@@ -7,7 +7,7 @@ category: "数学"
 tags: ["Reservoir Sampling", "链表", "数学", "随机化"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/linked-list-random-node/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 382. 链表随机节点

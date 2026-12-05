@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["栈", "设计", "链表", "字符串", "双向链表", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-a-text-editor/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2296. 设计一个文本编辑器

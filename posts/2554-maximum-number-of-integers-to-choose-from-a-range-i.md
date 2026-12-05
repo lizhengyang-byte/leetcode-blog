@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["贪心", "数组", "哈希表", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-integers-to-choose-from-a-range-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2554. 从一个范围内选择最多整数 I

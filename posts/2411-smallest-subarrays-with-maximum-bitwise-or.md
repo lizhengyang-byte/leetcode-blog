@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["位运算", "数组", "二分查找", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-subarrays-with-maximum-bitwise-or/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2411. 按位或最大的最小子数组长度

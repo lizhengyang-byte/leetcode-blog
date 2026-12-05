@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["线段树", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-x-value-of-array-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3525. 求出数组的 X 值 II

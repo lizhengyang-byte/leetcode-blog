@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "计数", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-pairs-of-interchangeable-rectangles/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2001. 可互换矩形的组数

@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/change-data-type/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2886. 改变数据类型

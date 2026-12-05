@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-difference-between-adjacent-elements-in-a-circular-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3423. 循环数组中相邻元素的最大差值

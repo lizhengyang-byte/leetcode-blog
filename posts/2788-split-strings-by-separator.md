@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/split-strings-by-separator/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2788. 按分隔符拆分字符串

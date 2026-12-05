@@ -7,7 +7,7 @@ category: "数学"
 tags: ["递归", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/elimination-game/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 390. 消除游戏

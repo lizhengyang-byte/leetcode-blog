@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/delete-characters-to-make-fancy-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1957. 删除字符使字符串变好

@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/daily-leads-and-partners/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1693. 每天的领导和合伙人

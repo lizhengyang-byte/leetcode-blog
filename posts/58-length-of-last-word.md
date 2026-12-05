@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/length-of-last-word/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 58. 最后一个单词的长度

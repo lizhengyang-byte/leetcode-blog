@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/group-sold-products-by-the-date/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1484. 按日期分组销售产品

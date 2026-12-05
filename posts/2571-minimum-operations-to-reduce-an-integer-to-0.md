@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "位运算", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-reduce-an-integer-to-0/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2571. 将整数减少到零需要的最少操作数

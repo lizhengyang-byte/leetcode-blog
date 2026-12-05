@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "位运算", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/apply-operations-on-array-to-maximize-sum-of-squares/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2897. 对数组执行操作使平方和最大

@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-value-after-insertion/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1881. 插入后的最大值

@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3067. 在带权树网络中统计可连接服务器对数目

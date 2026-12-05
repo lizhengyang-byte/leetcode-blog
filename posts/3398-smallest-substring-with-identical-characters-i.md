@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-substring-with-identical-characters-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3398. 字符相同的最短子字符串 I

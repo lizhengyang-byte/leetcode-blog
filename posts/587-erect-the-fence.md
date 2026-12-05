@@ -7,7 +7,7 @@ category: "数学"
 tags: ["几何", "数组", "数学", "凸包", "多边形"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/erect-the-fence/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 587. 安装栅栏

@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-containers-on-a-ship/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3492. 船上可以装载的最大集装箱数量

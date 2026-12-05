@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找", "前缀和", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-space-wasted-from-packaging/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1889. 装包裹的最小浪费空间

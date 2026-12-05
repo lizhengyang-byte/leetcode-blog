@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/last-stone-weight/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1046. 最后一块石头的重量

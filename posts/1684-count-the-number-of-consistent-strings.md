@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["位运算", "数组", "哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-consistent-strings/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1684. 统计一致字符串的数目

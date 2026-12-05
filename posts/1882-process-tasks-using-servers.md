@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/process-tasks-using-servers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1882. 使用服务器处理任务

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/make-two-arrays-equal-by-reversing-subarrays/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1460. 通过翻转子数组使两个数组相等

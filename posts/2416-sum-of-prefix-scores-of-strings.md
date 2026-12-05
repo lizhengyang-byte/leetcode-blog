@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["字典树", "数组", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-prefix-scores-of-strings/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2416. 字符串的前缀分数和

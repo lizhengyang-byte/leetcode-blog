@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "数学", "分治"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/beautiful-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 932. 漂亮数组

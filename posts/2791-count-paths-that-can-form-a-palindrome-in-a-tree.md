@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["位运算", "树", "深度优先搜索", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-paths-that-can-form-a-palindrome-in-a-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2791. 树中可以形成回文的路径数

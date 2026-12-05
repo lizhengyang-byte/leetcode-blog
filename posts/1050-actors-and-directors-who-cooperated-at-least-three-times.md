@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/actors-and-directors-who-cooperated-at-least-three-times/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1050. 合作过至少三次的演员和导演

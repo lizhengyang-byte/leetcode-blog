@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-to-activate-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3639. 变为活跃状态的最小时间

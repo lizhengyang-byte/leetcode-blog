@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "数论", "质因数分解"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/split-the-array-to-make-coprime-products/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2584. 分割数组使乘积互质

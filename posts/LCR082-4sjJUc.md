@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/4sjJUc/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 082. 组合总和 II

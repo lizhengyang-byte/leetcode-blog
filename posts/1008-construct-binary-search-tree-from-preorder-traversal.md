@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["栈", "树", "Binary Search Tree", "数组", "二叉树", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/construct-binary-search-tree-from-preorder-traversal/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1008. 前序遍历构造二叉搜索树

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "双指针", "字符串", "回溯", "计数", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-subsequence-repeated-k-times/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2014. 重复 K 次的最长子序列

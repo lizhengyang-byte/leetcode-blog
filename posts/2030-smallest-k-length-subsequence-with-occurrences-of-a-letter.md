@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["栈", "贪心", "字符串", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-k-length-subsequence-with-occurrences-of-a-letter/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2030. 含特定字母的最小子序列

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["双指针", "字符串", "二分查找", "String Matching"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-matching-substring/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3455. 最短匹配子字符串

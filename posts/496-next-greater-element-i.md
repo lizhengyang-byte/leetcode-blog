@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["栈", "数组", "哈希表", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/next-greater-element-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 496. 下一个更大元素 I

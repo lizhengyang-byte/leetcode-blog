@@ -7,7 +7,7 @@ category: "数学"
 tags: ["几何", "数组", "数学", "矩阵", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/matrix-cells-in-distance-order/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1030. 距离顺序排列矩阵单元格

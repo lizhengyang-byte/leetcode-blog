@@ -7,7 +7,7 @@ category: "数学"
 tags: ["脑筋急转弯", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/bulb-switcher/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 319. 灯泡开关

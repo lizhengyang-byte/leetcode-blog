@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "哈希表", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/binary-trees-with-factors/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 823. 带因子的二叉树

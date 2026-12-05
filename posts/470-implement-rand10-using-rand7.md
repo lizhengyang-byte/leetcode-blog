@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学", "Rejection Sampling", "概率统计", "随机化"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/implement-rand10-using-rand7/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 470. 用 Rand7() 实现 Rand10()

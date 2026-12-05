@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1415. 长度为 n 的开心字符串中字典序第 k 小的字符串

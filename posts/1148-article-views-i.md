@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/article-views-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1148. 文章浏览 I

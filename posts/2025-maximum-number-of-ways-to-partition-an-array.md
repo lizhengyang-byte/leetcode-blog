@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数", "枚举", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-ways-to-partition-an-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2025. 分割数组的最多方案数

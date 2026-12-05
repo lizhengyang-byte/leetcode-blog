@@ -7,7 +7,7 @@ category: "图论"
 tags: ["位运算", "深度优先搜索", "广度优先搜索", "并查集", "图", "数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-connected-subgraphs-with-even-node-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3910. 统计节点和为偶数的连通子图

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-number-has-equal-digit-count-and-digit-value/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2283. 判断一个数的数字计数是否等于数位的值

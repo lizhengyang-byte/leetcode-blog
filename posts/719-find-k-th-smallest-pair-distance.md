@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "双指针", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-k-th-smallest-pair-distance/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 719. 找出第 K 小的数对距离

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "二分查找", "动态规划", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/two-best-non-overlapping-events/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2054. 两个最好的不重叠活动

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数学", "双指针", "二分查找", "交互"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-positive-integer-solution-for-a-given-equation/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1237. 找出给定方程的正整数解

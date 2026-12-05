@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["栈", "树", "数组", "分治", "二叉树", "Cartesian Tree", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-binary-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 654. 最大二叉树

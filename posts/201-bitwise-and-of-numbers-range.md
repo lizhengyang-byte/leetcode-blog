@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/bitwise-and-of-numbers-range/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 201. 数字范围按位与

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "双指针", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kLl5u1/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 006. 两数之和 II - 输入有序数组

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "数组", "动态规划", "位掩码", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/select-cells-in-grid-with-maximum-score/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3276. 选择矩阵中单元格的最大得分

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数学", "二分查找", "数论", "容斥原理", "最小公倍数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-the-maximum-of-two-arrays/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2513. 最小化两个数组中的最大值

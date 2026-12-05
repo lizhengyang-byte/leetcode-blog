@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["贪心", "数组", "二分查找", "前缀和", "排序", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-white-tiles-covered-by-a-carpet/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2271. 毯子覆盖的最多白色砖块数

@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/flatten-deeply-nested-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2625. 扁平化嵌套数组

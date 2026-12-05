@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-1-bordered-square/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1139. 最大的以 1 为边界的正方形

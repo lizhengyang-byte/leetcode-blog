@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/guess-numbers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 01. 猜数字

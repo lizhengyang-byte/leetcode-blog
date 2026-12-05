@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-target-indices-after-sorting-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2089. 找出数组排序后的目标下标

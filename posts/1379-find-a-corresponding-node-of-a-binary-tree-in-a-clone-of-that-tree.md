@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1379. 找出克隆二叉树中的相同节点

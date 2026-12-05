@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-steps-to-make-two-strings-anagram/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1347. 制造字母异位词的最小步骤数

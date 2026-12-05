@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-products-with-valid-serial-numbers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3465. 查找具有有效序列号的产品

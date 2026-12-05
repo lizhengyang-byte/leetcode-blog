@@ -7,7 +7,7 @@ category: "图论"
 tags: ["树", "深度优先搜索", "广度优先搜索", "图", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/most-profitable-path-in-a-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2467. 树上最大得分和路径

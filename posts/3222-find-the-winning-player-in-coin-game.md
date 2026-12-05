@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学", "博弈论", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-winning-player-in-coin-game/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3222. 求出硬币游戏的赢家

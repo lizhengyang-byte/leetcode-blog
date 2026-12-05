@@ -7,7 +7,7 @@ category: "数学"
 tags: ["几何", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/self-crossing/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 335. 路径交叉

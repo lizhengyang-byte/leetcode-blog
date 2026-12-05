@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-words-containing-character/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2942. 查找包含给定字符的单词

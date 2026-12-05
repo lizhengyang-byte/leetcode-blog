@@ -7,7 +7,7 @@ category: "Shell"
 tags: ["Shell"]
 language: "Bash"
 source: "https://leetcode.cn/problems/word-frequency/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 192. 统计词频

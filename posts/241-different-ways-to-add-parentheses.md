@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["递归", "记忆化", "数学", "字符串", "动态规划", "括号序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/different-ways-to-add-parentheses/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 241. 为运算表达式设计优先级

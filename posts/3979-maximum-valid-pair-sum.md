@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-valid-pair-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3979. 最大有效数对和

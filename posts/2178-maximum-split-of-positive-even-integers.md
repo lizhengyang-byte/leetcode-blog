@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["贪心", "数学", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-split-of-positive-even-integers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2178. 拆分成最多数目的正偶数之和

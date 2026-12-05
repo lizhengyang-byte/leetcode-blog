@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["栈", "贪心", "字符串", "括号序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-insertions-to-balance-a-parentheses-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1541. 平衡括号字符串的最少插入次数

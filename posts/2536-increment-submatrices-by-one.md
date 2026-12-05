@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/increment-submatrices-by-one/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2536. 子矩阵元素加 1

@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/add-minimum-number-of-rungs/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1936. 新增的最少台阶数

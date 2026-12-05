@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "数学", "排序", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/moving-stones-until-consecutive-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1040. 移动石子直到连续 II

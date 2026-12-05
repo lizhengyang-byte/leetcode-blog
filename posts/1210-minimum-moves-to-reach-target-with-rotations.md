@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["广度优先搜索", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-moves-to-reach-target-with-rotations/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1210. 穿过迷宫的最少移动次数

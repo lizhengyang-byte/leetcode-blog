@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/rearrange-products-table/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1795. 每个产品在不同商店的价格

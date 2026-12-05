@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "哈希表", "二分查找", "有序集合", "前缀和", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-flowers-in-full-bloom/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2251. 花期内花的数目

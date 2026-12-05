@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/arithmetic-slices/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 413. 等差数列划分

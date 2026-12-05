@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "Binary Search Tree", "数学", "动态规划", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/unique-binary-search-trees/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 96. 不同的二叉搜索树

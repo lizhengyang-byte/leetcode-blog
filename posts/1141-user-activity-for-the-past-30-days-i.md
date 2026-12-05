@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/user-activity-for-the-past-30-days-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1141. 查询近 30 天活跃用户数 I

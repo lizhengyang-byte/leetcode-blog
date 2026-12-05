@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["栈", "树状数组", "线段树", "数组", "二分查找", "排序", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-sum-queries/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2736. 最大和查询

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["栈", "数组", "链表", "动态规划", "单调栈", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/steps-to-make-array-non-decreasing/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2289. 使数组按非递减顺序排列

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "动态规划", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-compatible-numbers-in-range-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3954. 区间内的兼容数字之和 I

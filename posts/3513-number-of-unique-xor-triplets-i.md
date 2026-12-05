@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-unique-xor-triplets-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3513. 不同 XOR 三元组的数目 I

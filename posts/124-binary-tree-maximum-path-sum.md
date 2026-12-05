@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "动态规划", "二叉树", "树形 DP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/binary-tree-maximum-path-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 124. 二叉树中的最大路径和

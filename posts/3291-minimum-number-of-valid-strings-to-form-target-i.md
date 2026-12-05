@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "字典树", "线段树", "数组", "字符串", "二分查找", "动态规划", "String Matching", "哈希函数", "滚动哈希"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-valid-strings-to-form-target-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3291. 形成目标字符串需要的最少字符串数 I

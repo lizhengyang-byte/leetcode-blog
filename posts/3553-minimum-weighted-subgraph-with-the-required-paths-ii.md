@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "树", "深度优先搜索", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-weighted-subgraph-with-the-required-paths-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3553. 包含要求路径的最小带权子图 II

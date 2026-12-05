@@ -7,7 +7,7 @@ category: "图论"
 tags: ["贪心", "图", "数组", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-distance-after-road-addition-queries-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3244. 新增道路查询后的最短距离 II

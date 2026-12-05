@@ -7,7 +7,7 @@ category: "数学"
 tags: ["几何", "数组", "数学", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/surface-area-of-3d-shapes/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 892. 三维形体的表面积

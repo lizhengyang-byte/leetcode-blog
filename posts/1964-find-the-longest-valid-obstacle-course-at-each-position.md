@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树状数组", "数组", "二分查找", "最长上升子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-longest-valid-obstacle-course-at-each-position/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1964. 找出到每个位置为止最长的有效障碍赛跑路线

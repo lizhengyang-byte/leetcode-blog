@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/domino-and-tromino-tiling/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 790. 多米诺和托米诺平铺

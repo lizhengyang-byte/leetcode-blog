@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["位运算", "数组", "数学", "回溯", "组合数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-all-subset-xor-totals/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1863. 找出所有子集的异或总和再求和

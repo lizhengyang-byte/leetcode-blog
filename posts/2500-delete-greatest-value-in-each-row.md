@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["数组", "矩阵", "排序", "模拟", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/delete-greatest-value-in-each-row/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2500. 删除每行中的最大值

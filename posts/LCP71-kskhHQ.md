@@ -7,7 +7,7 @@ category: "图论"
 tags: ["并查集", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kskhHQ/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 71. 集水器

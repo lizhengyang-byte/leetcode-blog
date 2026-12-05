@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/insufficient-nodes-in-root-to-leaf-paths/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1080. 根到叶路径上的不足节点

@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图", "拓扑排序", "数组", "有向无环图", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/build-a-matrix-with-conditions/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2392. 给定条件下构造矩阵

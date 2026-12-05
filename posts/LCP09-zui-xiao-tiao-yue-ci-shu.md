@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["广度优先搜索", "线段树", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/zui-xiao-tiao-yue-ci-shu/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 09. 最小跳跃次数

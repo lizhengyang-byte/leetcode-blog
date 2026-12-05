@@ -7,7 +7,7 @@ category: "数学"
 tags: ["几何", "数组", "数学", "数论", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-lines-to-represent-a-line-chart/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2280. 表示一个折线图的最少线段数

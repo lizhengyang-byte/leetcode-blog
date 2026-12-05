@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/water-bottles/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1518. 换水问题

@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/hexadecimal-and-hexatrigesimal-conversion/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3602. 十六进制和三十六进制转化

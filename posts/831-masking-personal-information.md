@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/masking-personal-information/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 831. 隐藏个人信息

@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-root-of-a-colored-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4085. 找到颜色树的根

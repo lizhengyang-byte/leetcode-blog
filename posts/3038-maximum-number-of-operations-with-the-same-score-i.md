@@ -7,7 +7,7 @@ category: "矩阵与网格"
 tags: ["数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-operations-with-the-same-score-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3038. 相同分数的最大操作数目 I

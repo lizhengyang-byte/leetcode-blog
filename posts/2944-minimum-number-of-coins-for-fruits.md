@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["队列", "数组", "动态规划", "Monotonic Queue", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-coins-for-fruits/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2944. 购买水果需要的最少金币数

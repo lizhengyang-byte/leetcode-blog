@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "哈希表", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/partition-labels/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 763. 划分字母区间

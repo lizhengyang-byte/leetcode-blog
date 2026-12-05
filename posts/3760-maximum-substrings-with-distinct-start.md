@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-substrings-with-distinct-start/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3760. 不同首字母的子字符串数目

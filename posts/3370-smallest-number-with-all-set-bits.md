@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-number-with-all-set-bits/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3370. 仅含置位位的最小整数

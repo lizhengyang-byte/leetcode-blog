@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["栈", "贪心", "字符串", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-k-digits/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 402. 移掉 K 位数字

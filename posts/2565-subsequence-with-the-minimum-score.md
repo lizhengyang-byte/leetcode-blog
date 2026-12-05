@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["双指针", "字符串", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/subsequence-with-the-minimum-score/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2565. 最少得分子序列

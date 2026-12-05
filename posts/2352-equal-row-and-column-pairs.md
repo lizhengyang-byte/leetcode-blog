@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "矩阵", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/equal-row-and-column-pairs/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2352. 相等行列对

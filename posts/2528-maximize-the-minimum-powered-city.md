@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["贪心", "队列", "数组", "二分查找", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-the-minimum-powered-city/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2528. 最大化城市的最小电量

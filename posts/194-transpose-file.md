@@ -7,7 +7,7 @@ category: "Shell"
 tags: ["Shell"]
 language: "Bash"
 source: "https://leetcode.cn/problems/transpose-file/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 194. 转置文件

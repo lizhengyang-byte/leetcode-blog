@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-reach-target-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3810. 变成目标数组的最少操作次数

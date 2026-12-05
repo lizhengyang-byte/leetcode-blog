@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["设计", "字典树", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/QC3q1f/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 062. 实现 Trie (前缀树)

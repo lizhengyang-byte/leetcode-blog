@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["字符串", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-substring-of-all-vowels-in-order/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1839. 所有元音按顺序排布的最长子字符串

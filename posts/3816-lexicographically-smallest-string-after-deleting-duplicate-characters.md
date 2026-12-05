@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["栈", "贪心", "哈希表", "字符串", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-smallest-string-after-deleting-duplicate-characters/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3816. 删除重复字符后的字典序最小字符串

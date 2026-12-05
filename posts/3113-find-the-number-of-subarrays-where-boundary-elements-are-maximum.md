@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["栈", "数组", "二分查找", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-number-of-subarrays-where-boundary-elements-are-maximum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3113. 边界元素是最大值的子数组数目

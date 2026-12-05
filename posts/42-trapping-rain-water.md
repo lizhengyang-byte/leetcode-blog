@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["栈", "数组", "双指针", "动态规划", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/trapping-rain-water/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 42. 接雨水

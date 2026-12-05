@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "图", "动态规划", "位掩码", "有向无环图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/parallel-courses-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1494. 并行课程 II

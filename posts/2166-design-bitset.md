@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["设计", "数组", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-bitset/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2166. 设计位集

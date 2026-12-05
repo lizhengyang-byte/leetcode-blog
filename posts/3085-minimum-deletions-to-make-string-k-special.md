@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "哈希表", "字符串", "计数", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-deletions-to-make-string-k-special/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3085. 成为 K 特殊字符串需要删除的最少字符数

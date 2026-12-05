@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-minimum-possible-sum-of-a-beautiful-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2834. 找出美丽数组的最小和

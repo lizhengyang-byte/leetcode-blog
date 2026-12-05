@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/apply-operations-to-make-string-empty/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3039. 进行操作使字符串为空

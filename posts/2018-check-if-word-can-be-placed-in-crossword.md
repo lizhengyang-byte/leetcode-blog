@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "枚举", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-word-can-be-placed-in-crossword/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2018. 判断单词是否能放入填字游戏内

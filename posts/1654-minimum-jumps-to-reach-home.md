@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["广度优先搜索", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-jumps-to-reach-home/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1654. 到家的最少跳跃次数

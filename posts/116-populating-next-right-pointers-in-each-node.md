@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索", "链表", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/populating-next-right-pointers-in-each-node/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 116. 填充每个节点的下一个右侧节点指针

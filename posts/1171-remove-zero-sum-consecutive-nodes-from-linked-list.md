@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["哈希表", "链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-zero-sum-consecutive-nodes-from-linked-list/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1171. 从链表中删去总和值为零的连续节点

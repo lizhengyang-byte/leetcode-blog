@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "递归", "链表", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/LGjMqU/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 026. 重排链表

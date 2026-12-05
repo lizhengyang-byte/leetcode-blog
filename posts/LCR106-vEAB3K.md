@@ -7,7 +7,7 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "并查集", "图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/vEAB3K/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 106. 判断二分图

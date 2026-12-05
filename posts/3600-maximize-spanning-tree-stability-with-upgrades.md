@@ -7,7 +7,7 @@ category: "图论"
 tags: ["贪心", "并查集", "图", "二分查找", "最小生成树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-spanning-tree-stability-with-upgrades/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3600. 升级后最大生成树稳定性

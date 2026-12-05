@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-books-with-polarized-opinions/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3642. 查找有两极分化观点的书籍

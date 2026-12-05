@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "广度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-completeness-of-a-binary-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 958. 二叉树的完全性检验

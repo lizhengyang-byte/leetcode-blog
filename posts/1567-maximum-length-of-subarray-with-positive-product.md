@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-length-of-subarray-with-positive-product/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1567. 乘积为正数的最长子数组长度

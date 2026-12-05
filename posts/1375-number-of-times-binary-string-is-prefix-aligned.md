@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-times-binary-string-is-prefix-aligned/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1375. 二进制字符串前缀一致的次数

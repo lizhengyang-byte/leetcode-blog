@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "链表", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/linked-list-in-binary-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1367. 二叉树中的链表

@@ -7,7 +7,7 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "图", "数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-amount-after-two-days-of-conversions/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3387. 两天自由外汇交易后的最大货币数

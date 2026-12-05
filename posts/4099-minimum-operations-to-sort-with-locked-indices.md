@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["贪心", "树状数组", "线段树", "数组", "分治", "排序", "归并排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-sort-with-locked-indices/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4099. 将锁定数组排序的最少操作次数

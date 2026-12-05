@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "数组", "二叉树", "树形 DP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-nodes-with-the-highest-score/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2049. 统计最高分的节点数目

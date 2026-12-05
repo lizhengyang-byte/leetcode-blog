@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/palindrome-rearrangement-queries/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2983. 回文串重新排列查询

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划", "前缀和", "Li Chao Tree"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-divide-array-into-subarrays/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3500. 将数组分割为子数组的最小代价

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-distance-to-type-a-word-using-two-fingers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1320. 二指输入的的最小距离

@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["字符串", "动态规划", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-flips-to-make-the-binary-string-alternating/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1888. 使二进制字符串字符交替的最少反转次数

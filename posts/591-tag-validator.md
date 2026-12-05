@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["栈", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/tag-validator/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 591. 标签验证器

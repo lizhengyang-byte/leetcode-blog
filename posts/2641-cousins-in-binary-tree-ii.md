@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["树", "深度优先搜索", "广度优先搜索", "哈希表", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/cousins-in-binary-tree-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2641. 二叉树的堂兄弟节点 II

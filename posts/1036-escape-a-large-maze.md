@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["深度优先搜索", "广度优先搜索", "数组", "哈希表", "双向搜索"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/escape-a-large-maze/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1036. 逃离大迷宫

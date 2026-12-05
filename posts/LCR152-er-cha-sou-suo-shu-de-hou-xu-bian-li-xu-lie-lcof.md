@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["栈", "树", "Binary Search Tree", "递归", "数组", "二叉树", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/er-cha-sou-suo-shu-de-hou-xu-bian-li-xu-lie-lcof/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 152. 验证二叉搜索树的后序遍历序列

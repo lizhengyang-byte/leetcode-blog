@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/positions-of-large-groups/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 830. 较大分组的位置

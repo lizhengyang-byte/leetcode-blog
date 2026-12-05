@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/total-hamming-distance/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 477. 汉明距离总和

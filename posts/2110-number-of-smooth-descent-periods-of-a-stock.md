@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "数学", "双指针", "动态规划", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-smooth-descent-periods-of-a-stock/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2110. 股票平滑下跌阶段的数目

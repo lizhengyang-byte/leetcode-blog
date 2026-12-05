@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-mountain-array-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4118. 构造山脉数组的最少操作次数 I

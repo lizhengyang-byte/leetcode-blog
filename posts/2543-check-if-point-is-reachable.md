@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学", "最大公约数", "数论", "欧几里得算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-point-is-reachable/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2543. 判断一个点是否可以到达

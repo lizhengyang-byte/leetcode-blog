@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "二分查找", "动态规划", "排序", "最长上升子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/russian-doll-envelopes/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 354. 俄罗斯套娃信封问题

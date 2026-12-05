@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "二叉树", "树形 DP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-univalue-path/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 687. 最长同值路径

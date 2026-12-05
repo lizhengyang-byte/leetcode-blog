@@ -7,7 +7,7 @@ category: "图论"
 tags: ["深度优先搜索", "图", "数组", "欧拉路径", "欧拉回路", "半欧拉图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/valid-arrangement-of-pairs/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2097. 合法重新排列数对

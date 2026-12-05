@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "哈希表", "双指针", "二分查找", "动态规划", "计数", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-total-damage-with-spell-casting/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3186. 施咒的最大总伤害

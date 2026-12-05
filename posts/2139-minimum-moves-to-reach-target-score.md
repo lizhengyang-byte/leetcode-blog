@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-moves-to-reach-target-score/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2139. 得到目标值的最少行动次数

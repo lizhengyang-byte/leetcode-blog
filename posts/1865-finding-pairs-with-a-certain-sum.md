@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["设计", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/finding-pairs-with-a-certain-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1865. 找出和为指定值的下标对

@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找", "前缀和", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-student-that-will-replace-the-chalk/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1894. 找到需要补充粉笔的学生编号

@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "位运算", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/cinema-seat-allocation/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1386. 安排电影院座位

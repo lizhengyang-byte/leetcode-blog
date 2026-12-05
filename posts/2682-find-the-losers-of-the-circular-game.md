@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-losers-of-the-circular-game/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2682. 找出转圈游戏输家

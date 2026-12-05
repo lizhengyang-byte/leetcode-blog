@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["贪心", "哈希表", "字符串", "计数", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reorganize-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 767. 重构字符串

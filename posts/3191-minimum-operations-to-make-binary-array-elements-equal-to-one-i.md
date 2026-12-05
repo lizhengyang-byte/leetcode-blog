@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["位运算", "队列", "数组", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-binary-array-elements-equal-to-one-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3191. 使二进制数组全部等于 1 的最少操作次数 I

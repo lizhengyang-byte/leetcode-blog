@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["设计", "队列", "数据流"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-recent-calls/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 933. 最近的请求次数

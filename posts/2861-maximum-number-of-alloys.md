@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-alloys/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2861. 最大合金数

@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-if-array-can-be-sorted/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3011. 判断一个数组是否可以变为有序

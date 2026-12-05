@@ -7,7 +7,7 @@ category: "数学"
 tags: ["递归", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/power-of-three/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 326. 3 的幂

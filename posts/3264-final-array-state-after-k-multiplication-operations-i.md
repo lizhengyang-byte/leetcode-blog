@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["数组", "数学", "模拟", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/final-array-state-after-k-multiplication-operations-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3264. K 次乘运算后的最终数组 I

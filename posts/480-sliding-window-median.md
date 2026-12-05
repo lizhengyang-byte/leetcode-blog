@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "树堆", "滑动窗口", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sliding-window-median/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 480. 滑动窗口中位数

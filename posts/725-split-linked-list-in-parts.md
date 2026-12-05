@@ -7,7 +7,7 @@ category: "链表与指针"
 tags: ["链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/split-linked-list-in-parts/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 725. 分隔链表

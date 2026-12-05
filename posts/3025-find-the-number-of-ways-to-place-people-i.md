@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["几何", "数组", "数学", "枚举", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-number-of-ways-to-place-people-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3025. 人员站位的方案数 I

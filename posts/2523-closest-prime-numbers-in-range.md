@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学", "数论", "素性测试", "筛法", "素数筛法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/closest-prime-numbers-in-range/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2523. 范围内最接近的两个质数

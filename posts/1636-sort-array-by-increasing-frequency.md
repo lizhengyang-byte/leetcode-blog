@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sort-array-by-increasing-frequency/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1636. 按照频率将数组升序排序

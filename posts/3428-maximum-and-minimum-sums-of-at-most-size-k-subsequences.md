@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "数学", "动态规划", "组合数学", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-and-minimum-sums-of-at-most-size-k-subsequences/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3428. 最多 K 个元素的子序列的最值之和

@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/make-string-a-subsequence-using-cyclic-increments/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2825. 循环增长使字符串子序列等于另一个字符串

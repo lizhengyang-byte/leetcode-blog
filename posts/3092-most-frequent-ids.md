@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "有序集合", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/most-frequent-ids/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3092. 最高频率的 ID

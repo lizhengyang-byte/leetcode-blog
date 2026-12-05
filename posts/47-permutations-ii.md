@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "回溯", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/permutations-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 47. 全排列 II

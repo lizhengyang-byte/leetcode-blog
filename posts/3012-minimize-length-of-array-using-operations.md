@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "数组", "数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-length-of-array-using-operations/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3012. 通过操作使数组长度最小

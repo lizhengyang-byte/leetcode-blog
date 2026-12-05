@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["数组", "哈希表", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-array-changes-to-make-differences-equal/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3224. 使差值相等的最少数组改动次数

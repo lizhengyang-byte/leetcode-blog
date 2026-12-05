@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-to-make-array-sum-at-most-x/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2809. 使数组和小于等于 x 的最少时间

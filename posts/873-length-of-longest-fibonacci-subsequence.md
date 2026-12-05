@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "哈希表", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/length-of-longest-fibonacci-subsequence/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 873. 最长的斐波那契子序列的长度

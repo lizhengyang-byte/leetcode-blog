@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["数组", "双指针", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sort-array-by-parity-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 922. 按奇偶排序数组 II

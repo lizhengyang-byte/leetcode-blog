@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/delete-duplicate-emails/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 196. 删除重复的电子邮箱

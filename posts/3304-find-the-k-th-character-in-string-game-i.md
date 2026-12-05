@@ -7,7 +7,7 @@ category: "数学"
 tags: ["位运算", "递归", "数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-k-th-character-in-string-game-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3304. 找出第 K 个字符 I

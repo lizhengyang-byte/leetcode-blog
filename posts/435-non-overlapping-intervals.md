@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["贪心", "数组", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/non-overlapping-intervals/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 435. 无重叠区间

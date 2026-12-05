@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/generate-a-string-with-characters-that-have-odd-counts/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1374. 生成每种字符都是奇数个的字符串

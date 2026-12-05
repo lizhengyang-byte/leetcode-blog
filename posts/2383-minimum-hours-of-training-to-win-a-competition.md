@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-hours-of-training-to-win-a-competition/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2383. 赢得比赛需要的最少训练时长

@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "数学", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-sum-of-four-digit-number-after-splitting-digits/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2160. 拆分数位后四位数字的最小和

@@ -7,7 +7,7 @@ category: "数学"
 tags: ["贪心", "Minimax", "数组", "数学", "计数", "博弈论", "Nim 游戏", "零和博弈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/stone-game-ix/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2029. 石子游戏 IX

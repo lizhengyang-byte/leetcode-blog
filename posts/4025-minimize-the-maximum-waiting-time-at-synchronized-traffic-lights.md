@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 4025. 交通灯的最大等待时间

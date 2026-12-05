@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学", "组合数学", "费马小定理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-arrays-with-k-matching-adjacent-elements/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3405. 统计恰好有 K 个相等相邻元素的数组数目

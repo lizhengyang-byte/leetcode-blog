@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "数学", "最大公约数", "数论", "最小公倍数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/replace-non-coprime-numbers-in-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2197. 替换数组中的非互质数

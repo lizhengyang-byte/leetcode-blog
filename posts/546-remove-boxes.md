@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["记忆化", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-boxes/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 546. 移除盒子

@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学"]
 language: "C++"
 source: "https://leetcode.cn/problems/palindrome-number/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 9. 回文数

@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/day-of-the-week/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1185. 一周中的第几天

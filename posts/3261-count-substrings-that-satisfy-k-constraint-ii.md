@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "字符串", "二分查找", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-substrings-that-satisfy-k-constraint-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3261. 统计满足 K 约束的子字符串数量 II

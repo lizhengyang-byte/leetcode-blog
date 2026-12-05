@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图", "拓扑排序", "数组", "哈希表", "字符串", "有向无环图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-all-possible-recipes-from-given-supplies/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2115. 从给定原材料中找到所有可以做出的菜

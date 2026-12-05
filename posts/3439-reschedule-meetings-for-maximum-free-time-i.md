@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["贪心", "数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reschedule-meetings-for-maximum-free-time-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3439. 重新安排会议得到最多空余时间 I

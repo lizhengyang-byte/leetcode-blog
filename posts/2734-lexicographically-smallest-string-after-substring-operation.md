@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-smallest-string-after-substring-operation/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2734. 执行子串操作后的字典序最小字符串

@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/replace-employee-id-with-the-unique-identifier/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1378. 使用唯一标识码替换员工ID

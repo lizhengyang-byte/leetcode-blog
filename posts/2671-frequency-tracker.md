@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["设计", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/frequency-tracker/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2671. 频率跟踪器

@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "数学", "字符串", "回溯", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-divisible-digit-product-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3348. 最小可整除数位乘积 II

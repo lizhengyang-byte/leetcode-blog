@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-points-after-enemy-battles/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3207. 与敌人战斗后的最大分数

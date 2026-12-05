@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["树", "深度优先搜索", "Binary Search Tree", "数组", "哈希表", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/merge-bsts-to-create-single-bst/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1932. 合并多棵二叉搜索树

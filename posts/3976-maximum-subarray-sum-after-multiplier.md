@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-subarray-sum-after-multiplier/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3976. 乘以系数后最大子数组和

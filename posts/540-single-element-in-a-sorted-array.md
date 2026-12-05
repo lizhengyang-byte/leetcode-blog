@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/single-element-in-a-sorted-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 540. 有序数组中的单一元素

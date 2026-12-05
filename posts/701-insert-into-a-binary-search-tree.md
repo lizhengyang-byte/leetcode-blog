@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "Binary Search Tree", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/insert-into-a-binary-search-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 701. 二叉搜索树中的插入操作

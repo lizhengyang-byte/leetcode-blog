@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["设计", "队列", "Monotonic Queue"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/dui-lie-de-zui-da-zhi-lcof/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCR 184. 设计自助结算系统

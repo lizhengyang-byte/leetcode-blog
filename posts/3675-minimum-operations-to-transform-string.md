@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-transform-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3675. 转换字符串的最小操作次数

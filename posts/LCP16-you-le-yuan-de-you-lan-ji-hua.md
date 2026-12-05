@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图", "几何", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/you-le-yuan-de-you-lan-ji-hua/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # LCP 16. 游乐园的游览计划

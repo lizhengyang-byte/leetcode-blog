@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["树", "设计", "Binary Search Tree", "二叉树", "数据流", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kth-largest-element-in-a-stream/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 703. 数据流中的第 K 大元素

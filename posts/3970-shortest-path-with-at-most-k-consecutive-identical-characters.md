@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图", "字符串", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-path-with-at-most-k-consecutive-identical-characters/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3970. 最多 K 个连续相同字符的最短路径

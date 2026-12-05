@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["树状数组", "线段树", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/subarrays-distinct-element-sum-of-squares-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2916. 子数组不同元素数目的平方和 II

@@ -7,7 +7,7 @@ category: "图论"
 tags: ["贪心", "数组", "矩阵", "网络流"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-valid-matrix-given-row-and-column-sums/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1605. 给定行和列的和求可行矩阵

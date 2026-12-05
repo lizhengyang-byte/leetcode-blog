@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学", "数论", "素性测试"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/prime-palindrome/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 866. 回文质数

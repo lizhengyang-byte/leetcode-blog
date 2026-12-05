@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-maximize-last-elements-in-arrays/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2934. 最大化数组末位元素的最少操作次数

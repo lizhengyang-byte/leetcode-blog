@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-operations-to-satisfy-conditions/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3122. 使矩阵满足条件的最少操作次数

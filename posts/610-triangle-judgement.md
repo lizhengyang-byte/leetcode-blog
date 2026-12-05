@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/triangle-judgement/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 610. 判断三角形

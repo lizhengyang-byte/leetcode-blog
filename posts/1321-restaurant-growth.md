@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/restaurant-growth/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1321. 餐馆营业额变化增长

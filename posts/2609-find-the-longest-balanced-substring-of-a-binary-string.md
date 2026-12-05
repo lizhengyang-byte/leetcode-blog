@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-longest-balanced-substring-of-a-binary-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2609. 最长平衡子字符串

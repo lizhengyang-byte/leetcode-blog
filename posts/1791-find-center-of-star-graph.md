@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-center-of-star-graph/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1791. 找出星型图的中心节点

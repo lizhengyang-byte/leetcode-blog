@@ -7,7 +7,7 @@ category: "图论"
 tags: ["图", "数组", "字符串", "最短路"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-convert-string-i/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2976. 转换字符串的最小成本 I

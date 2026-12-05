@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/removing-minimum-and-maximum-from-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2091. 从数组中移除最大值和最小值

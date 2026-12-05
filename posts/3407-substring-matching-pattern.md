@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["字符串", "String Matching"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/substring-matching-pattern/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3407. 子字符串匹配模式

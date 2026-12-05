@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "哈希表", "字符串", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/compare-strings-by-frequency-of-the-smallest-character/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1170. 比较字符串最小字母出现频次

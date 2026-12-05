@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["字符串", "分治", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-partition-a-binary-string/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3864. 划分二进制字符串的最小费用

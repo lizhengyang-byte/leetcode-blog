@@ -7,7 +7,7 @@ category: "图论"
 tags: ["贪心", "图", "数组", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-star-sum-of-a-graph/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2497. 图中最大星和

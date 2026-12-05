@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-alternating-subarray/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2765. 最长交替子数组

@@ -7,7 +7,7 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/customers-who-never-order/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 183. 从不订购的客户

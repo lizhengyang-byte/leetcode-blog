@@ -7,7 +7,7 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-key-of-the-numbers/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3270. 求出数字答案

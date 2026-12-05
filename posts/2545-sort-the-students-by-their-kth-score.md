@@ -7,7 +7,7 @@ category: "排序与选择"
 tags: ["数组", "矩阵", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sort-the-students-by-their-kth-score/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2545. 根据第 K 场考试的分数排序

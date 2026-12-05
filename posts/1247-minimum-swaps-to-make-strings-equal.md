@@ -7,7 +7,7 @@ category: "字符串"
 tags: ["贪心", "数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-swaps-to-make-strings-equal/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1247. 交换字符使得字符串相同

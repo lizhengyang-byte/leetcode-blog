@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["贪心", "数组", "数学", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-make-array-equalindromic/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2967. 使数组成为等数数组的最小代价

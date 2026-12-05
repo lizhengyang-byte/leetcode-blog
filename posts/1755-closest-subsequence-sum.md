@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["位运算", "数组", "双指针", "动态规划", "位掩码", "排序", "中途相遇"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/closest-subsequence-sum/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 1755. 最接近目标值的子序列和

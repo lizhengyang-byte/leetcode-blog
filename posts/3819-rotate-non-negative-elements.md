@@ -7,7 +7,7 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/rotate-non-negative-elements/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3819. 非负元素轮替

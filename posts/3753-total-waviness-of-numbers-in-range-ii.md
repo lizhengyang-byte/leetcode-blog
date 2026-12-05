@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/total-waviness-of-numbers-in-range-ii/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3753. 范围内总波动值 II

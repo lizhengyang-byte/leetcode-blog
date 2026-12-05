@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-subarrays-of-length-three-with-a-condition/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3392. 统计符合条件长度为 3 的子数组数目

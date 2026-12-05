@@ -7,7 +7,7 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-indices-with-opposite-parity/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3917. 统计下标的相反奇偶性得分

@@ -7,7 +7,7 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-size-subarray-in-infinite-array/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2875. 无限数组的最短子数组

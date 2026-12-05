@@ -7,7 +7,7 @@ category: "哈希表"
 tags: ["设计", "数组", "哈希表", "链表", "哈希函数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-hashset/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 705. 设计哈希集合

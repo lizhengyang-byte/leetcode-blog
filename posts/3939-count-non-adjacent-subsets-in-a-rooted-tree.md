@@ -7,7 +7,7 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-non-adjacent-subsets-in-a-rooted-tree/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 3939. 统计有根树中不相邻子集的数目

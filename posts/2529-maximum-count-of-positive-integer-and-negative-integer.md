@@ -7,7 +7,7 @@ category: "二分查找"
 tags: ["数组", "二分查找", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-count-of-positive-integer-and-negative-integer/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2529. 正整数和负整数的最大计数

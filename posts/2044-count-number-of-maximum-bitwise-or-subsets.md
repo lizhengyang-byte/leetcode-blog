@@ -7,7 +7,7 @@ category: "回溯与搜索"
 tags: ["位运算", "数组", "回溯", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-number-of-maximum-bitwise-or-subsets/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2044. 统计按位或能得到最大值的子集数目

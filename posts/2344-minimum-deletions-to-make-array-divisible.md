@@ -7,7 +7,7 @@ category: "堆与有序集合"
 tags: ["数组", "数学", "最大公约数", "数论", "排序", "堆", "欧几里得算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-deletions-to-make-array-divisible/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 2344. 使数组可以被整除的最少删除次数

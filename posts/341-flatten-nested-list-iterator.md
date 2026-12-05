@@ -7,7 +7,7 @@ category: "树与递归"
 tags: ["栈", "树", "深度优先搜索", "设计", "队列", "迭代器"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/flatten-nested-list-iterator/"
-generated: "2026-12-04"
+generated: "2026-12-05"
 ---
 
 # 341. 扁平化嵌套列表迭代器
