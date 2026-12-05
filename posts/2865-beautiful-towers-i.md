@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/beautiful-towers-i/"
-generated: "2026-12-05"
 ---
 
 # 2865. 美丽塔 I

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "动态规划", "排序", "最长上升子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-length-of-pair-chain/"
-generated: "2026-12-05"
 ---
 
 # 646. 最长数对链

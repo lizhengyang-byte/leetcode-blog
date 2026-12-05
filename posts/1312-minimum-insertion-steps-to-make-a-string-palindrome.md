@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-insertion-steps-to-make-a-string-palindrome/"
-generated: "2026-12-05"
 ---
 
 # 1312. 让字符串成为回文串的最少插入次数

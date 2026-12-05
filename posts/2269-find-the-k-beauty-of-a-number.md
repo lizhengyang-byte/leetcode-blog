@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数学", "字符串", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-k-beauty-of-a-number/"
-generated: "2026-12-05"
 ---
 
 # 2269. 找到一个数字的 K 美丽值

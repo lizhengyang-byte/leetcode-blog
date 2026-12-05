@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-number-of-distinct-colors-among-the-balls/"
-generated: "2026-12-05"
 ---
 
 # 3160. 所有球里面不同颜色的数目

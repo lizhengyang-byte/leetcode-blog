@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-players-with-zero-or-one-losses/"
-generated: "2026-12-05"
 ---
 
 # 2225. 找出输掉零场或一场比赛的玩家

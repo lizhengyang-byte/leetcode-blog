@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["设计", "数据流", "有序集合", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sequentially-ordinal-rank-tracker/"
-generated: "2026-12-05"
 ---
 
 # 2102. 序列顺序查询

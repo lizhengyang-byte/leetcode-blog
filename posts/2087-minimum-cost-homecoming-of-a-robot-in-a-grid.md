@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-homecoming-of-a-robot-in-a-grid/"
-generated: "2026-12-05"
 ---
 
 # 2087. 网格图中机器人回家的最小代价

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "递归", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/parsing-a-boolean-expression/"
-generated: "2026-12-05"
 ---
 
 # 1106. 解析布尔表达式

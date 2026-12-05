@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-number-after-digit-swaps-by-parity/"
-generated: "2026-12-05"
 ---
 
 # 2231. 按奇偶性交换后的最大数字

@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/build-an-array-with-stack-operations/"
-generated: "2026-12-05"
 ---
 
 # 1441. 用栈操作构建数组

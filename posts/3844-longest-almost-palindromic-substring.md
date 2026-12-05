@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["双指针", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-almost-palindromic-substring/"
-generated: "2026-12-05"
 ---
 
 # 3844. 最长的准回文子字符串

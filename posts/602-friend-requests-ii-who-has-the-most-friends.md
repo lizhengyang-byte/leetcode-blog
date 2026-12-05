@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/friend-requests-ii-who-has-the-most-friends/"
-generated: "2026-12-05"
 ---
 
 # 602. 好友申请 II ：谁有最多的好友

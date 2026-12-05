@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["深度优先搜索", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/battleships-in-a-board/"
-generated: "2026-12-05"
 ---
 
 # 419. 棋盘上的战舰

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["设计", "哈希表", "链表", "双向链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lfu-cache/"
-generated: "2026-12-05"
 ---
 
 # 460. LFU 缓存

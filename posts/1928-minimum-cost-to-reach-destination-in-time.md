@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["图", "数组", "动态规划", "Dijkstra 算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-reach-destination-in-time/"
-generated: "2026-12-05"
 ---
 
 # 1928. 规定时间内到达终点的最小花费

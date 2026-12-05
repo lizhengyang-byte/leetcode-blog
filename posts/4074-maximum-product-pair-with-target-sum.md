@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-product-pair-with-target-sum/"
-generated: "2026-12-05"
 ---
 
 # 4074. 和为目标值的最大乘积对

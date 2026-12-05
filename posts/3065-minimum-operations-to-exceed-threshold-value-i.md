@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-exceed-threshold-value-i/"
-generated: "2026-12-05"
 ---
 
 # 3065. 超过阈值的最少操作数 I

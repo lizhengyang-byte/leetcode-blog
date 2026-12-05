@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/valid-anagram/"
-generated: "2026-12-05"
 ---
 
 # 242. 有效的字母异位词

@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数组", "分治", "快速选择", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/wiggle-sort-ii/"
-generated: "2026-12-05"
 ---
 
 # 324. 摆动排序 II

@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/binary-tree-coloring-game/"
-generated: "2026-12-05"
 ---
 
 # 1145. 二叉树着色游戏

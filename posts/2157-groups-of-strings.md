@@ -7,7 +7,6 @@ category: "图论"
 tags: ["位运算", "并查集", "数组", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/groups-of-strings/"
-generated: "2026-12-05"
 ---
 
 # 2157. 字符串分组

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["Minimax", "数组", "数学", "动态规划", "博弈论", "零和博弈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/stone-game-vii/"
-generated: "2026-12-05"
 ---
 
 # 1690. 石子游戏 VII

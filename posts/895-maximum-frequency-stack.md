@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["栈", "设计", "哈希表", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-frequency-stack/"
-generated: "2026-12-05"
 ---
 
 # 895. 最大频率栈

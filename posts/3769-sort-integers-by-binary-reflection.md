@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sort-integers-by-binary-reflection/"
-generated: "2026-12-05"
 ---
 
 # 3769. 二进制反射排序

@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rank-scores/"
-generated: "2026-12-05"
 ---
 
 # 178. 分数排名

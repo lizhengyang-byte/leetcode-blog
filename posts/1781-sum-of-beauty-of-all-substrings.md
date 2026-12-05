@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-beauty-of-all-substrings/"
-generated: "2026-12-05"
 ---
 
 # 1781. 所有子字符串美丽值之和

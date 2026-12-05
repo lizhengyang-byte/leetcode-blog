@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "Binary Search Tree", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/delete-node-in-a-bst/"
-generated: "2026-12-05"
 ---
 
 # 450. 删除二叉搜索树中的节点

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "位运算"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-xor/"
-generated: "2026-12-05"
 ---
 
 # 2429. 最小异或

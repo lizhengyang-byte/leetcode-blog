@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/XltzEq/"
-generated: "2026-12-05"
 ---
 
 # LCR 018. 验证回文串

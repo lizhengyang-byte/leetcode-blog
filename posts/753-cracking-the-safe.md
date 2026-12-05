@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "图", "字符串", "欧拉路径", "欧拉回路", "欧拉图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/cracking-the-safe/"
-generated: "2026-12-05"
 ---
 
 # 753. 破解保险箱

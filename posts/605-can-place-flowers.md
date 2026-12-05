@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/can-place-flowers/"
-generated: "2026-12-05"
 ---
 
 # 605. 种花问题

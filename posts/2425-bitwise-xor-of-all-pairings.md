@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "脑筋急转弯", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/bitwise-xor-of-all-pairings/"
-generated: "2026-12-05"
 ---
 
 # 2425. 所有数对的异或和

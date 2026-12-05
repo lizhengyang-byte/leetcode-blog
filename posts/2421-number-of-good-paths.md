@@ -7,7 +7,6 @@ category: "图论"
 tags: ["树", "并查集", "图", "数组", "哈希表", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-good-paths/"
-generated: "2026-12-05"
 ---
 
 # 2421. 好路径的数目

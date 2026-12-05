@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-array-formation-through-concatenation/"
-generated: "2026-12-05"
 ---
 
 # 1640. 能否连接形成数组

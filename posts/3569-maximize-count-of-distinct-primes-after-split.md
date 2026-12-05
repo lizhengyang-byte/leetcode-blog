@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["线段树", "数组", "哈希表", "数学", "数论", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-count-of-distinct-primes-after-split/"
-generated: "2026-12-05"
 ---
 
 # 3569. 分割数组后不同质数的最大数目

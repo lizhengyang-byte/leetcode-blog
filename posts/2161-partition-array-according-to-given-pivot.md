@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "双指针", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/partition-array-according-to-given-pivot/"
-generated: "2026-12-05"
 ---
 
 # 2161. 根据给定数字划分数组

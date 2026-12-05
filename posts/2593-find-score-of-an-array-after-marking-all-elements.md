@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "排序", "模拟", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-score-of-an-array-after-marking-all-elements/"
-generated: "2026-12-05"
 ---
 
 # 2593. 标记所有元素后数组的分数

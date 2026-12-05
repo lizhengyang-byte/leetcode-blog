@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-frequency-staircase-subarrays-i/"
-generated: "2026-12-05"
 ---
 
 # 4094. 统计频次阶梯子数组的数目 I

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-moves-to-convert-string/"
-generated: "2026-12-05"
 ---
 
 # 2027. 转换字符串的最少操作次数

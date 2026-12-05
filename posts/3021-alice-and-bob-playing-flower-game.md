@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/alice-and-bob-playing-flower-game/"
-generated: "2026-12-05"
 ---
 
 # 3021. Alice 和 Bob 玩鲜花游戏

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-all-as-appears-before-all-bs/"
-generated: "2026-12-05"
 ---
 
 # 2124. 检查是否所有 A 都在 B 之前

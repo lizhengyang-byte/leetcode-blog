@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-total-number-of-colored-cells/"
-generated: "2026-12-05"
 ---
 
 # 2579. 统计染色格子数

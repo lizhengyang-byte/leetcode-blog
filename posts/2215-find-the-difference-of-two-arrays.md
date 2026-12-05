@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-difference-of-two-arrays/"
-generated: "2026-12-05"
 ---
 
 # 2215. 找出两数组的不同

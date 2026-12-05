@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["动态规划", "图的着色"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-to-paint-n-3-grid/"
-generated: "2026-12-05"
 ---
 
 # 1411. 给 N x 3 网格图涂色的方案数

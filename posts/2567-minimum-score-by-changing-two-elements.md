@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-score-by-changing-two-elements/"
-generated: "2026-12-05"
 ---
 
 # 2567. 修改两个元素的最小分数

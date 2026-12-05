@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-total-distance-traveled/"
-generated: "2026-12-05"
 ---
 
 # 2463. 最小移动总距离

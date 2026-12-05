@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/digit-frequency-score/"
-generated: "2026-12-05"
 ---
 
 # 3945. 计算数字频率得分

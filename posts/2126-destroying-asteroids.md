@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/destroying-asteroids/"
-generated: "2026-12-05"
 ---
 
 # 2126. 摧毁小行星

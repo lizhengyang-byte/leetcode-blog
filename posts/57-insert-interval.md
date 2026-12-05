@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/insert-interval/"
-generated: "2026-12-05"
 ---
 
 # 57. 插入区间

@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/nested-array-generator/"
-generated: "2026-12-05"
 ---
 
 # 2649. 嵌套数组生成器

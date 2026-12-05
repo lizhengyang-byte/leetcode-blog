@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数学", "分治", "组合数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-k-digit-numbers-in-a-range/"
-generated: "2026-12-05"
 ---
 
 # 3855. 给定范围内 K 位数字之和

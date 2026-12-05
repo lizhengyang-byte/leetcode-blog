@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "数组", "枚举", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-score-of-a-node-sequence/"
-generated: "2026-12-05"
 ---
 
 # 2242. 节点序列的最大得分

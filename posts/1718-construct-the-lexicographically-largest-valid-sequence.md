@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/construct-the-lexicographically-largest-valid-sequence/"
-generated: "2026-12-05"
 ---
 
 # 1718. 构建字典序最大的可行序列

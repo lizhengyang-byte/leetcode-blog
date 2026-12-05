@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串", "String Matching"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-smallest-generated-string/"
-generated: "2026-12-05"
 ---
 
 # 3474. 字典序最小的生成字符串

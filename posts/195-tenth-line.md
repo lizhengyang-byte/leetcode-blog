@@ -7,7 +7,6 @@ category: "Shell"
 tags: ["Shell"]
 language: "Bash"
 source: "https://leetcode.cn/problems/tenth-line/"
-generated: "2026-12-05"
 ---
 
 # 195. 第十行

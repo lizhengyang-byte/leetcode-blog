@@ -7,7 +7,6 @@ category: "链表与指针"
 tags: ["递归", "链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reverse-nodes-in-k-group/"
-generated: "2026-12-05"
 ---
 
 # 25. K 个一组翻转链表

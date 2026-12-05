@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "字符串", "动态规划", "组合数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/vowels-of-all-substrings/"
-generated: "2026-12-05"
 ---
 
 # 2063. 所有子字符串中的元音

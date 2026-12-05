@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-sum-after-at-most-k-digit-rearrangements/"
-generated: "2026-12-05"
 ---
 
 # 4093. 至多 K 次数字重排后的最大和

@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "哈希表", "数学", "二分查找", "排序", "随机化"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/random-pick-with-blacklist/"
-generated: "2026-12-05"
 ---
 
 # 710. 黑名单中的随机数

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-number-of-winning-players/"
-generated: "2026-12-05"
 ---
 
 # 3238. 求出胜利玩家的数目

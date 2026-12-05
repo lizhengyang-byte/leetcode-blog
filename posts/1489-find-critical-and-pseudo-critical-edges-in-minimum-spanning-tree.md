@@ -7,7 +7,6 @@ category: "图论"
 tags: ["并查集", "图", "Kruskal 算法", "最小生成树", "Prim 算法", "排序", "强连通分量", "Boruvka 算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/"
-generated: "2026-12-05"
 ---
 
 # 1489. 找到最小生成树里的关键边和伪关键边

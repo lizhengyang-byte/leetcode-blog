@@ -7,7 +7,6 @@ category: "图论"
 tags: ["并查集", "设计", "树状数组", "线段树", "哈希表", "二分查找", "有序集合", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-uploaded-prefix/"
-generated: "2026-12-05"
 ---
 
 # 2424. 最长上传前缀

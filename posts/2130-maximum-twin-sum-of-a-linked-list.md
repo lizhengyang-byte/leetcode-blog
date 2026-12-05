@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "链表", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-twin-sum-of-a-linked-list/"
-generated: "2026-12-05"
 ---
 
 # 2130. 链表最大孪生和

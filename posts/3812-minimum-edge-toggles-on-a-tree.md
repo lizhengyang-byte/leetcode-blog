@@ -7,7 +7,6 @@ category: "图论"
 tags: ["树", "深度优先搜索", "图", "拓扑排序", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-edge-toggles-on-a-tree/"
-generated: "2026-12-05"
 ---
 
 # 3812. 翻转树上最少边

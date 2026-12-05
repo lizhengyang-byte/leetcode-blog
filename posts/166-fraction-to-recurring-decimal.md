@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/fraction-to-recurring-decimal/"
-generated: "2026-12-05"
 ---
 
 # 166. 分数到小数

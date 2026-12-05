@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字典树", "数组", "哈希表", "字符串", "二分查找", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-matching-subsequences/"
-generated: "2026-12-05"
 ---
 
 # 792. 匹配子序列的单词数

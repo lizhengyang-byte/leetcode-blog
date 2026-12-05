@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-removals-to-achieve-target-xor/"
-generated: "2026-12-05"
 ---
 
 # 3877. 达到目标异或值的最少删除次数

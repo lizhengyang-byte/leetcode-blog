@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "计数", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-tested-devices-after-test-operations/"
-generated: "2026-12-05"
 ---
 
 # 2960. 统计已测试设备

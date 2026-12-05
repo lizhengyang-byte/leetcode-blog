@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-covered-buildings/"
-generated: "2026-12-05"
 ---
 
 # 3531. 统计被覆盖的建筑

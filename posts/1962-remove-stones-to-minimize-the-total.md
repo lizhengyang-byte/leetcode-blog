@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-stones-to-minimize-the-total/"
-generated: "2026-12-05"
 ---
 
 # 1962. 移除石子使总数最小

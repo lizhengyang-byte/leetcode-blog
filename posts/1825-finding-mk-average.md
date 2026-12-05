@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["设计", "队列", "数据流", "有序集合", "树堆", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/finding-mk-average/"
-generated: "2026-12-05"
 ---
 
 # 1825. 求出 MK 平均值

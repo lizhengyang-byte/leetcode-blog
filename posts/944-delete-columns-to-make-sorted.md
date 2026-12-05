@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "字符串", "最长上升子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/delete-columns-to-make-sorted/"
-generated: "2026-12-05"
 ---
 
 # 944. 删列造序

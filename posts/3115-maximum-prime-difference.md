@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "数论", "素性测试"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-prime-difference/"
-generated: "2026-12-05"
 ---
 
 # 3115. 质数的最大距离

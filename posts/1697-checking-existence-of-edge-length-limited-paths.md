@@ -7,7 +7,6 @@ category: "图论"
 tags: ["并查集", "图", "数组", "双指针", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/checking-existence-of-edge-length-limited-paths/"
-generated: "2026-12-05"
 ---
 
 # 1697. 检查边长度限制的路径是否存在

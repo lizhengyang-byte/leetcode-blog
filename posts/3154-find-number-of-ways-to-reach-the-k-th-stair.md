@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "记忆化", "数学", "动态规划", "组合数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-number-of-ways-to-reach-the-k-th-stair/"
-generated: "2026-12-05"
 ---
 
 # 3154. 到达第 K 级台阶的方案数

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/student-attendance-record-ii/"
-generated: "2026-12-05"
 ---
 
 # 552. 学生出勤记录 II

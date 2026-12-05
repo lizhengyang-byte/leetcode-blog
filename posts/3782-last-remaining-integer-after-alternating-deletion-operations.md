@@ -7,7 +7,6 @@ category: "数学"
 tags: ["递归", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/last-remaining-integer-after-alternating-deletion-operations/"
-generated: "2026-12-05"
 ---
 
 # 3782. 交替删除操作后最后剩下的整数

@@ -7,7 +7,6 @@ category: "图论"
 tags: ["树", "图", "数组", "哈希表", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-to-reconstruct-a-tree/"
-generated: "2026-12-05"
 ---
 
 # 1719. 重构一棵树的方案数

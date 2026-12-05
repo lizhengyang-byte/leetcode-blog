@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["栈", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-deletions-to-make-string-balanced/"
-generated: "2026-12-05"
 ---
 
 # 1653. 使字符串平衡的最少删除次数

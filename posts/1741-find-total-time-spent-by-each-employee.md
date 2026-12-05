@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/find-total-time-spent-by-each-employee/"
-generated: "2026-12-05"
 ---
 
 # 1741. 查找每个员工花费的总时间

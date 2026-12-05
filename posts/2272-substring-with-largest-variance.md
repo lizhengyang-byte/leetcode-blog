@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["哈希表", "字符串", "动态规划", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/substring-with-largest-variance/"
-generated: "2026-12-05"
 ---
 
 # 2272. 最大波动的子字符串

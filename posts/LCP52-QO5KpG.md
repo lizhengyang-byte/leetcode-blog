@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["树", "线段树", "Binary Search Tree", "数组", "二分查找", "二叉树", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/QO5KpG/"
-generated: "2026-12-05"
 ---
 
 # LCP 52. 二叉搜索树染色

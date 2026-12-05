@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-good-strings/"
-generated: "2026-12-05"
 ---
 
 # 4073. 统计好字符串数目

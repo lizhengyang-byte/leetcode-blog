@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "数学", "字符串", "二分查找", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/numbers-at-most-n-given-digit-set/"
-generated: "2026-12-05"
 ---
 
 # 902. 最大为 N 的数字组合

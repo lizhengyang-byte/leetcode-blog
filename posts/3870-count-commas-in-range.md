@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-commas-in-range/"
-generated: "2026-12-05"
 ---
 
 # 3870. 统计范围内的逗号

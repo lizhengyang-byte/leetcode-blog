@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串", "计数", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/two-letter-card-game/"
-generated: "2026-12-05"
 ---
 
 # 3664. 两个字母卡牌游戏

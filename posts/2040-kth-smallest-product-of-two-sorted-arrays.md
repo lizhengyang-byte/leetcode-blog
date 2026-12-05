@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kth-smallest-product-of-two-sorted-arrays/"
-generated: "2026-12-05"
 ---
 
 # 2040. 两个有序数组的第 K 小乘积

@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-symmetric-integers/"
-generated: "2026-12-05"
 ---
 
 # 2843. 统计对称整数的数目

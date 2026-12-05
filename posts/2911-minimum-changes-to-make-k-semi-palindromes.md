@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["双指针", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-changes-to-make-k-semi-palindromes/"
-generated: "2026-12-05"
 ---
 
 # 2911. 得到 K 个半回文串的最少修改次数

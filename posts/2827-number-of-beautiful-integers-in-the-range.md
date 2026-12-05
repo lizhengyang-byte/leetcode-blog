@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-beautiful-integers-in-the-range/"
-generated: "2026-12-05"
 ---
 
 # 2827. 范围中美丽整数的数目

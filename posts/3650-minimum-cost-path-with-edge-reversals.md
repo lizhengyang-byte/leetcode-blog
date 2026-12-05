@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-path-with-edge-reversals/"
-generated: "2026-12-05"
 ---
 
 # 3650. 边反转的最小路径总成本

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-a-rotated-palindrome-i/"
-generated: "2026-12-05"
 ---
 
 # 4021. 得到旋转回文字符串的最少操作次数 I

@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "Binary Search Tree", "二叉树", "最近公共祖先", "Binary Lifting"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-search-tree/"
-generated: "2026-12-05"
 ---
 
 # 235. 二叉搜索树的最近公共祖先

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "贪心", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-score-from-removing-substrings/"
-generated: "2026-12-05"
 ---
 
 # 1717. 删除子字符串的最大得分

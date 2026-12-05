@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-employees-who-met-the-target/"
-generated: "2026-12-05"
 ---
 
 # 2798. 满足目标工作时长的员工数目

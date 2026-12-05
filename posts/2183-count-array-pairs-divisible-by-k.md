@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "计数", "最大公约数", "数论", "欧几里得算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-array-pairs-divisible-by-k/"
-generated: "2026-12-05"
 ---
 
 # 2183. 统计可以被 K 整除的下标对数目

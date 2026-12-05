@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "数学", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-sub-arrays-with-odd-sum/"
-generated: "2026-12-05"
 ---
 
 # 1524. 和为奇数的子数组数目

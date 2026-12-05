@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树状数组", "线段树", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/queue-reconstruction-by-height/"
-generated: "2026-12-05"
 ---
 
 # 406. 根据身高重建队列

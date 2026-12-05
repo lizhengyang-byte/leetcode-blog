@@ -7,7 +7,6 @@ category: "链表与指针"
 tags: ["递归", "链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/swap-nodes-in-pairs/"
-generated: "2026-12-05"
 ---
 
 # 24. 两两交换链表中的节点

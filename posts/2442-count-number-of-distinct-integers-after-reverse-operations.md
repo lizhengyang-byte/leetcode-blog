@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-number-of-distinct-integers-after-reverse-operations/"
-generated: "2026-12-05"
 ---
 
 # 2442. 反转之后不同整数的数目

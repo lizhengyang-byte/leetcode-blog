@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "组合数学", "前缀和", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-n-th-value-after-k-seconds/"
-generated: "2026-12-05"
 ---
 
 # 3179. K 秒后第 N 个元素的值

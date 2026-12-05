@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "动态规划", "位掩码", "匈牙利算法", "二分图", "SSP 算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-xor-sum-of-two-arrays/"
-generated: "2026-12-05"
 ---
 
 # 1879. 两个数组最小的异或值之和

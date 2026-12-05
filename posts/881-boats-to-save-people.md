@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "双指针", "排序", "Tim 排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/boats-to-save-people/"
-generated: "2026-12-05"
 ---
 
 # 881. 救生艇

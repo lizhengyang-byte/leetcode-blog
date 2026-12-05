@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-inversions-in-a-prefix-tree/"
-generated: "2026-12-05"
 ---
 
 # 4077. 前缀树中的最小逆序对数目

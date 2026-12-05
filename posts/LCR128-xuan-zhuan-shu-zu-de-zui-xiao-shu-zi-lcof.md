@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/xuan-zhuan-shu-zu-de-zui-xiao-shu-zi-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 128. 库存管理 I

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["链表", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/convert-binary-number-in-a-linked-list-to-integer/"
-generated: "2026-12-05"
 ---
 
 # 1290. 二进制链表转整数

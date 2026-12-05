@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-to-repair-cars/"
-generated: "2026-12-05"
 ---
 
 # 2594. 修车的最少时间

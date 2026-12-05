@@ -7,7 +7,6 @@ category: "数学"
 tags: ["几何", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rectangle-area/"
-generated: "2026-12-05"
 ---
 
 # 223. 矩形面积

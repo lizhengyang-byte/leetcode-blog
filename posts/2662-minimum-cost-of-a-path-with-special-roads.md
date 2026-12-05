@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "数组", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-of-a-path-with-special-roads/"
-generated: "2026-12-05"
 ---
 
 # 2662. 前往目标的最小代价

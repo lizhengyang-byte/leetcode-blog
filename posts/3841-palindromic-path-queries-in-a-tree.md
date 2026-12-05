@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["位运算", "树", "深度优先搜索", "树状数组", "线段树", "数组", "字符串", "分治"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/palindromic-path-queries-in-a-tree/"
-generated: "2026-12-05"
 ---
 
 # 3841. 查询树上回文路径

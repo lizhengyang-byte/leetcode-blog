@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "递归", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/k-th-symbol-in-grammar/"
-generated: "2026-12-05"
 ---
 
 # 779. 第K个语法符号

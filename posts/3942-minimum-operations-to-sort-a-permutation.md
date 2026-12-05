@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-sort-a-permutation/"
-generated: "2026-12-05"
 ---
 
 # 3942. 排序排列的最少操作数

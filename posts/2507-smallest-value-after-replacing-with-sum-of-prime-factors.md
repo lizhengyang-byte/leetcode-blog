@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "数论", "素性测试", "筛法", "模拟", "素数筛法", "质因数分解"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-value-after-replacing-with-sum-of-prime-factors/"
-generated: "2026-12-05"
 ---
 
 # 2507. 使用质因数之和替换后可以取到的最小值

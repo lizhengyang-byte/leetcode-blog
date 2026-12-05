@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["设计", "队列", "数组", "链表", "数据流", "双向链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-front-middle-back-queue/"
-generated: "2026-12-05"
 ---
 
 # 1670. 设计前中后队列

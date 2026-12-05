@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/left-and-right-sum-differences/"
-generated: "2026-12-05"
 ---
 
 # 2574. 左右元素和的差值

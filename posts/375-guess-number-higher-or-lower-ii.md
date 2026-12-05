@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["Minimax", "数学", "动态规划", "博弈论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/guess-number-higher-or-lower-ii/"
-generated: "2026-12-05"
 ---
 
 # 375. 猜数字大小 II

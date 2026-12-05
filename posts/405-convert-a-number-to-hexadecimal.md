@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["位运算", "数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/convert-a-number-to-hexadecimal/"
-generated: "2026-12-05"
 ---
 
 # 405. 数字转换为十六进制数

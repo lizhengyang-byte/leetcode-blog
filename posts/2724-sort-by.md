@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/sort-by/"
-generated: "2026-12-05"
 ---
 
 # 2724. 排序方式

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/concatenation-of-consecutive-binary-numbers/"
-generated: "2026-12-05"
 ---
 
 # 1680. 连接连续二进制数字

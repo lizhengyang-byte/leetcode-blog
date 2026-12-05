@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "动态规划", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/U7WvvU/"
-generated: "2026-12-05"
 ---
 
 # LCP 64. 二叉树灯饰

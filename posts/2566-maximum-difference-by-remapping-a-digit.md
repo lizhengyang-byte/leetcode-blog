@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-difference-by-remapping-a-digit/"
-generated: "2026-12-05"
 ---
 
 # 2566. 替换一个数字后的最大差值

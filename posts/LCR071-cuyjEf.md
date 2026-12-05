@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "数学", "二分查找", "前缀和", "随机化"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/cuyjEf/"
-generated: "2026-12-05"
 ---
 
 # LCR 071. 按权重随机选择

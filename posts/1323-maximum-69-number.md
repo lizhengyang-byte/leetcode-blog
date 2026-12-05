@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-69-number/"
-generated: "2026-12-05"
 ---
 
 # 1323. 6 和 9 组成的最大数字

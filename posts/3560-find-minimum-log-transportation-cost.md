@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-minimum-log-transportation-cost/"
-generated: "2026-12-05"
 ---
 
 # 3560. 木材运输的最小成本

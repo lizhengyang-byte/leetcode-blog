@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["位运算", "哈希表", "字符串", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/unique-length-3-palindromic-subsequences/"
-generated: "2026-12-05"
 ---
 
 # 1930. 长度为 3 的不同回文子序列

@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/earliest-possible-day-of-full-bloom/"
-generated: "2026-12-05"
 ---
 
 # 2136. 全部开花的最早一天

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["位运算", "字典树", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-xor-of-two-numbers-in-an-array/"
-generated: "2026-12-05"
 ---
 
 # 421. 数组中两个数的最大异或值

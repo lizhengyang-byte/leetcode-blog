@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["记忆化", "数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/least-operators-to-express-number/"
-generated: "2026-12-05"
 ---
 
 # 964. 表示数字的最少运算符

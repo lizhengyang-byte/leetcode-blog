@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "枚举", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/valid-subarrays-with-matching-sum-digits-i/"
-generated: "2026-12-05"
 ---
 
 # 3969. 求和后首尾数字相同的有效子数组 I

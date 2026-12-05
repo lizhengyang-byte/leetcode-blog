@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sort-the-jumbled-numbers/"
-generated: "2026-12-05"
 ---
 
 # 2191. 将杂乱无章的数字排序

@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "最短路", "Dijkstra 算法", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reachable-nodes-in-subdivided-graph/"
-generated: "2026-12-05"
 ---
 
 # 882. 细分图中的可到达节点

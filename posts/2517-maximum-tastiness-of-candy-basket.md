@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数组", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-tastiness-of-candy-basket/"
-generated: "2026-12-05"
 ---
 
 # 2517. 礼盒的最大甜蜜度

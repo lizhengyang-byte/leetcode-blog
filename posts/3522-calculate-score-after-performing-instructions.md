@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/calculate-score-after-performing-instructions/"
-generated: "2026-12-05"
 ---
 
 # 3522. 执行指令后的得分

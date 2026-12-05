@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/drop-duplicate-rows/"
-generated: "2026-12-05"
 ---
 
 # 2882. 删去重复的行

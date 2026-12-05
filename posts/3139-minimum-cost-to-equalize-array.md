@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["贪心", "数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-equalize-array/"
-generated: "2026-12-05"
 ---
 
 # 3139. 使数组中所有元素相等的最小开销

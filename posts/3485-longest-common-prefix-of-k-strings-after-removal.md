@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["字典树", "数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-common-prefix-of-k-strings-after-removal/"
-generated: "2026-12-05"
 ---
 
 # 3485. 删除元素后 K 个字符串的最长公共前缀

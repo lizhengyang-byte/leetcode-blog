@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "字符串", "分治", "快速选择", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-kth-largest-integer-in-the-array/"
-generated: "2026-12-05"
 ---
 
 # 1985. 找出数组中的第 K 大整数

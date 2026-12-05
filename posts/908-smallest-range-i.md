@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-range-i/"
-generated: "2026-12-05"
 ---
 
 # 908. 最小差值 I

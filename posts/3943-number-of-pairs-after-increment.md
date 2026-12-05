@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "哈希表", "分治", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-pairs-after-increment/"
-generated: "2026-12-05"
 ---
 
 # 3943. 递增后的数对数量

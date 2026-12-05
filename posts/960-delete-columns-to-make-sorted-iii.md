@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/delete-columns-to-make-sorted-iii/"
-generated: "2026-12-05"
 ---
 
 # 960. 删列造序 III

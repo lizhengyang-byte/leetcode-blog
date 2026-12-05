@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "数组", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-to-visit-disappearing-nodes/"
-generated: "2026-12-05"
 ---
 
 # 3112. 访问消失节点的最少时间

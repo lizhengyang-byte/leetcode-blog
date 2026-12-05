@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "递归", "记忆化", "数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-one-bit-operations-to-make-integers-zero/"
-generated: "2026-12-05"
 ---
 
 # 1611. 使整数变为 0 的最少操作次数

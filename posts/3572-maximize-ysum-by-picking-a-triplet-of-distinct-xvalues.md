@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-ysum-by-picking-a-triplet-of-distinct-xvalues/"
-generated: "2026-12-05"
 ---
 
 # 3572. 选择不同 X 值三元组使 Y 值之和最大

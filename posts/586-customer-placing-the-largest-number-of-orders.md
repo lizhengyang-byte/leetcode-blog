@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/customer-placing-the-largest-number-of-orders/"
-generated: "2026-12-05"
 ---
 
 # 586. 订单最多的客户

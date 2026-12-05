@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-partitions-with-even-sum-difference/"
-generated: "2026-12-05"
 ---
 
 # 3432. 统计元素和差值为偶数的分区方案

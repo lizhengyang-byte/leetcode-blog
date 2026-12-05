@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-good-nodes/"
-generated: "2026-12-05"
 ---
 
 # 3249. 统计好节点的数目

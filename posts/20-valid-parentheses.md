@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "字符串", "括号序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/valid-parentheses/"
-generated: "2026-12-05"
 ---
 
 # 20. 有效的括号

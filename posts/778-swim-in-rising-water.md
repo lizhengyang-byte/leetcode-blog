@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "并查集", "Minimax", "数组", "二分查找", "矩阵", "Dijkstra 算法", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/swim-in-rising-water/"
-generated: "2026-12-05"
 ---
 
 # 778. 水位上升的泳池中游泳

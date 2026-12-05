@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-moves-to-capture-the-queen/"
-generated: "2026-12-05"
 ---
 
 # 3001. 捕获黑皇后需要的最少移动次数

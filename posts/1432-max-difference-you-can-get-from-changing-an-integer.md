@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/max-difference-you-can-get-from-changing-an-integer/"
-generated: "2026-12-05"
 ---
 
 # 1432. 改变一个整数能得到的最大差值

@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["树", "数组", "哈希表", "分治", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/construct-binary-tree-from-preorder-and-inorder-traversal/"
-generated: "2026-12-05"
 ---
 
 # 105. 从前序与中序遍历序列构造二叉树

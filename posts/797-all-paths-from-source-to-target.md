@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "图", "回溯", "有向无环图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/all-paths-from-source-to-target/"
-generated: "2026-12-05"
 ---
 
 # 797. 所有可能的路径

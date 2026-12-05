@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-a-string-can-break-another-string/"
-generated: "2026-12-05"
 ---
 
 # 1433. 检查一个字符串是否可以打破另一个字符串

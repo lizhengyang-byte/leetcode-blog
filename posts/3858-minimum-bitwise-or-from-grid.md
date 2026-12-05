@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-bitwise-or-from-grid/"
-generated: "2026-12-05"
 ---
 
 # 3858. 按位或的最小值

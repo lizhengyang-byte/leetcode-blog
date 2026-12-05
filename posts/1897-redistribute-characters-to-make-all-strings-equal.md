@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/redistribute-characters-to-make-all-strings-equal/"
-generated: "2026-12-05"
 ---
 
 # 1897. 重新分配字符使所有字符串都相等

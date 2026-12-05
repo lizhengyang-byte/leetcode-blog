@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/image-overlap/"
-generated: "2026-12-05"
 ---
 
 # 835. 图像重叠

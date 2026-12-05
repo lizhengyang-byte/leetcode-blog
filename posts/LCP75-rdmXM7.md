@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/rdmXM7/"
-generated: "2026-12-05"
 ---
 
 # LCP 75. 传送卷轴

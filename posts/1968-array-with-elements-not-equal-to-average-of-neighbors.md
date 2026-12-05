@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/array-with-elements-not-equal-to-average-of-neighbors/"
-generated: "2026-12-05"
 ---
 
 # 1968. 构造元素不等于两相邻元素平均值的数组

@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-nodes-with-even-valued-grandparent/"
-generated: "2026-12-05"
 ---
 
 # 1315. 祖父节点值为偶数的节点和

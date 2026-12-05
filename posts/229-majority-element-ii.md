@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数", "排序", "摩尔投票算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/majority-element-ii/"
-generated: "2026-12-05"
 ---
 
 # 229. 多数元素 II

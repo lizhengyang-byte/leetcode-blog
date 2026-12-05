@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/validate-stack-sequences/"
-generated: "2026-12-05"
 ---
 
 # 946. 验证栈序列

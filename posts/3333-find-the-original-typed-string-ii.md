@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-original-typed-string-ii/"
-generated: "2026-12-05"
 ---
 
 # 3333. 找到初始输入字符串 II

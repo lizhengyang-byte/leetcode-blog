@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "哈希表", "二分查找", "最长上升子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-a-subsequence/"
-generated: "2026-12-05"
 ---
 
 # 1713. 得到子序列的最少操作次数

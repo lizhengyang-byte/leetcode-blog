@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["双指针", "字符串", "Manacher 算法", "哈希函数", "滚动哈希", "Palindromic Tre"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-product-of-the-length-of-two-palindromic-substrings/"
-generated: "2026-12-05"
 ---
 
 # 1960. 两个回文子字符串长度的最大乘积

@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["字符串", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-vowels-in-a-substring-of-given-length/"
-generated: "2026-12-05"
 ---
 
 # 1456. 定长子串中元音的最大数目

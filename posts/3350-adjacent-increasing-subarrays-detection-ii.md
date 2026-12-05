@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/adjacent-increasing-subarrays-detection-ii/"
-generated: "2026-12-05"
 ---
 
 # 3350. 检测相邻递增子数组 II

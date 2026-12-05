@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "位运算", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/score-after-flipping-matrix/"
-generated: "2026-12-05"
 ---
 
 # 861. 翻转矩阵后的得分

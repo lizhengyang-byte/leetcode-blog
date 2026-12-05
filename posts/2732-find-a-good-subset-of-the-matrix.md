@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["位运算", "数组", "哈希表", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-a-good-subset-of-the-matrix/"
-generated: "2026-12-05"
 ---
 
 # 2732. 找到矩阵中的好子集

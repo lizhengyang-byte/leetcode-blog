@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "双指针", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-matching-of-players-with-trainers/"
-generated: "2026-12-05"
 ---
 
 # 2410. 运动员和训练师的最大匹配数

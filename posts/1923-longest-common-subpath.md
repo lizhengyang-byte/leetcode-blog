@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "后缀数组", "Suffix Tree", "哈希函数", "滚动哈希", "Suffix Automato"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-common-subpath/"
-generated: "2026-12-05"
 ---
 
 # 1923. 最长公共子路径

@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "字符串", "回溯", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-string-starting-from-leaf/"
-generated: "2026-12-05"
 ---
 
 # 988. 从叶结点开始的最小字符串

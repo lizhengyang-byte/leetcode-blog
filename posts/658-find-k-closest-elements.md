@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "双指针", "二分查找", "排序", "滑动窗口", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-k-closest-elements/"
-generated: "2026-12-05"
 ---
 
 # 658. 找到 K 个最接近的元素

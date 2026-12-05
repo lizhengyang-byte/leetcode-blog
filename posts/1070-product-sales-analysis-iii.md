@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/product-sales-analysis-iii/"
-generated: "2026-12-05"
 ---
 
 # 1070. 产品销售分析 III

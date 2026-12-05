@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "哈希表", "双指针", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-n-and-its-double-exist/"
-generated: "2026-12-05"
 ---
 
 # 1346. 检查整数及其两倍数是否存在

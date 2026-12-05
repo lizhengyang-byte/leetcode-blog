@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "数学", "数论", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/digit-operations-to-make-two-integers-equal/"
-generated: "2026-12-05"
 ---
 
 # 3377. 使两个整数相等的数位操作

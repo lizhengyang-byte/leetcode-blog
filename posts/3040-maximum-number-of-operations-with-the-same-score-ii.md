@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["记忆化", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-operations-with-the-same-score-ii/"
-generated: "2026-12-05"
 ---
 
 # 3040. 相同分数的最大操作数目 II

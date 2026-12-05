@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["位运算", "哈希表", "字符串", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-wonderful-substrings/"
-generated: "2026-12-05"
 ---
 
 # 1915. 最美子字符串的数目

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "最长公共子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/max-dot-product-of-two-subsequences/"
-generated: "2026-12-05"
 ---
 
 # 1458. 两个子序列的最大点积

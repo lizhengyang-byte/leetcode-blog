@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-make-red-nodes-connected/"
-generated: "2026-12-05"
 ---
 
 # 4108. 使红色节点连通的最小代价

@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-submatrices-with-top-left-element-and-sum-less-than-k/"
-generated: "2026-12-05"
 ---
 
 # 3070. 元素和小于等于 k 的子矩阵的数目

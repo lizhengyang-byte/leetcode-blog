@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "链表", "矩阵", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/spiral-matrix-iv/"
-generated: "2026-12-05"
 ---
 
 # 2326. 螺旋矩阵 IV

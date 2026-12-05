@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-all-ones-multiple/"
-generated: "2026-12-05"
 ---
 
 # 3790. 最小全 1 倍数

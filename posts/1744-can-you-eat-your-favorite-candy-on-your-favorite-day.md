@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/can-you-eat-your-favorite-candy-on-your-favorite-day/"
-generated: "2026-12-05"
 ---
 
 # 1744. 你能在你最喜欢的那天吃到你最喜欢的糖果吗？

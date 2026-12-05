@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-valid-k-distance-strings/"
-generated: "2026-12-05"
 ---
 
 # 4126. 统计有效的 K 距离字符串数目

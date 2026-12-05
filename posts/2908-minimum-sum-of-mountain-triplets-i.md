@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-sum-of-mountain-triplets-i/"
-generated: "2026-12-05"
 ---
 
 # 2908. 元素和最小的山形三元组 I

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-adjacent-almost-equal-characters/"
-generated: "2026-12-05"
 ---
 
 # 2957. 消除相邻近似相等字符

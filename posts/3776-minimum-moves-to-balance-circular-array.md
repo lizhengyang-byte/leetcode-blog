@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-moves-to-balance-circular-array/"
-generated: "2026-12-05"
 ---
 
 # 3776. 使循环数组余额非负的最少移动次数

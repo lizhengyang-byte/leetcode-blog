@@ -466,7 +466,6 @@ category: "{cat}"
 tags: [{', '.join(json.dumps(tag_zh(t), ensure_ascii=False) for t in tags)}]
 language: "{lang_name}"
 source: "https://leetcode.cn/problems/{p['slug']}/"
-generated: "{datetime.now().strftime('%Y-%m-%d')}"
 ---
 '''
     body = f'''

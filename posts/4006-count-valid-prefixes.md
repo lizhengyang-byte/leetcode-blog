@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-valid-prefixes/"
-generated: "2026-12-05"
 ---
 
 # 4006. 统计有效前缀数目

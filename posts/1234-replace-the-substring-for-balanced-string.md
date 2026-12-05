@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["字符串", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/replace-the-substring-for-balanced-string/"
-generated: "2026-12-05"
 ---
 
 # 1234. 替换子串得到平衡字符串

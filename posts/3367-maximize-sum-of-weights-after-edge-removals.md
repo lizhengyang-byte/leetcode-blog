@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-sum-of-weights-after-edge-removals/"
-generated: "2026-12-05"
 ---
 
 # 3367. 移除边之后的权重最大和

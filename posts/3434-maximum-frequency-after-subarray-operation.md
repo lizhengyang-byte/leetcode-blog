@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "哈希表", "动态规划", "枚举", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-frequency-after-subarray-operation/"
-generated: "2026-12-05"
 ---
 
 # 3434. 子数组操作后的最大频率

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/da-yin-cong-1dao-zui-da-de-nwei-shu-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 135. 报数

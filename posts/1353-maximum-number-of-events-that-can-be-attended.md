@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-events-that-can-be-attended/"
-generated: "2026-12-05"
 ---
 
 # 1353. 最多可以参加的会议数目

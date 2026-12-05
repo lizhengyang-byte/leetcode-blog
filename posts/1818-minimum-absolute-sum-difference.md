@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "有序集合", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-absolute-sum-difference/"
-generated: "2026-12-05"
 ---
 
 # 1818. 绝对差值和

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数组", "字符串", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-amount-of-time-to-collect-garbage/"
-generated: "2026-12-05"
 ---
 
 # 2391. 收集垃圾的最少总时间

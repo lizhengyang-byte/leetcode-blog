@@ -7,7 +7,6 @@ category: "图论"
 tags: ["贪心", "图", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-sum-of-edge-values-in-a-graph/"
-generated: "2026-12-05"
 ---
 
 # 3547. 图中边值的最大和

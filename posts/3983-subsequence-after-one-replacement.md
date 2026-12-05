@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/subsequence-after-one-replacement/"
-generated: "2026-12-05"
 ---
 
 # 3983. 一次替换后的子序列

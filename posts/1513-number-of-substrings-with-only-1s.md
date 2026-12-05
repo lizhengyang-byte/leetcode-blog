@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-substrings-with-only-1s/"
-generated: "2026-12-05"
 ---
 
 # 1513. 仅含 1 的子串数

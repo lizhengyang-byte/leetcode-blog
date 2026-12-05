@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "计数", "最大公约数", "数论", "欧几里得算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-different-subsequences-gcds/"
-generated: "2026-12-05"
 ---
 
 # 1819. 序列中不同最大公约数的数目

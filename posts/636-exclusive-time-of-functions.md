@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/exclusive-time-of-functions/"
-generated: "2026-12-05"
 ---
 
 # 636. 函数的独占时间

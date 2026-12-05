@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/basic-calculator-ii/"
-generated: "2026-12-05"
 ---
 
 # 227. 基本计算器 II

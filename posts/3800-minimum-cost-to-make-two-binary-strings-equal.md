@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-make-two-binary-strings-equal/"
-generated: "2026-12-05"
 ---
 
 # 3800. 使二进制字符串相等的最小成本

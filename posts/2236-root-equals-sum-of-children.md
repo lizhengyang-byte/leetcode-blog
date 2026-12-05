@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/root-equals-sum-of-children/"
-generated: "2026-12-05"
 ---
 
 # 2236. 判断根结点是否等于子结点之和

@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/create-a-new-column/"
-generated: "2026-12-05"
 ---
 
 # 2881. 创建新列

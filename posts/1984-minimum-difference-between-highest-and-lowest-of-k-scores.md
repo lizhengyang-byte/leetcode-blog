@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "排序", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-difference-between-highest-and-lowest-of-k-scores/"
-generated: "2026-12-05"
 ---
 
 # 1984. 学生分数的最小差值

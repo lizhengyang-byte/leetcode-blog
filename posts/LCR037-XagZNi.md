@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/XagZNi/"
-generated: "2026-12-05"
 ---
 
 # LCR 037. 行星碰撞

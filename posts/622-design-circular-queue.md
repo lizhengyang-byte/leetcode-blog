@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["设计", "队列", "数组", "链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-circular-queue/"
-generated: "2026-12-05"
 ---
 
 # 622. 设计循环队列

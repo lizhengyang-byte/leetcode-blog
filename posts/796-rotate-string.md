@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "String Matching"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rotate-string/"
-generated: "2026-12-05"
 ---
 
 # 796. 旋转字符串

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/permutation-difference-between-two-strings/"
-generated: "2026-12-05"
 ---
 
 # 3146. 两个字符串的排列差

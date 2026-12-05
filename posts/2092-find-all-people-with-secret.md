@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "并查集", "图", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-all-people-with-secret/"
-generated: "2026-12-05"
 ---
 
 # 2092. 找出知晓秘密的所有专家

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["字典树", "数组", "哈希表", "枚举", "哈希函数", "滚动哈希"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/k-divisible-elements-subarrays/"
-generated: "2026-12-05"
 ---
 
 # 2261. 含最多 K 个可整除元素的子数组

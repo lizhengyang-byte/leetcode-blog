@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-distinct-ways-to-form-target-from-two-strings/"
-generated: "2026-12-05"
 ---
 
 # 3981. 统计从两个字符串形成目标字符串的不同方案数

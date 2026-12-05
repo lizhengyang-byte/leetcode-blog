@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-subarray-length-with-distinct-sum-at-least-k/"
-generated: "2026-12-05"
 ---
 
 # 3795. 不同元素和至少为 K 的最短子数组长度

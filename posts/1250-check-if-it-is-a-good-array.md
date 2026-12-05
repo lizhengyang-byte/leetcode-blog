@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "最大公约数", "数论", "欧几里得算法", "扩展欧几里得算法", "裴蜀定理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-it-is-a-good-array/"
-generated: "2026-12-05"
 ---
 
 # 1250. 检查「好数组」

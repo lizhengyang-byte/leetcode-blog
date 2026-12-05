@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-operations-to-make-array-xor-equal-to-k/"
-generated: "2026-12-05"
 ---
 
 # 2997. 使数组异或和等于 K 的最少操作次数

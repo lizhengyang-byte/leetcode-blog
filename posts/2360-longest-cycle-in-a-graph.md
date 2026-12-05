@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "图", "拓扑排序", "Kosaraju 算法", "Tarjan 强连通分量算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-cycle-in-a-graph/"
-generated: "2026-12-05"
 ---
 
 # 2360. 图中的最长环

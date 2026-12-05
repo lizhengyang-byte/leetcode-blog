@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/distribute-money-to-maximum-children/"
-generated: "2026-12-05"
 ---
 
 # 2591. 将钱分给最多的儿童

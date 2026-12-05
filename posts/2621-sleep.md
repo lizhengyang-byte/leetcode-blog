@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/sleep/"
-generated: "2026-12-05"
 ---
 
 # 2621. 睡眠函数

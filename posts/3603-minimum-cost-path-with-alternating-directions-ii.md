@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-path-with-alternating-directions-ii/"
-generated: "2026-12-05"
 ---
 
 # 3603. 交替方向的最小路径代价 II

@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["队列", "数组", "有序集合", "滑动窗口", "Monotonic Queue", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/continuous-subarrays/"
-generated: "2026-12-05"
 ---
 
 # 2762. 不间断子数组

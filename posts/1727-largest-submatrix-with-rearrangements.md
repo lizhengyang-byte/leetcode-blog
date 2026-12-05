@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "矩阵", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-submatrix-with-rearrangements/"
-generated: "2026-12-05"
 ---
 
 # 1727. 重新排列后的最大子矩阵

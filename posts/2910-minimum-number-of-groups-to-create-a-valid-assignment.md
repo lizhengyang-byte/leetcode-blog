@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-groups-to-create-a-valid-assignment/"
-generated: "2026-12-05"
 ---
 
 # 2910. 合法分组的最少组数

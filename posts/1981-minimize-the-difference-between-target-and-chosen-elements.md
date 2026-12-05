@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-the-difference-between-target-and-chosen-elements/"
-generated: "2026-12-05"
 ---
 
 # 1981. 最小化目标值与所选元素的差

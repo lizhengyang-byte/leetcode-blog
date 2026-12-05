@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-string-length/"
-generated: "2026-12-05"
 ---
 
 # 2716. 最小化字符串长度

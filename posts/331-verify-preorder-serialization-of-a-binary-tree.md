@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["栈", "树", "字符串", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/verify-preorder-serialization-of-a-binary-tree/"
-generated: "2026-12-05"
 ---
 
 # 331. 验证二叉树的前序序列化

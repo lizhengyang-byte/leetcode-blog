@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "String Matching", "KMP 算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-occurrence-of-first-almost-equal-substring/"
-generated: "2026-12-05"
 ---
 
 # 3303. 第一个几乎相等子字符串的下标

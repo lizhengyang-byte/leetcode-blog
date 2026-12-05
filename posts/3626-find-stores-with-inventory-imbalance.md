@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-stores-with-inventory-imbalance/"
-generated: "2026-12-05"
 ---
 
 # 3626. 查找库存不平衡的店铺

@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "字符串", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/length-of-the-longest-valid-substring/"
-generated: "2026-12-05"
 ---
 
 # 2781. 最长合法子字符串的长度

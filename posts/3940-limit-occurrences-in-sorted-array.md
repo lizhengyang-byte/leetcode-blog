@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/limit-occurrences-in-sorted-array/"
-generated: "2026-12-05"
 ---
 
 # 3940. 限制有序数组中的元素出现次数

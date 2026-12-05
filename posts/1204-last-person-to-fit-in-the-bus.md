@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/last-person-to-fit-in-the-bus/"
-generated: "2026-12-05"
 ---
 
 # 1204. 最后一个能进入巴士的人

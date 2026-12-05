@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-two-chessboard-squares-have-the-same-color/"
-generated: "2026-12-05"
 ---
 
 # 3274. 检查棋盘方格颜色是否相同

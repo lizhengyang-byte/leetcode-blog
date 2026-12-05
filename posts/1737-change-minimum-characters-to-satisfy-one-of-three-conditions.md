@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/change-minimum-characters-to-satisfy-one-of-three-conditions/"
-generated: "2026-12-05"
 ---
 
 # 1737. 满足三条件之一需改变的最少字符数

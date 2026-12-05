@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树状数组", "数组", "模拟", "Sqrt Decomposition"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/queries-on-a-permutation-with-key/"
-generated: "2026-12-05"
 ---
 
 # 1409. 查询带键的排列

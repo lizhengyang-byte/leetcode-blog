@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/binary-prefix-divisible-by-5/"
-generated: "2026-12-05"
 ---
 
 # 1018. 可被 5 整除的二进制前缀

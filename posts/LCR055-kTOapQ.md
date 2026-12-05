@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["栈", "树", "设计", "Binary Search Tree", "二叉树", "迭代器"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kTOapQ/"
-generated: "2026-12-05"
 ---
 
 # LCR 055. 二叉搜索树迭代器

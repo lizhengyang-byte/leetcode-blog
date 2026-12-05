@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["位运算", "广度优先搜索", "数组", "数学", "位掩码", "博弈论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-moves-to-kill-all-pawns/"
-generated: "2026-12-05"
 ---
 
 # 3283. 吃掉所有兵需要的最多移动次数

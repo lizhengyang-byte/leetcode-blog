@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/all-divisions-with-the-highest-score-of-a-binary-array/"
-generated: "2026-12-05"
 ---
 
 # 2155. 分组得分最高的所有下标

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数组", "多边形", "前缀和", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-polygon-with-the-largest-perimeter/"
-generated: "2026-12-05"
 ---
 
 # 2971. 找到最大周长的多边形

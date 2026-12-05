@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/copy-list-with-random-pointer/"
-generated: "2026-12-05"
 ---
 
 # 138. 随机链表的复制

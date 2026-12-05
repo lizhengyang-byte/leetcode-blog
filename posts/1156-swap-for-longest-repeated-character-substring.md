@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["哈希表", "字符串", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/swap-for-longest-repeated-character-substring/"
-generated: "2026-12-05"
 ---
 
 # 1156. 单字符重复子串的最大长度

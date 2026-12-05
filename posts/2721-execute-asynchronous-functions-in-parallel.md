@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/execute-asynchronous-functions-in-parallel/"
-generated: "2026-12-05"
 ---
 
 # 2721. 并行执行异步函数

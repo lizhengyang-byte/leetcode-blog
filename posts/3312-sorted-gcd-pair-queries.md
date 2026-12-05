@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "哈希表", "数学", "二分查找", "组合数学", "计数", "最大公约数", "数论", "前缀和", "欧几里得算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sorted-gcd-pair-queries/"
-generated: "2026-12-05"
 ---
 
 # 3312. 查询排序后的最大公约数

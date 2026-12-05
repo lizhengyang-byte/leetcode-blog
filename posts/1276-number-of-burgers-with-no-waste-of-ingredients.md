@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-burgers-with-no-waste-of-ingredients/"
-generated: "2026-12-05"
 ---
 
 # 1276. 不浪费原料的汉堡制作方案

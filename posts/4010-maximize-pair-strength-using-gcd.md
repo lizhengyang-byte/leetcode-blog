@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "数学", "枚举", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-pair-strength-using-gcd/"
-generated: "2026-12-05"
 ---
 
 # 4010. 数对的最大强度

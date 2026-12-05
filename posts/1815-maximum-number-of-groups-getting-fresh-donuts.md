@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "记忆化", "数组", "动态规划", "位掩码"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-groups-getting-fresh-donuts/"
-generated: "2026-12-05"
 ---
 
 # 1815. 得到新鲜甜甜圈的最多组数

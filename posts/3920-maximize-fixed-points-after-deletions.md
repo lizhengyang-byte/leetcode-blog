@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-fixed-points-after-deletions/"
-generated: "2026-12-05"
 ---
 
 # 3920. 删除元素后最大固定点数目

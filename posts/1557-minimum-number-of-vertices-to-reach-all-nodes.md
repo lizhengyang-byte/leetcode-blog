@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "有向无环图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-vertices-to-reach-all-nodes/"
-generated: "2026-12-05"
 ---
 
 # 1557. 可以到达所有点的最少点数目

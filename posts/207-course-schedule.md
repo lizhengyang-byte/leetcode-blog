@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "图", "拓扑排序", "有向无环图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/course-schedule/"
-generated: "2026-12-05"
 ---
 
 # 207. 课程表

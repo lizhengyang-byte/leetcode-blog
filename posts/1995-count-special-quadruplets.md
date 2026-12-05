@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-special-quadruplets/"
-generated: "2026-12-05"
 ---
 
 # 1995. 统计特殊四元组

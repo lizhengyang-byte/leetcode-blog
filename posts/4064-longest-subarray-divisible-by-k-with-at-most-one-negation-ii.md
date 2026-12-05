@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "哈希表", "二分查找", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-subarray-divisible-by-k-with-at-most-one-negation-ii/"
-generated: "2026-12-05"
 ---
 
 # 4064. 至多一次取反能被 K 整除的最长子数组 II

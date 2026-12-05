@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数组", "二分查找", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/earliest-second-to-mark-indices-ii/"
-generated: "2026-12-05"
 ---
 
 # 3049. 标记所有下标的最早秒数 II

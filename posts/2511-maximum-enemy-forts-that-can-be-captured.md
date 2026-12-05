@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-enemy-forts-that-can-be-captured/"
-generated: "2026-12-05"
 ---
 
 # 2511. 最多可以摧毁的敌人城堡数目

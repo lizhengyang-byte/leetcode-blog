@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/eat-pizzas/"
-generated: "2026-12-05"
 ---
 
 # 3457. 吃披萨

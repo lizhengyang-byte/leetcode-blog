@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["树", "Binary Search Tree", "链表", "分治", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/convert-sorted-list-to-binary-search-tree/"
-generated: "2026-12-05"
 ---
 
 # 109. 有序链表转换二叉搜索树

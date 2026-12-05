@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-array-sum-divisible-by-k/"
-generated: "2026-12-05"
 ---
 
 # 3512. 使数组和能被 K 整除的最少操作次数

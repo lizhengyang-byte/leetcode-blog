@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/beautiful-arrangement-ii/"
-generated: "2026-12-05"
 ---
 
 # 667. 优美的排列 II

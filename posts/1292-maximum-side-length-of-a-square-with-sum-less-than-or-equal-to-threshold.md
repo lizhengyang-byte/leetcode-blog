@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "矩阵", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/"
-generated: "2026-12-05"
 ---
 
 # 1292. 元素和小于等于阈值的正方形的最大边长

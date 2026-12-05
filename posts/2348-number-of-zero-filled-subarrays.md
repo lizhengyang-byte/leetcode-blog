@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-zero-filled-subarrays/"
-generated: "2026-12-05"
 ---
 
 # 2348. 全 0 子数组的数目

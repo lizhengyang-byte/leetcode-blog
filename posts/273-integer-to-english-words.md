@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["递归", "数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/integer-to-english-words/"
-generated: "2026-12-05"
 ---
 
 # 273. 整数转换英文表示

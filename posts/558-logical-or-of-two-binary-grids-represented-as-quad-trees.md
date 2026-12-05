@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["树", "分治"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/logical-or-of-two-binary-grids-represented-as-quad-trees/"
-generated: "2026-12-05"
 ---
 
 # 558. 四叉树交集

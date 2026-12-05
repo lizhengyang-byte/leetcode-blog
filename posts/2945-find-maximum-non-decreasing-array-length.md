@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["栈", "队列", "数组", "二分查找", "动态规划", "前缀和", "Monotonic Queue", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-maximum-non-decreasing-array-length/"
-generated: "2026-12-05"
 ---
 
 # 2945. 找到最大非递减数组的长度

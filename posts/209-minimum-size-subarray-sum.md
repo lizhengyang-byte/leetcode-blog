@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-size-subarray-sum/"
-generated: "2026-12-05"
 ---
 
 # 209. 长度最小的子数组

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/angle-between-hands-of-a-clock/"
-generated: "2026-12-05"
 ---
 
 # 1344. 时钟指针的夹角

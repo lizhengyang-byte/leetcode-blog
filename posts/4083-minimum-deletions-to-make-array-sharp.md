@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-deletions-to-make-array-sharp/"
-generated: "2026-12-05"
 ---
 
 # 4083. 使相邻元素按位异或非零的最少删除次数

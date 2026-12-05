@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-substrings-starting-and-ending-with-given-character/"
-generated: "2026-12-05"
 ---
 
 # 3084. 统计以给定字符开头和结尾的子字符串总数

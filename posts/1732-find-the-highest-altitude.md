@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-highest-altitude/"
-generated: "2026-12-05"
 ---
 
 # 1732. 找到最高海拔

@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/permutations/"
-generated: "2026-12-05"
 ---
 
 # 46. 全排列

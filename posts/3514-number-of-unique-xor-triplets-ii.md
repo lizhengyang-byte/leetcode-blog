@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["位运算", "数组", "数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-unique-xor-triplets-ii/"
-generated: "2026-12-05"
 ---
 
 # 3514. 不同 XOR 三元组的数目 II

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/letter-combinations-of-a-phone-number/"
-generated: "2026-12-05"
 ---
 
 # 17. 电话号码的字母组合

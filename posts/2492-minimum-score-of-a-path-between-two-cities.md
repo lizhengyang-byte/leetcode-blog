@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "并查集", "图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-score-of-a-path-between-two-cities/"
-generated: "2026-12-05"
 ---
 
 # 2492. 两个城市间路径的最小分数

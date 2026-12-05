@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["设计", "数组", "哈希表", "二分查找", "可持久化数据结构"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/snapshot-array/"
-generated: "2026-12-05"
 ---
 
 # 1146. 快照数组

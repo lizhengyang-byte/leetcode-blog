@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "数学", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-divisible-subset/"
-generated: "2026-12-05"
 ---
 
 # 368. 最大整除子集

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/capitalize-the-title/"
-generated: "2026-12-05"
 ---
 
 # 2129. 将标题首字母大写

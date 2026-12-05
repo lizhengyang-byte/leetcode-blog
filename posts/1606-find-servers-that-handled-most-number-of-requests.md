@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["数组", "有序集合", "模拟", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-servers-that-handled-most-number-of-requests/"
-generated: "2026-12-05"
 ---
 
 # 1606. 找到处理最多请求的服务器

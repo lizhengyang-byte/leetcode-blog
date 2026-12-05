@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/subarray-product-less-than-k/"
-generated: "2026-12-05"
 ---
 
 # 713. 乘积小于 K 的子数组

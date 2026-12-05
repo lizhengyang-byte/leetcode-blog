@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-loyal-customers/"
-generated: "2026-12-05"
 ---
 
 # 3657. 寻找忠实客户

@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-element-after-decreasing-and-rearranging/"
-generated: "2026-12-05"
 ---
 
 # 1846. 减小和重新排列数组后的最大元素

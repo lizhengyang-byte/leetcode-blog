@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-array-given-subset-sums/"
-generated: "2026-12-05"
 ---
 
 # 1982. 从子集的和还原数组

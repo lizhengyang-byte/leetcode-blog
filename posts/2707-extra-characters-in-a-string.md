@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字典树", "数组", "哈希表", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/extra-characters-in-a-string/"
-generated: "2026-12-05"
 ---
 
 # 2707. 字符串中的额外字符

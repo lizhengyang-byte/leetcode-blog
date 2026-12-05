@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["递归", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-kth-bit-in-nth-binary-string/"
-generated: "2026-12-05"
 ---
 
 # 1545. 找出第 N 个二进制字符串中的第 K 位

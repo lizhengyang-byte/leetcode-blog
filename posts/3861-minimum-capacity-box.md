@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-capacity-box/"
-generated: "2026-12-05"
 ---
 
 # 3861. 容量最小的箱子

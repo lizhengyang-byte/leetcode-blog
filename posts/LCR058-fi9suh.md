@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["设计", "线段树", "二分查找", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/fi9suh/"
-generated: "2026-12-05"
 ---
 
 # LCR 058. 我的日程安排表 I

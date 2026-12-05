@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["线段树", "数组", "分治"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/peaks-in-array-ii/"
-generated: "2026-12-05"
 ---
 
 # 4017. 数组中的峰值 II

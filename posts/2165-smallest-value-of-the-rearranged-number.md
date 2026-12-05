@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-value-of-the-rearranged-number/"
-generated: "2026-12-05"
 ---
 
 # 2165. 重排数字的最小值

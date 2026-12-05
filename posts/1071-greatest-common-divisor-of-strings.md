@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串", "最大公约数", "欧几里得算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/greatest-common-divisor-of-strings/"
-generated: "2026-12-05"
 ---
 
 # 1071. 字符串的最大公因子

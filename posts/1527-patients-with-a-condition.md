@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/patients-with-a-condition/"
-generated: "2026-12-05"
 ---
 
 # 1527. 患某种疾病的患者

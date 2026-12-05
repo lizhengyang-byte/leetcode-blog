@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/furthest-point-from-origin/"
-generated: "2026-12-05"
 ---
 
 # 2833. 距离原点最远的点

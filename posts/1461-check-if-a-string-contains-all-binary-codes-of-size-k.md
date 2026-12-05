@@ -7,7 +7,6 @@ category: "图论"
 tags: ["位运算", "哈希表", "字符串", "有向无环图", "哈希函数", "滚动哈希"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-a-string-contains-all-binary-codes-of-size-k/"
-generated: "2026-12-05"
 ---
 
 # 1461. 检查一个字符串是否包含所有长度为 K 的二进制子串

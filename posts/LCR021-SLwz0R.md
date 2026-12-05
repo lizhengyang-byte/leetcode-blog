@@ -7,7 +7,6 @@ category: "链表与指针"
 tags: ["链表", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/SLwz0R/"
-generated: "2026-12-05"
 ---
 
 # LCR 021. 删除链表的倒数第 N 个结点

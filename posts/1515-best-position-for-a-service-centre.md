@@ -7,7 +7,6 @@ category: "数学"
 tags: ["几何", "数组", "数学", "随机化"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/best-position-for-a-service-centre/"
-generated: "2026-12-05"
 ---
 
 # 1515. 服务中心的最佳位置

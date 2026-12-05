@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/fix-names-in-a-table/"
-generated: "2026-12-05"
 ---
 
 # 1667. 修复表中的名字

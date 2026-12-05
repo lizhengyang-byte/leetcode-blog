@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-valid-clock-times/"
-generated: "2026-12-05"
 ---
 
 # 2437. 有效时间的数目

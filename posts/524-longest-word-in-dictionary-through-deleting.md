@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数组", "双指针", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-word-in-dictionary-through-deleting/"
-generated: "2026-12-05"
 ---
 
 # 524. 通过删除字母匹配到字典里最长单词

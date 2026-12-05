@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/patching-array/"
-generated: "2026-12-05"
 ---
 
 # 330. 按要求补齐数组

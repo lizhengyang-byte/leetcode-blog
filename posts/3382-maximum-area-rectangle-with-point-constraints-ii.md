@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树状数组", "线段树", "几何", "数组", "数学", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-area-rectangle-with-point-constraints-ii/"
-generated: "2026-12-05"
 ---
 
 # 3382. 用点构造面积最大的矩形 II

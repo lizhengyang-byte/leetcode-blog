@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数组", "二分查找", "前缀和", "排序", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-coins-from-k-consecutive-bags/"
-generated: "2026-12-05"
 ---
 
 # 3413. 收集连续 K 个袋子可以获得的最多硬币数量

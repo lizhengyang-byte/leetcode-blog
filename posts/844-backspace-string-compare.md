@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "双指针", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/backspace-string-compare/"
-generated: "2026-12-05"
 ---
 
 # 844. 比较含退格的字符串

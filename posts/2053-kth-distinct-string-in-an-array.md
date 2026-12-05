@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kth-distinct-string-in-an-array/"
-generated: "2026-12-05"
 ---
 
 # 2053. 数组中第 K 个独一无二的字符串

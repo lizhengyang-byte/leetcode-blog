@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-integer-with-given-digit-sum/"
-generated: "2026-12-05"
 ---
 
 # 4000. 给定数位和的最大整数

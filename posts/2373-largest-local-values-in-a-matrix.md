@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-local-values-in-a-matrix/"
-generated: "2026-12-05"
 ---
 
 # 2373. 矩阵中的局部最大值

@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["贪心", "数组", "枚举", "前缀和", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/removing-minimum-number-of-magic-beans/"
-generated: "2026-12-05"
 ---
 
 # 2171. 拿出最少数目的魔法豆

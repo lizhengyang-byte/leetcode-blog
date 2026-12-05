@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["哈希表", "数学", "字符串", "动态规划", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/total-characters-in-string-after-transformations-i/"
-generated: "2026-12-05"
 ---
 
 # 3335. 字符串转换后的长度 I

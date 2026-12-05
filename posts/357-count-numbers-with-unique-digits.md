@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "动态规划", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-numbers-with-unique-digits/"
-generated: "2026-12-05"
 ---
 
 # 357. 统计各位数字都不同的数字个数

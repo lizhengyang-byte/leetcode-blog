@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/visit-array-positions-to-maximize-score/"
-generated: "2026-12-05"
 ---
 
 # 2786. 访问数组中的位置使分数最大

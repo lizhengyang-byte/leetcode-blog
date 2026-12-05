@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["设计", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/walking-robot-simulation-ii/"
-generated: "2026-12-05"
 ---
 
 # 2069. 模拟行走机器人 II

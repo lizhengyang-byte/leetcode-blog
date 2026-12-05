@@ -7,7 +7,6 @@ category: "链表与指针"
 tags: ["链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-minimum-and-maximum-number-of-nodes-between-critical-points/"
-generated: "2026-12-05"
 ---
 
 # 2058. 找出临界点之间的最小和最大距离

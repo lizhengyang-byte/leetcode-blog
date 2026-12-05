@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数组", "数学", "二分查找", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-seconds-to-make-mountain-height-zero/"
-generated: "2026-12-05"
 ---
 
 # 3296. 移山所需的最少秒数

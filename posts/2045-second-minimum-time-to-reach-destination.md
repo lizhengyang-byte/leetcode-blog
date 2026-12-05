@@ -7,7 +7,6 @@ category: "图论"
 tags: ["广度优先搜索", "图", "k 短路", "最短路", "Dijkstra 算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/second-minimum-time-to-reach-destination/"
-generated: "2026-12-05"
 ---
 
 # 2045. 到达目的地的第二短时间

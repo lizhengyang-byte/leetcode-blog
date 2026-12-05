@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-users-with-valid-e-mails/"
-generated: "2026-12-05"
 ---
 
 # 1517. 查找拥有有效邮箱的用户

@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/design-cancellable-function/"
-generated: "2026-12-05"
 ---
 
 # 2650. 设计可取消函数

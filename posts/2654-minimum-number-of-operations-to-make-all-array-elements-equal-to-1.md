@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "最大公约数", "数论", "欧几里得算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1/"
-generated: "2026-12-05"
 ---
 
 # 2654. 使数组所有元素变成 1 的最少操作次数

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["栈", "递归", "哈希表", "数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/basic-calculator-iv/"
-generated: "2026-12-05"
 ---
 
 # 770. 基本计算器 IV

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "位运算", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-bitwise-and-after-increment-operations/"
-generated: "2026-12-05"
 ---
 
 # 3806. 增加操作后最大按位与的结果

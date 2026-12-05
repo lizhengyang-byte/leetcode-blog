@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "枚举", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-move-is-legal/"
-generated: "2026-12-05"
 ---
 
 # 1958. 检查操作是否合法

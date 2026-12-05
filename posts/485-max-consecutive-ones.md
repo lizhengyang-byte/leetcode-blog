@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/max-consecutive-ones/"
-generated: "2026-12-05"
 ---
 
 # 485. 最大连续 1 的个数

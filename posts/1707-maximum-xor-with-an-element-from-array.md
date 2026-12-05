@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["位运算", "字典树", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-xor-with-an-element-from-array/"
-generated: "2026-12-05"
 ---
 
 # 1707. 与数组中元素的最大异或值

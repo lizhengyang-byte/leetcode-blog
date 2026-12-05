@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reverse-vowels-of-a-string/"
-generated: "2026-12-05"
 ---
 
 # 345. 反转字符串中的元音字母

@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "哈希表", "分治", "计数", "排序", "摩尔投票算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/majority-element/"
-generated: "2026-12-05"
 ---
 
 # 169. 多数元素

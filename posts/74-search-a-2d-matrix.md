@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/search-a-2d-matrix/"
-generated: "2026-12-05"
 ---
 
 # 74. 搜索二维矩阵

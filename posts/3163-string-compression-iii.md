@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/string-compression-iii/"
-generated: "2026-12-05"
 ---
 
 # 3163. 压缩字符串 III

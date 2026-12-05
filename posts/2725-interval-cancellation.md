@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/interval-cancellation/"
-generated: "2026-12-05"
 ---
 
 # 2725. 间隔取消

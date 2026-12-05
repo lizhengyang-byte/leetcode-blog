@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-churn-risk-customers/"
-generated: "2026-12-05"
 ---
 
 # 3716. 寻找流失风险客户

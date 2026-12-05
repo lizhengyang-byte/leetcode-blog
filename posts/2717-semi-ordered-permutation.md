@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/semi-ordered-permutation/"
-generated: "2026-12-05"
 ---
 
 # 2717. 半有序排列

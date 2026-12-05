@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "枚举", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-value-sum-by-placing-three-rooks-i/"
-generated: "2026-12-05"
 ---
 
 # 3256. 放三个车的价值之和最大 I

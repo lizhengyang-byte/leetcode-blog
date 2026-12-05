@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树", "动态规划", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/er-cha-shu-ran-se-UGC/"
-generated: "2026-12-05"
 ---
 
 # LCP 34. 二叉树染色

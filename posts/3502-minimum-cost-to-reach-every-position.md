@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-reach-every-position/"
-generated: "2026-12-05"
 ---
 
 # 3502. 到达每个位置的最小费用

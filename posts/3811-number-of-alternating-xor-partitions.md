@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "哈希表", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-alternating-xor-partitions/"
-generated: "2026-12-05"
 ---
 
 # 3811. 交替按位异或分割的数目

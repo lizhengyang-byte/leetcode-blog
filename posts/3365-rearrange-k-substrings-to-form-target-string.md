@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rearrange-k-substrings-to-form-target-string/"
-generated: "2026-12-05"
 ---
 
 # 3365. 重排子字符串以形成目标字符串

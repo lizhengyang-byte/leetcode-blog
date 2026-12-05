@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-segments-in-a-string/"
-generated: "2026-12-05"
 ---
 
 # 434. 字符串中的单词数

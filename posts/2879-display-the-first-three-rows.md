@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/display-the-first-three-rows/"
-generated: "2026-12-05"
 ---
 
 # 2879. 显示前三行

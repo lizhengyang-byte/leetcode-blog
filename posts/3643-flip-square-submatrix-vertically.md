@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "双指针", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/flip-square-submatrix-vertically/"
-generated: "2026-12-05"
 ---
 
 # 3643. 垂直翻转子矩阵

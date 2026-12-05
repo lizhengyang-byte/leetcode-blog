@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "哈希表", "动态规划", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-split-an-array/"
-generated: "2026-12-05"
 ---
 
 # 2547. 拆分数组的最小代价

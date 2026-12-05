@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/cache-with-time-limit/"
-generated: "2026-12-05"
 ---
 
 # 2622. 有时间限制的缓存

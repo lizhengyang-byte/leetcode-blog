@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["位运算", "数组", "回溯", "枚举", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-rows-covered-by-columns/"
-generated: "2026-12-05"
 ---
 
 # 2397. 被列覆盖的最多行数

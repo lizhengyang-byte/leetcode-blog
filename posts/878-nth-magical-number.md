@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数学", "二分查找", "容斥原理", "最小公倍数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/nth-magical-number/"
-generated: "2026-12-05"
 ---
 
 # 878. 第 N 个神奇数字

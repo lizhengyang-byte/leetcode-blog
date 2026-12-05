@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数组", "数学", "数论", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/make-k-subarray-sums-equal/"
-generated: "2026-12-05"
 ---
 
 # 2607. 使子数组元素和相等

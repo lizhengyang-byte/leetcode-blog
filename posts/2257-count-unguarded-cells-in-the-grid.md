@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-unguarded-cells-in-the-grid/"
-generated: "2026-12-05"
 ---
 
 # 2257. 统计网格图中没有被保卫的格子数

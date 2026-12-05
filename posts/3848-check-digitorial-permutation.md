@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-digitorial-permutation/"
-generated: "2026-12-05"
 ---
 
 # 3848. 阶数数字排列

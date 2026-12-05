@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["贪心", "数组", "枚举", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-expression-of-three-elements/"
-generated: "2026-12-05"
 ---
 
 # 3745. 三元素表达式的最大值

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/ways-to-split-array-into-good-subarrays/"
-generated: "2026-12-05"
 ---
 
 # 2750. 将数组划分成若干好子数组的方式

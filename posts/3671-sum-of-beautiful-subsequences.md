@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树状数组", "数组", "数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-beautiful-subsequences/"
-generated: "2026-12-05"
 ---
 
 # 3671. 子序列美丽值求和

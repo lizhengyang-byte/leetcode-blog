@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["字符串", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-substrings-that-satisfy-k-constraint-i/"
-generated: "2026-12-05"
 ---
 
 # 3258. 统计满足 K 约束的子字符串数量 I

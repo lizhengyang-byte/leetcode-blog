@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-operations-to-make-arrays-similar/"
-generated: "2026-12-05"
 ---
 
 # 2449. 使数组相似的最少操作次数

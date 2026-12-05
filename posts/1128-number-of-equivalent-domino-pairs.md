@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-equivalent-domino-pairs/"
-generated: "2026-12-05"
 ---
 
 # 1128. 等价多米诺骨牌对的数量

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-total-value-of-covered-indices/"
-generated: "2026-12-05"
 ---
 
 # 3952. 下标覆盖处的最大总和

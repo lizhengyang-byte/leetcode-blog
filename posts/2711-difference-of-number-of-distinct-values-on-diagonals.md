@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/difference-of-number-of-distinct-values-on-diagonals/"
-generated: "2026-12-05"
 ---
 
 # 2711. 对角线上不同值的数量差

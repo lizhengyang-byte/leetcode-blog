@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["深度优先搜索", "广度优先搜索", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/pacific-atlantic-water-flow/"
-generated: "2026-12-05"
 ---
 
 # 417. 太平洋大西洋水流问题

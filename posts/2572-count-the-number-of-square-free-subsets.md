@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "数学", "动态规划", "位掩码", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-square-free-subsets/"
-generated: "2026-12-05"
 ---
 
 # 2572. 无平方子集计数

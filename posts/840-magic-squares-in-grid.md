@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/magic-squares-in-grid/"
-generated: "2026-12-05"
 ---
 
 # 840. 矩阵中的幻方

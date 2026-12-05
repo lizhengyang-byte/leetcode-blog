@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "位运算", "树", "数组", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-maximum-sum-of-node-values/"
-generated: "2026-12-05"
 ---
 
 # 3068. 最大节点价值之和

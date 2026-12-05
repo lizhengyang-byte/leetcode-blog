@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "双指针", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/diao-zheng-shu-zu-shun-xu-shi-qi-shu-wei-yu-ou-shu-qian-mian-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 139. 训练计划 I

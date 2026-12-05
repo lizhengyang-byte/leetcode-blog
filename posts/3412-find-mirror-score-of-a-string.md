@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["栈", "哈希表", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-mirror-score-of-a-string/"
-generated: "2026-12-05"
 ---
 
 # 3412. 计算字符串的镜像分数

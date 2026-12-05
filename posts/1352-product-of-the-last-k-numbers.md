@@ -7,7 +7,6 @@ category: "数学"
 tags: ["设计", "数组", "数学", "数据流", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/product-of-the-last-k-numbers/"
-generated: "2026-12-05"
 ---
 
 # 1352. 最后 K 个数的乘积

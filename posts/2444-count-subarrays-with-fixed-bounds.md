@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["队列", "数组", "滑动窗口", "Monotonic Queue"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-subarrays-with-fixed-bounds/"
-generated: "2026-12-05"
 ---
 
 # 2444. 统计定界子数组的数目

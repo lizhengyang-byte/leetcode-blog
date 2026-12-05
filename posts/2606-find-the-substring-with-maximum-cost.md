@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "哈希表", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-substring-with-maximum-cost/"
-generated: "2026-12-05"
 ---
 
 # 2606. 找到最大开销的子字符串

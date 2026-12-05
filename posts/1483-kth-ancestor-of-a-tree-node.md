@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "树", "深度优先搜索", "广度优先搜索", "设计", "二分查找", "动态规划", "Binary Lifting"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kth-ancestor-of-a-tree-node/"
-generated: "2026-12-05"
 ---
 
 # 1483. 树节点的第 K 个祖先

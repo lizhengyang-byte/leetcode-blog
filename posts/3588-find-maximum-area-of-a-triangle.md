@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "几何", "数组", "哈希表", "数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-maximum-area-of-a-triangle/"
-generated: "2026-12-05"
 ---
 
 # 3588. 找到最大三角形面积

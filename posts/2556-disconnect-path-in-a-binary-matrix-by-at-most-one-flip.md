@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["深度优先搜索", "广度优先搜索", "数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/disconnect-path-in-a-binary-matrix-by-at-most-one-flip/"
-generated: "2026-12-05"
 ---
 
 # 2556. 二进制矩阵中翻转最多一次使路径不连通

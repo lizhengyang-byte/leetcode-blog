@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["广度优先搜索", "数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/2bCMpM/"
-generated: "2026-12-05"
 ---
 
 # LCR 107. 01 矩阵

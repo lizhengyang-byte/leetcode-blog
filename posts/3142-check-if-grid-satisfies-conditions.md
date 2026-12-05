@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-grid-satisfies-conditions/"
-generated: "2026-12-05"
 ---
 
 # 3142. 判断矩阵是否满足条件

@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-money-required-before-transactions/"
-generated: "2026-12-05"
 ---
 
 # 2412. 完成所有交易的初始最少钱数

@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "数学", "数论", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-subarray-with-at-most-k-distinct-prime-factors/"
-generated: "2026-12-05"
 ---
 
 # 4032. 至多 K 个不同质因数集合的最长子数组

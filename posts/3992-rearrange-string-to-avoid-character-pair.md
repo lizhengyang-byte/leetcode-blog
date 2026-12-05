@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["双指针", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rearrange-string-to-avoid-character-pair/"
-generated: "2026-12-05"
 ---
 
 # 3992. 重新排列字符串以避免字符对

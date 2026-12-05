@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "哈希表", "字符串", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-good-ways-to-split-a-string/"
-generated: "2026-12-05"
 ---
 
 # 1525. 字符串的好分割数目

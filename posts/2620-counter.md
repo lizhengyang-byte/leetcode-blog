@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/counter/"
-generated: "2026-12-05"
 ---
 
 # 2620. 计数器

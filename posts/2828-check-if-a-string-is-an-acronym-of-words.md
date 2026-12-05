@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-a-string-is-an-acronym-of-words/"
-generated: "2026-12-05"
 ---
 
 # 2828. 判别首字母缩略词

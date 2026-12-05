@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "并查集", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-islands-with-total-value-divisible-by-k/"
-generated: "2026-12-05"
 ---
 
 # 3619. 总价值可以被 K 整除的岛屿数目

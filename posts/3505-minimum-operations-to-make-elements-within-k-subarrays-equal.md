@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "哈希表", "数学", "动态规划", "滑动窗口", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/"
-generated: "2026-12-05"
 ---
 
 # 3505. 使 K 个子数组内元素相等的最少操作数

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划", "最长公共子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/delete-operation-for-two-strings/"
-generated: "2026-12-05"
 ---
 
 # 583. 两个字符串的删除操作

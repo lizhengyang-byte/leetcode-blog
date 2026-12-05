@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["栈", "贪心", "数组", "哈希表", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-convert-all-elements-to-zero/"
-generated: "2026-12-05"
 ---
 
 # 3542. 将所有元素变为 0 的最少操作次数

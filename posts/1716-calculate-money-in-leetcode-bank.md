@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/calculate-money-in-leetcode-bank/"
-generated: "2026-12-05"
 ---
 
 # 1716. 计算力扣银行的钱

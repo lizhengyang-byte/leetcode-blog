@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["位运算", "数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/aseY1I/"
-generated: "2026-12-05"
 ---
 
 # LCR 005. 最大单词长度乘积

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "数学", "动态规划", "前缀和", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/power-of-heroes/"
-generated: "2026-12-05"
 ---
 
 # 2681. 英雄的力量

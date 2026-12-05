@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-bitwise-or-has-trailing-zeros/"
-generated: "2026-12-05"
 ---
 
 # 2980. 检查按位或是否存在尾随零

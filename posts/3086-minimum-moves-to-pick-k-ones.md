@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["贪心", "数组", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-moves-to-pick-k-ones/"
-generated: "2026-12-05"
 ---
 
 # 3086. 拾起 K 个 1 需要的最少行动次数

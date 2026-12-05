@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "图", "数组", "字符串", "排序", "欧拉路径", "欧拉回路", "堆", "半欧拉图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reconstruct-itinerary/"
-generated: "2026-12-05"
 ---
 
 # 332. 重新安排行程

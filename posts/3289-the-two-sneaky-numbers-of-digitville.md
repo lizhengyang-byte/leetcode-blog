@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/the-two-sneaky-numbers-of-digitville/"
-generated: "2026-12-05"
 ---
 
 # 3289. 数字小镇中的捣蛋鬼

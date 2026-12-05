@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-even-multiple/"
-generated: "2026-12-05"
 ---
 
 # 2413. 最小偶倍数

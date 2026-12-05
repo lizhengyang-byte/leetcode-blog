@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["设计", "哈希表", "字符串", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/time-based-key-value-store/"
-generated: "2026-12-05"
 ---
 
 # 981. 基于时间的键值存储

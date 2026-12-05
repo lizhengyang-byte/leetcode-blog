@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/day-of-the-year/"
-generated: "2026-12-05"
 ---
 
 # 1154. 一年中的第几天

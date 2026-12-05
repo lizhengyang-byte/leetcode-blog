@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-all-occurrences-of-a-substring/"
-generated: "2026-12-05"
 ---
 
 # 1910. 删除一个字符串中所有出现的给定子字符串

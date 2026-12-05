@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "双指针", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-arithmetic-triplets/"
-generated: "2026-12-05"
 ---
 
 # 2367. 等差三元组的数目

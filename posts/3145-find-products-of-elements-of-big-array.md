@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["位运算", "数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-products-of-elements-of-big-array/"
-generated: "2026-12-05"
 ---
 
 # 3145. 大数组元素的乘积

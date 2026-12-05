@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-jumps-to-reach-the-last-index/"
-generated: "2026-12-05"
 ---
 
 # 2770. 达到末尾下标所需的最大跳跃次数

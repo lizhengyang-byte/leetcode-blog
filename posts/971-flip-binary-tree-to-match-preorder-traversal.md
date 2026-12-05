@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/flip-binary-tree-to-match-preorder-traversal/"
-generated: "2026-12-05"
 ---
 
 # 971. 翻转二叉树以匹配先序遍历

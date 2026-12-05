@@ -7,7 +7,6 @@ category: "图论"
 tags: ["并查集", "数组", "有序集合", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-segment-sum-after-removals/"
-generated: "2026-12-05"
 ---
 
 # 2382. 删除操作后的最大子段和

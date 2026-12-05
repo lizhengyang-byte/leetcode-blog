@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/xepqZ5/"
-generated: "2026-12-05"
 ---
 
 # LCP 74. 最强祝福力场

@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-to-assign-edge-weights-i/"
-generated: "2026-12-05"
 ---
 
 # 3558. 给边赋权值的方案数 I

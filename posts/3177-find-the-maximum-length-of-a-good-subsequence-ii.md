@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "哈希表", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-maximum-length-of-a-good-subsequence-ii/"
-generated: "2026-12-05"
 ---
 
 # 3177. 求出最长好子序列 II

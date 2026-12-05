@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/next-greater-element-iii/"
-generated: "2026-12-05"
 ---
 
 # 556. 下一个更大元素 III

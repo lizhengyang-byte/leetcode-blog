@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["广度优先搜索", "数组", "二分查找", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/escape-the-spreading-fire/"
-generated: "2026-12-05"
 ---
 
 # 2258. 逃离火灾

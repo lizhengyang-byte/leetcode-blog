@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["队列", "数组", "动态规划", "Monotonic Queue", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/jump-game-vi/"
-generated: "2026-12-05"
 ---
 
 # 1696. 跳跃游戏 VI

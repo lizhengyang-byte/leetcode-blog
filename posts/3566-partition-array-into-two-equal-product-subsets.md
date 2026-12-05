@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["位运算", "递归", "数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/partition-array-into-two-equal-product-subsets/"
-generated: "2026-12-05"
 ---
 
 # 3566. 等积子集的划分方案

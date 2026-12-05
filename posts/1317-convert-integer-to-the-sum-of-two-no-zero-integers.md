@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/convert-integer-to-the-sum-of-two-no-zero-integers/"
-generated: "2026-12-05"
 ---
 
 # 1317. 将整数转换为两个无零整数的和

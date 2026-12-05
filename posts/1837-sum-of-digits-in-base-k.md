@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-digits-in-base-k/"
-generated: "2026-12-05"
 ---
 
 # 1837. K 进制表示下的各位数字总和

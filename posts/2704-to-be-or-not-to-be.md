@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/to-be-or-not-to-be/"
-generated: "2026-12-05"
 ---
 
 # 2704. 相等还是不相等

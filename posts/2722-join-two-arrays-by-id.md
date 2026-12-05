@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/join-two-arrays-by-id/"
-generated: "2026-12-05"
 ---
 
 # 2722. 根据 ID 合并两个数组

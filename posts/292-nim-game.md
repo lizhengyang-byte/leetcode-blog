@@ -7,7 +7,6 @@ category: "数学"
 tags: ["脑筋急转弯", "Minimax", "数学", "博弈论", "Nim 游戏", "无偏博弈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/nim-game/"
-generated: "2026-12-05"
 ---
 
 # 292. Nim 游戏

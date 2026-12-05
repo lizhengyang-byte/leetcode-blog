@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["位运算", "数组", "哈希表", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-beautiful-subarrays/"
-generated: "2026-12-05"
 ---
 
 # 2588. 统计美丽子数组数目

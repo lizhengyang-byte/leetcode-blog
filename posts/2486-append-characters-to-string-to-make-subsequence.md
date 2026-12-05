@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/append-characters-to-string-to-make-subsequence/"
-generated: "2026-12-05"
 ---
 
 # 2486. 追加字符以获得子序列

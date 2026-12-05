@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "广度优先搜索", "哈希表", "树形 DP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-to-collect-all-apples-in-a-tree/"
-generated: "2026-12-05"
 ---
 
 # 1443. 收集树上所有苹果的最少时间

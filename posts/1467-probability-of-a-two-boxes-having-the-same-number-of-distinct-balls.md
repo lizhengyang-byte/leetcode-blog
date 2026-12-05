@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "数学", "动态规划", "回溯", "组合数学", "概率统计"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/probability-of-a-two-boxes-having-the-same-number-of-distinct-balls/"
-generated: "2026-12-05"
 ---
 
 # 1467. 两个盒子中球的颜色数相同的概率

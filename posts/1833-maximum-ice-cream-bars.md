@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "Counting Sort", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-ice-cream-bars/"
-generated: "2026-12-05"
 ---
 
 # 1833. 雪糕的最大数量

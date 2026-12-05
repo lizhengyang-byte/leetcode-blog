@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "哈希表", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k/"
-generated: "2026-12-05"
 ---
 
 # 3509. 最大化交错和为 K 的子序列乘积

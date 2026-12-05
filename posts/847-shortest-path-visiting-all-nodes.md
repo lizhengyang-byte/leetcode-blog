@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "广度优先搜索", "图", "动态规划", "位掩码"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-path-visiting-all-nodes/"
-generated: "2026-12-05"
 ---
 
 # 847. 访问所有节点的最短路径

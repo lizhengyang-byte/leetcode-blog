@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/separate-black-and-white-balls/"
-generated: "2026-12-05"
 ---
 
 # 2938. 区分黑球与白球

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["位运算", "数组", "哈希表", "字符串", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/can-make-palindrome-from-substring/"
-generated: "2026-12-05"
 ---
 
 # 1177. 构建回文串检测

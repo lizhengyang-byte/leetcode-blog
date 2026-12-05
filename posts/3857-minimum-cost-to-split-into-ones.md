@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-split-into-ones/"
-generated: "2026-12-05"
 ---
 
 # 3857. 拆分到 1 的最小总代价

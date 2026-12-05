@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rearrange-characters-to-make-target-string/"
-generated: "2026-12-05"
 ---
 
 # 2287. 重排字符形成目标字符串

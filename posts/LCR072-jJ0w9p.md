@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数学", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/jJ0w9p/"
-generated: "2026-12-05"
 ---
 
 # LCR 072. x 的平方根

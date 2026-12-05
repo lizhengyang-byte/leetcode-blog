@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "二叉树", "树形 DP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-good-leaf-nodes-pairs/"
-generated: "2026-12-05"
 ---
 
 # 1530. 好叶子节点对的数量

@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/employees-earning-more-than-their-managers/"
-generated: "2026-12-05"
 ---
 
 # 181. 超过经理收入的员工

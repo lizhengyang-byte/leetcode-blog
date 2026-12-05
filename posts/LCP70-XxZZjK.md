@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/XxZZjK/"
-generated: "2026-12-05"
 ---
 
 # LCP 70. 沙地治理

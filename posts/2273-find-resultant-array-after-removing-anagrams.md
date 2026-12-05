@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-resultant-array-after-removing-anagrams/"
-generated: "2026-12-05"
 ---
 
 # 2273. 移除字母异位词后的结果数组

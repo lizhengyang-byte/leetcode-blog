@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数组", "数学", "二分查找", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/prime-subtraction-operation/"
-generated: "2026-12-05"
 ---
 
 # 2601. 质数减法运算

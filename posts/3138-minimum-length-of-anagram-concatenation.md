@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-length-of-anagram-concatenation/"
-generated: "2026-12-05"
 ---
 
 # 3138. 同位字符串连接的最小长度

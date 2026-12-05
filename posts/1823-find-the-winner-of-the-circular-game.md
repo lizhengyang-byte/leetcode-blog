@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["递归", "队列", "数组", "数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-winner-of-the-circular-game/"
-generated: "2026-12-05"
 ---
 
 # 1823. 找出游戏的获胜者

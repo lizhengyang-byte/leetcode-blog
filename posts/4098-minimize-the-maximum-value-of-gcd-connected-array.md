@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-the-maximum-value-of-gcd-connected-array/"
-generated: "2026-12-05"
 ---
 
 # 4098. 最小化 GCD 连通数组的最大值

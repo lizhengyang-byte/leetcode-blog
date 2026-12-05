@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-common-elements-between-two-arrays/"
-generated: "2026-12-05"
 ---
 
 # 2956. 找到两个数组中的公共元素

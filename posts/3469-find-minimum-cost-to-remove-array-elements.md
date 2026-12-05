@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-minimum-cost-to-remove-array-elements/"
-generated: "2026-12-05"
 ---
 
 # 3469. 移除所有数组元素的最小代价

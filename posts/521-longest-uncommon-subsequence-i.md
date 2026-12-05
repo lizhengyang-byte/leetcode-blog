@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-uncommon-subsequence-i/"
-generated: "2026-12-05"
 ---
 
 # 521. 最长特殊序列 Ⅰ

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/word-subsets/"
-generated: "2026-12-05"
 ---
 
 # 916. 单词子集

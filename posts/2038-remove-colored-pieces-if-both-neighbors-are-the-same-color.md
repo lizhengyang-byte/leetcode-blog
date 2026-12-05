@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "数学", "字符串", "博弈论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-colored-pieces-if-both-neighbors-are-the-same-color/"
-generated: "2026-12-05"
 ---
 
 # 2038. 如果相邻两个颜色均相同则删除当前颜色

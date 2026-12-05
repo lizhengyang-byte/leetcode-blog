@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-array-modulo-alternating-i/"
-generated: "2026-12-05"
 ---
 
 # 3937. 使数组变为模交替数组的最少操作次数 I

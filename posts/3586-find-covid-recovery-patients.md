@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-covid-recovery-patients/"
-generated: "2026-12-05"
 ---
 
 # 3586. 寻找 COVID 康复患者

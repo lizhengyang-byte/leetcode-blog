@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/"
-generated: "2026-12-05"
 ---
 
 # 3738. 替换至多一个元素后最长非递减子数组

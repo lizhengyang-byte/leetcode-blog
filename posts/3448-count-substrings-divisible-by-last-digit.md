@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-substrings-divisible-by-last-digit/"
-generated: "2026-12-05"
 ---
 
 # 3448. 统计可以被最后一个数位整除的子字符串数目

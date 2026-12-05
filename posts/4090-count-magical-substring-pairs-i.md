@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-magical-substring-pairs-i/"
-generated: "2026-12-05"
 ---
 
 # 4090. 统计神奇子字符串对 I

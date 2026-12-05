@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "数学", "字符串", "组合数学", "计数", "费马小定理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-anagrams/"
-generated: "2026-12-05"
 ---
 
 # 2514. 统计同位异构字符串数目

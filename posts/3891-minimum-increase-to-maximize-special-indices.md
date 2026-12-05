@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-increase-to-maximize-special-indices/"
-generated: "2026-12-05"
 ---
 
 # 3891. 最大化特殊下标数目的最少增加次数

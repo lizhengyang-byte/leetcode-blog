@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "树状数组", "数组", "哈希表", "有序集合", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-subarray-sum-after-at-most-k-swaps/"
-generated: "2026-12-05"
 ---
 
 # 3962. 至多 K 次交换后最大子数组和

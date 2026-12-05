@@ -7,7 +7,6 @@ category: "设计"
 tags: ["多线程"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/fizz-buzz-multithreaded/"
-generated: "2026-12-05"
 ---
 
 # 1195. 多线程 Fizz Buzz

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/pairs-of-songs-with-total-durations-divisible-by-60/"
-generated: "2026-12-05"
 ---
 
 # 1010. 总持续时间可被 60 整除的歌曲

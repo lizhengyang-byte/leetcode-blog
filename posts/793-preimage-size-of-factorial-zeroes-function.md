@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数学", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/preimage-size-of-factorial-zeroes-function/"
-generated: "2026-12-05"
 ---
 
 # 793. 阶乘函数后 K 个零

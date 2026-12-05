@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["双指针", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/is-subsequence/"
-generated: "2026-12-05"
 ---
 
 # 392. 判断子序列

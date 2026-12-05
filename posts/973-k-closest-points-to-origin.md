@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["几何", "数组", "数学", "分治", "快速选择", "排序", "堆", "K-D Tree"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/k-closest-points-to-origin/"
-generated: "2026-12-05"
 ---
 
 # 973. 最接近原点的 K 个点

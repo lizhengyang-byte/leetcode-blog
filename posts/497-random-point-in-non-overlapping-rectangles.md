@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["Reservoir Sampling", "数组", "数学", "二分查找", "有序集合", "前缀和", "随机化"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/random-point-in-non-overlapping-rectangles/"
-generated: "2026-12-05"
 ---
 
 # 497. 非重叠矩形中的随机点

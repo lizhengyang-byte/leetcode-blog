@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数学", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/building-boxes/"
-generated: "2026-12-05"
 ---
 
 # 1739. 放置盒子

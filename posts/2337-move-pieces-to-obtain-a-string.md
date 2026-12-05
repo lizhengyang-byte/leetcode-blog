@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/move-pieces-to-obtain-a-string/"
-generated: "2026-12-05"
 ---
 
 # 2337. 移动片段得到字符串

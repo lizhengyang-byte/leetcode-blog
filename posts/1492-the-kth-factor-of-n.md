@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "数论", "质因数分解"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/the-kth-factor-of-n/"
-generated: "2026-12-05"
 ---
 
 # 1492. n 的第 k 个因子

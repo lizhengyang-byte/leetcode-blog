@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/allow-one-function-call/"
-generated: "2026-12-05"
 ---
 
 # 2666. 只允许一次函数调用

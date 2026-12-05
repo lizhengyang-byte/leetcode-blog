@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-decoded-numbers/"
-generated: "2026-12-05"
 ---
 
 # 4039. 解码值之和

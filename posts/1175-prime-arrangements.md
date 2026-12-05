@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "素性测试", "筛法", "素数筛法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/prime-arrangements/"
-generated: "2026-12-05"
 ---
 
 # 1175. 质数排列

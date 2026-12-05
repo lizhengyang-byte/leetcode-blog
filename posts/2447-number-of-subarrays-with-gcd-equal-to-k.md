@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-subarrays-with-gcd-equal-to-k/"
-generated: "2026-12-05"
 ---
 
 # 2447. 最大公因数等于 K 的子数组数目

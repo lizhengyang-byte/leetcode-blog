@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["字典树", "数组", "字符串", "String Matching", "哈希函数", "滚动哈希", "扩展 KMP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-prefix-and-suffix-pairs-ii/"
-generated: "2026-12-05"
 ---
 
 # 3045. 统计前后缀下标对 II

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-or-of-remaining-elements-using-operations/"
-generated: "2026-12-05"
 ---
 
 # 3022. 给定操作次数内使剩余元素的或值最小

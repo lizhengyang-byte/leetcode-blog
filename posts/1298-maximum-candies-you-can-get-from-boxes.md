@@ -7,7 +7,6 @@ category: "图论"
 tags: ["广度优先搜索", "图", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-candies-you-can-get-from-boxes/"
-generated: "2026-12-05"
 ---
 
 # 1298. 你能从盒子里获得的最大糖果数

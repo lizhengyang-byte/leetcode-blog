@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["设计", "哈希表", "字符串", "二分查找", "有序集合", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/tweet-counts-per-frequency/"
-generated: "2026-12-05"
 ---
 
 # 1348. 推文计数

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/monotone-increasing-digits/"
-generated: "2026-12-05"
 ---
 
 # 738. 单调递增的数字

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "并查集", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-missing-genetic-value-in-each-subtree/"
-generated: "2026-12-05"
 ---
 
 # 2003. 每棵子树内缺失的最小基因值

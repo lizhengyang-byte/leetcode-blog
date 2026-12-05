@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["位运算", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-pairs-of-points-with-distance-k/"
-generated: "2026-12-05"
 ---
 
 # 2857. 统计距离为 k 的点对

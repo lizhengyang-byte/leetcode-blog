@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "数学", "组合数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/permutations-iv/"
-generated: "2026-12-05"
 ---
 
 # 3470. 全排列 IV

@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-maximum-value-in-a-constrained-sequence/"
-generated: "2026-12-05"
 ---
 
 # 3796. 找到带限制序列的最大值

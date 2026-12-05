@@ -7,7 +7,6 @@ category: "图论"
 tags: ["贪心", "图", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-total-importance-of-roads/"
-generated: "2026-12-05"
 ---
 
 # 2285. 道路的最大总重要性

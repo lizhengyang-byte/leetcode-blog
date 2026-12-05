@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/create-grid-with-exactly-one-path/"
-generated: "2026-12-05"
 ---
 
 # 3963. 构造恰好一条路径的网格

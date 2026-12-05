@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数组", "数学", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-difference/"
-generated: "2026-12-05"
 ---
 
 # 539. 最小时间差

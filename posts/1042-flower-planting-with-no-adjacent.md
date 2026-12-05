@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "图", "图的着色"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/flower-planting-with-no-adjacent/"
-generated: "2026-12-05"
 ---
 
 # 1042. 不邻接植花

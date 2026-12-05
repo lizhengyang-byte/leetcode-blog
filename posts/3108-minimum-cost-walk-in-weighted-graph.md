@@ -7,7 +7,6 @@ category: "图论"
 tags: ["位运算", "并查集", "图", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-walk-in-weighted-graph/"
-generated: "2026-12-05"
 ---
 
 # 3108. 带权图里旅途的最小代价

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rotate-function/"
-generated: "2026-12-05"
 ---
 
 # 396. 旋转函数

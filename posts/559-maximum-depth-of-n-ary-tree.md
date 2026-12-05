@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-depth-of-n-ary-tree/"
-generated: "2026-12-05"
 ---
 
 # 559. N 叉树的最大深度

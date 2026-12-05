@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "MySQL"
 source: "https://leetcode.cn/problems/find-zombie-sessions/"
-generated: "2026-12-05"
 ---
 
 # 3673. 查找僵尸会话

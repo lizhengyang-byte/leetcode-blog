@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数组", "数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-division-operations-to-make-array-non-decreasing/"
-generated: "2026-12-05"
 ---
 
 # 3326. 使数组非递减的最少除法操作次数

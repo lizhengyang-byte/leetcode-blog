@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "数学", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-balls-in-a-box/"
-generated: "2026-12-05"
 ---
 
 # 1742. 盒子中小球的最大数量

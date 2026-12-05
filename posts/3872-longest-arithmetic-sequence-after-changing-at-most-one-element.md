@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/"
-generated: "2026-12-05"
 ---
 
 # 3872. 替换最多一个元素后的最长等差子数组

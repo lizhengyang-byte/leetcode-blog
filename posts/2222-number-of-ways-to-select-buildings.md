@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-to-select-buildings/"
-generated: "2026-12-05"
 ---
 
 # 2222. 选择建筑的方案数

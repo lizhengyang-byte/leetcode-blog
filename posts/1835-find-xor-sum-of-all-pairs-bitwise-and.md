@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-xor-sum-of-all-pairs-bitwise-and/"
-generated: "2026-12-05"
 ---
 
 # 1835. 所有数对按位与结果的异或和

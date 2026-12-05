@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/subdomain-visit-count/"
-generated: "2026-12-05"
 ---
 
 # 811. 子域名访问计数

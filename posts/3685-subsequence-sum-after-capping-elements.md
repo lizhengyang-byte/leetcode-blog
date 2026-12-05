@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "双指针", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/subsequence-sum-after-capping-elements/"
-generated: "2026-12-05"
 ---
 
 # 3685. 含上限元素的子序列和

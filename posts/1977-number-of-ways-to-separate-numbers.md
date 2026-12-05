@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-to-separate-numbers/"
-generated: "2026-12-05"
 ---
 
 # 1977. 划分数字的方案数

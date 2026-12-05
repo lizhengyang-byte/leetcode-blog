@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/equal-rational-numbers/"
-generated: "2026-12-05"
 ---
 
 # 972. 相等的有理数

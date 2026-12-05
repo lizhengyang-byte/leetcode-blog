@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["广度优先搜索", "数学", "动态规划", "背包问题", "完全背包"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/perfect-squares/"
-generated: "2026-12-05"
 ---
 
 # 279. 完全平方数

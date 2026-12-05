@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["栈", "数组", "哈希表", "前缀和", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-well-performing-interval/"
-generated: "2026-12-05"
 ---
 
 # 1124. 表现良好的最长时间段

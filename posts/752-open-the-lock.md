@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["广度优先搜索", "数组", "哈希表", "字符串", "双向搜索"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/open-the-lock/"
-generated: "2026-12-05"
 ---
 
 # 752. 打开转盘锁

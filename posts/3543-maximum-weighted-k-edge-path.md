@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["图", "哈希表", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-weighted-k-edge-path/"
-generated: "2026-12-05"
 ---
 
 # 3543. K 条边路径的最大边权和

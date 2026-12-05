@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-non-decreasing-arrays-with-given-digit-sums/"
-generated: "2026-12-05"
 ---
 
 # 3883. 统计满足数位和数组的非递减数组数目

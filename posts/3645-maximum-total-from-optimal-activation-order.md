@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "双指针", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-total-from-optimal-activation-order/"
-generated: "2026-12-05"
 ---
 
 # 3645. 最优激活顺序得到的最大总和

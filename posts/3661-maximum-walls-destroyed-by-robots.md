@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "二分查找", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-walls-destroyed-by-robots/"
-generated: "2026-12-05"
 ---
 
 # 3661. 可以被机器人摧毁的最大墙壁数目

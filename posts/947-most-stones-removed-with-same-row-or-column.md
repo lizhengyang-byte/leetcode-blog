@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "并查集", "图", "哈希表", "二分图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/most-stones-removed-with-same-row-or-column/"
-generated: "2026-12-05"
 ---
 
 # 947. 移除最多的同行或同列石头

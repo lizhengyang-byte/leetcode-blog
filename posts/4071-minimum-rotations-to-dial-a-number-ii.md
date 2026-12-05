@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-rotations-to-dial-a-number-ii/"
-generated: "2026-12-05"
 ---
 
 # 4071. 拨号的最少旋转次数 II

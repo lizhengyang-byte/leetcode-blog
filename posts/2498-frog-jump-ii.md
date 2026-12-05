@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/frog-jump-ii/"
-generated: "2026-12-05"
 ---
 
 # 2498. 青蛙过河 II

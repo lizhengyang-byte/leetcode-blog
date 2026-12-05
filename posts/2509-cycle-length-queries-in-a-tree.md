@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "数组", "二叉树", "最近公共祖先", "Binary Lifting"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/cycle-length-queries-in-a-tree/"
-generated: "2026-12-05"
 ---
 
 # 2509. 查询树中环的长度

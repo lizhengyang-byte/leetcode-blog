@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "数学", "动态规划", "枚举", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/divisible-game/"
-generated: "2026-12-05"
 ---
 
 # 3984. 可整除游戏

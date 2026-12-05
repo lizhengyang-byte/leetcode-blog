@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["位运算", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one/"
-generated: "2026-12-05"
 ---
 
 # 1404. 将二进制表示减到 1 的步骤数

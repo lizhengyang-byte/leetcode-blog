@@ -7,7 +7,6 @@ category: "图论"
 tags: ["广度优先搜索", "并查集", "数学", "字符串", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-equalize-binary-string/"
-generated: "2026-12-05"
 ---
 
 # 3666. 使二进制字符串全为 1 的最少操作次数

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划", "回溯", "括号序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/generate-parentheses/"
-generated: "2026-12-05"
 ---
 
 # 22. 括号生成

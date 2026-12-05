@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "Binary Search Tree", "二叉树", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/all-elements-in-two-binary-search-trees/"
-generated: "2026-12-05"
 ---
 
 # 1305. 两棵二叉搜索树中的所有元素

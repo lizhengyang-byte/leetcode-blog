@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["深度优先搜索", "字典树", "数组", "字符串", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/concatenated-words/"
-generated: "2026-12-05"
 ---
 
 # 472. 连接词

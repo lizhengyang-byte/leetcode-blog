@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "动态规划", "组合数学", "数论", "质因数分解", "费马小定理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-ideal-arrays/"
-generated: "2026-12-05"
 ---
 
 # 2338. 统计理想数组的数目

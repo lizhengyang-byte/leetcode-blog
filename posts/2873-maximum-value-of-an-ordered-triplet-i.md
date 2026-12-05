@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-value-of-an-ordered-triplet-i/"
-generated: "2026-12-05"
 ---
 
 # 2873. 有序三元组中的最大值 I

@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-bags-with-full-capacity-of-rocks/"
-generated: "2026-12-05"
 ---
 
 # 2279. 装满石头的背包的最大数量

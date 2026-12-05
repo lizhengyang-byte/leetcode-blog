@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/divide-two-integers/"
-generated: "2026-12-05"
 ---
 
 # 29. 两数相除

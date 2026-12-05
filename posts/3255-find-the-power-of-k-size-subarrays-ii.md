@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-power-of-k-size-subarrays-ii/"
-generated: "2026-12-05"
 ---
 
 # 3255. 长度为 K 的子数组的能量值 II

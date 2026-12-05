@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-product-recommendation-pairs/"
-generated: "2026-12-05"
 ---
 
 # 3521. 查找推荐产品对

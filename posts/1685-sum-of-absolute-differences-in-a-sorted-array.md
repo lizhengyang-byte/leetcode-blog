@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-absolute-differences-in-a-sorted-array/"
-generated: "2026-12-05"
 ---
 
 # 1685. 有序数组中差绝对值之和

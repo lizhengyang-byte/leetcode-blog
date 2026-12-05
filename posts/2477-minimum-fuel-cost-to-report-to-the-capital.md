@@ -7,7 +7,6 @@ category: "图论"
 tags: ["树", "深度优先搜索", "广度优先搜索", "图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-fuel-cost-to-report-to-the-capital/"
-generated: "2026-12-05"
 ---
 
 # 2477. 到达首都的最少油耗

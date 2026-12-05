@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-value-to-get-positive-step-by-step-sum/"
-generated: "2026-12-05"
 ---
 
 # 1413. 逐步求和得到正数的最小值

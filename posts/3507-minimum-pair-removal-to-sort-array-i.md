@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "链表", "双向链表", "有序集合", "模拟", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-pair-removal-to-sort-array-i/"
-generated: "2026-12-05"
 ---
 
 # 3507. 移除最小数对使数组有序 I

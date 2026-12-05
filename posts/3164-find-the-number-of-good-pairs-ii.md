@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-number-of-good-pairs-ii/"
-generated: "2026-12-05"
 ---
 
 # 3164. 优质数对的总数 II

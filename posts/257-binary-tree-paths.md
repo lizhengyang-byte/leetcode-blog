@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "字符串", "回溯", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/binary-tree-paths/"
-generated: "2026-12-05"
 ---
 
 # 257. 二叉树的所有路径

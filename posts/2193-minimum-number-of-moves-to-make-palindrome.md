@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["贪心", "树状数组", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-moves-to-make-palindrome/"
-generated: "2026-12-05"
 ---
 
 # 2193. 得到回文串的最少操作次数

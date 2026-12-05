@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["位运算", "哈希表", "字符串", "分治", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-nice-substring/"
-generated: "2026-12-05"
 ---
 
 # 1763. 最长的美好子字符串

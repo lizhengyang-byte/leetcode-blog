@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/walking-robot-simulation/"
-generated: "2026-12-05"
 ---
 
 # 874. 模拟行走机器人

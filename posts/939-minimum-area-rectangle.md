@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["几何", "数组", "哈希表", "数学", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-area-rectangle/"
-generated: "2026-12-05"
 ---
 
 # 939. 最小面积矩形

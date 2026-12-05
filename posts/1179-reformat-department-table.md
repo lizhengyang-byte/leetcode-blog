@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/reformat-department-table/"
-generated: "2026-12-05"
 ---
 
 # 1179. 重新格式化部门表

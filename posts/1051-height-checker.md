@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "冒泡排序", "Counting Sort", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/height-checker/"
-generated: "2026-12-05"
 ---
 
 # 1051. 高度检查器

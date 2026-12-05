@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "哈希表", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-deletions-to-make-character-frequencies-unique/"
-generated: "2026-12-05"
 ---
 
 # 1647. 字符频次唯一的最小删除次数

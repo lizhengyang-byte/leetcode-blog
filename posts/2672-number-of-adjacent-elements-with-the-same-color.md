@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-adjacent-elements-with-the-same-color/"
-generated: "2026-12-05"
 ---
 
 # 2672. 有相同颜色的相邻元素数目

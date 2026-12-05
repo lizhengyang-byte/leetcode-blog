@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-palindromic-subsequences/"
-generated: "2026-12-05"
 ---
 
 # 1332. 删除回文子序列

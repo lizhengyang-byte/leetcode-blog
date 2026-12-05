@@ -7,7 +7,6 @@ category: "图论"
 tags: ["广度优先搜索", "图", "数组", "哈希表", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/get-watched-videos-by-your-friends/"
-generated: "2026-12-05"
 ---
 
 # 1311. 获取你好友已观看的视频

@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lemonade-change/"
-generated: "2026-12-05"
 ---
 
 # 860. 柠檬水找零

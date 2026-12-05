@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["设计", "哈希表", "有序集合", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-a-number-container-system/"
-generated: "2026-12-05"
 ---
 
 # 2349. 设计数字容器系统

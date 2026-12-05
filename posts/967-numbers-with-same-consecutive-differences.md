@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["广度优先搜索", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/numbers-with-same-consecutive-differences/"
-generated: "2026-12-05"
 ---
 
 # 967. 连续差相同的数字

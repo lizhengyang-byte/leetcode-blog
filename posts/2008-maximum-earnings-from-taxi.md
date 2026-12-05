@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "哈希表", "二分查找", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-earnings-from-taxi/"
-generated: "2026-12-05"
 ---
 
 # 2008. 出租车的最大盈利

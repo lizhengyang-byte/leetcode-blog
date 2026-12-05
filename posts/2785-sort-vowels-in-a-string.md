@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sort-vowels-in-a-string/"
-generated: "2026-12-05"
 ---
 
 # 2785. 将字符串中的元音字母排序

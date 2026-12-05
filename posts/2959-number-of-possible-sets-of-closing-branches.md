@@ -7,7 +7,6 @@ category: "图论"
 tags: ["位运算", "图", "枚举", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-possible-sets-of-closing-branches/"
-generated: "2026-12-05"
 ---
 
 # 2959. 关闭分部的可行集合数目

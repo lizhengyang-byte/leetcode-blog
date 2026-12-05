@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/equal-score-substrings/"
-generated: "2026-12-05"
 ---
 
 # 3707. 相等子字符串分数

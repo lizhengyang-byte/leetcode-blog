@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-bishop-moves-to-reach-target/"
-generated: "2026-12-05"
 ---
 
 # 4034. 象到达目标格子的最少移动步数

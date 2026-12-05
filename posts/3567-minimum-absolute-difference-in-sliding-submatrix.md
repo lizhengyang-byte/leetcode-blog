@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "矩阵", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-absolute-difference-in-sliding-submatrix/"
-generated: "2026-12-05"
 ---
 
 # 3567. 子矩阵的最小绝对差

@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/last-visited-integers/"
-generated: "2026-12-05"
 ---
 
 # 2899. 上一个遍历的整数

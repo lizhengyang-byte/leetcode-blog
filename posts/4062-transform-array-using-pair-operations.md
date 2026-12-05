@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["脑筋急转弯", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/transform-array-using-pair-operations/"
-generated: "2026-12-05"
 ---
 
 # 4062. 成对操作转化数组

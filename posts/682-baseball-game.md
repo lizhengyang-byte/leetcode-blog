@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/baseball-game/"
-generated: "2026-12-05"
 ---
 
 # 682. 棒球比赛

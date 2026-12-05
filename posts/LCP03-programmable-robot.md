@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/programmable-robot/"
-generated: "2026-12-05"
 ---
 
 # LCP 03. 机器人大冒险

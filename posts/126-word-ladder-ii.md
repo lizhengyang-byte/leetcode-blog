@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["广度优先搜索", "哈希表", "字符串", "回溯", "双向搜索"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/word-ladder-ii/"
-generated: "2026-12-05"
 ---
 
 # 126. 单词接龙 II

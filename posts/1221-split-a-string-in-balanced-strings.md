@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/split-a-string-in-balanced-strings/"
-generated: "2026-12-05"
 ---
 
 # 1221. 分割平衡字符串

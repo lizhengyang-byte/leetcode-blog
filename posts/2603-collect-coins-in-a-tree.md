@@ -7,7 +7,6 @@ category: "图论"
 tags: ["树", "图", "拓扑排序", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/collect-coins-in-a-tree/"
-generated: "2026-12-05"
 ---
 
 # 2603. 收集树中金币

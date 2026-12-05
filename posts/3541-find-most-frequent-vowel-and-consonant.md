@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-most-frequent-vowel-and-consonant/"
-generated: "2026-12-05"
 ---
 
 # 3541. 找到频率最高的元音和辅音

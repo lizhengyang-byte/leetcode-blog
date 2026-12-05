@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/market-analysis-i/"
-generated: "2026-12-05"
 ---
 
 # 1158. 市场分析 I

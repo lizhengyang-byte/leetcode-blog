@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers/"
-generated: "2026-12-05"
 ---
 
 # 1577. 数的平方等于两数乘积的方法数

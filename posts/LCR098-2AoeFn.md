@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "动态规划", "组合数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/2AoeFn/"
-generated: "2026-12-05"
 ---
 
 # LCR 098. 不同路径

@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/add-two-promises/"
-generated: "2026-12-05"
 ---
 
 # 2723. 两个 Promise 对象相加

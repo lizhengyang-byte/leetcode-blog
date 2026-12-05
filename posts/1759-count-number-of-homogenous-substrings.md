@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-number-of-homogenous-substrings/"
-generated: "2026-12-05"
 ---
 
 # 1759. 统计同质子字符串的数目

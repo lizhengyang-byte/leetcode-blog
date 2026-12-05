@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-substrings-with-dominant-ones/"
-generated: "2026-12-05"
 ---
 
 # 3234. 统计 1 显著的字符串的数量

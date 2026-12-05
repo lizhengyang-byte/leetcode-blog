@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["栈", "树", "深度优先搜索", "链表", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/"
-generated: "2026-12-05"
 ---
 
 # 114. 二叉树展开为链表

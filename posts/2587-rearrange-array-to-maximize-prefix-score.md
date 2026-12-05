@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "前缀和", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rearrange-array-to-maximize-prefix-score/"
-generated: "2026-12-05"
 ---
 
 # 2587. 重排数组以得到最大前缀分数

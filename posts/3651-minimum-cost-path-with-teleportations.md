@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-path-with-teleportations/"
-generated: "2026-12-05"
 ---
 
 # 3651. 带传送的最小路径成本

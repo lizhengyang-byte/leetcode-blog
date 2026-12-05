@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "双指针", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rotating-the-box/"
-generated: "2026-12-05"
 ---
 
 # 1861. 旋转盒子

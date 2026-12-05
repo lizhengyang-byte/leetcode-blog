@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-value-of-k-coins-from-piles/"
-generated: "2026-12-05"
 ---
 
 # 2218. 从栈中取出 K 个硬币的最大面值和

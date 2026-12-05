@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-binary-string-has-at-most-one-segment-of-ones/"
-generated: "2026-12-05"
 ---
 
 # 1784. 检查二进制字符串字段

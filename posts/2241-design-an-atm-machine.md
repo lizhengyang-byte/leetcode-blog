@@ -7,7 +7,6 @@ category: "设计"
 tags: ["贪心", "设计", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-an-atm-machine/"
-generated: "2026-12-05"
 ---
 
 # 2241. 设计一个 ATM 机器

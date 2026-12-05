@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-subsequence-in-non-increasing-order/"
-generated: "2026-12-05"
 ---
 
 # 1403. 非递增顺序的最小子序列

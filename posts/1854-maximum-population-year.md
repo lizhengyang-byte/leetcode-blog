@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "计数", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-population-year/"
-generated: "2026-12-05"
 ---
 
 # 1854. 人口最多的年份

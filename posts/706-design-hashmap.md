@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["设计", "数组", "哈希表", "链表", "哈希函数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-hashmap/"
-generated: "2026-12-05"
 ---
 
 # 706. 设计哈希映射

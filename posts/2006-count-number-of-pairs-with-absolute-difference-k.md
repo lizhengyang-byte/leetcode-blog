@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-number-of-pairs-with-absolute-difference-k/"
-generated: "2026-12-05"
 ---
 
 # 2006. 差的绝对值为 K 的数对数目

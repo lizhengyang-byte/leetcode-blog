@@ -7,7 +7,6 @@ category: "图论"
 tags: ["广度优先搜索", "图", "数组", "矩阵", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-a-safe-walk-through-a-grid/"
-generated: "2026-12-05"
 ---
 
 # 3286. 穿越网格图的安全路径

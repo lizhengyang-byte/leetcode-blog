@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["设计", "字典树", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/z1R5dt/"
-generated: "2026-12-05"
 ---
 
 # LCR 066.  键值映射

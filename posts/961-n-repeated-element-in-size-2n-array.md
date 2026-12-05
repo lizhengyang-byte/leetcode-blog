@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "抽屉原理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/n-repeated-element-in-size-2n-array/"
-generated: "2026-12-05"
 ---
 
 # 961. 在长度 2N 的数组中找出重复 N 次的元素

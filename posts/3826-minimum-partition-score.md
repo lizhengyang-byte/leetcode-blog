@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["队列", "数组", "二分查找", "分治", "动态规划", "前缀和", "Monotonic Queue"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-partition-score/"
-generated: "2026-12-05"
 ---
 
 # 3826. 最小分割分数

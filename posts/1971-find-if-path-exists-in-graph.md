@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "并查集", "图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-if-path-exists-in-graph/"
-generated: "2026-12-05"
 ---
 
 # 1971. 寻找图中是否存在路径

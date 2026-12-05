@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["字符串", "分治", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/special-binary-string/"
-generated: "2026-12-05"
 ---
 
 # 761. 特殊的二进制字符串

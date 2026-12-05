@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "双指针", "二分查找", "动态规划", "位掩码", "有序集合", "排序", "中途相遇"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/partition-array-into-two-arrays-to-minimize-sum-difference/"
-generated: "2026-12-05"
 ---
 
 # 2035. 将数组分成两个数组并最小化数组和的差

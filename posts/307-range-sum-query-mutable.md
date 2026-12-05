@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["设计", "树状数组", "线段树", "数组", "分治", "Sqrt Decomposition"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/range-sum-query-mutable/"
-generated: "2026-12-05"
 ---
 
 # 307. 区域和检索 - 数组可修改

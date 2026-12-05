@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/determine-whether-matrix-can-be-obtained-by-rotation/"
-generated: "2026-12-05"
 ---
 
 # 1886. 判断矩阵经轮转后是否一致

@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["队列", "数组", "数学", "数论", "滑动窗口", "Monotonic Queue"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-prime-gap-balanced-subarrays/"
-generated: "2026-12-05"
 ---
 
 # 3589. 计数质数间隔平衡子数组

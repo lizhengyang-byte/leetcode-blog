@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "数论", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/add-digits/"
-generated: "2026-12-05"
 ---
 
 # 258. 各位相加

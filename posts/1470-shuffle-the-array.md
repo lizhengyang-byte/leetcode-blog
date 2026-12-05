@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shuffle-the-array/"
-generated: "2026-12-05"
 ---
 
 # 1470. 重新排列数组

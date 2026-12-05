@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "数学", "枚举", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/prime-pairs-with-target-sum/"
-generated: "2026-12-05"
 ---
 
 # 2761. 和等于目标值的质数对

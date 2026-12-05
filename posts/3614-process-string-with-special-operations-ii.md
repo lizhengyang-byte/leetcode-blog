@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/process-string-with-special-operations-ii/"
-generated: "2026-12-05"
 ---
 
 # 3614. 用特殊操作处理字符串 II

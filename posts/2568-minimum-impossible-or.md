@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "脑筋急转弯", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-impossible-or/"
-generated: "2026-12-05"
 ---
 
 # 2568. 最小无法得到的或值

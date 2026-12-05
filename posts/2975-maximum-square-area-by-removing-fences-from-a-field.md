@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-square-area-by-removing-fences-from-a-field/"
-generated: "2026-12-05"
 ---
 
 # 2975. 移除栅栏得到的正方形田地的最大面积

@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "并查集", "图", "图的着色", "二分图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/is-graph-bipartite/"
-generated: "2026-12-05"
 ---
 
 # 785. 判断二分图

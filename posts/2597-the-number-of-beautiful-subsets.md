@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "哈希表", "数学", "动态规划", "回溯", "组合数学", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/the-number-of-beautiful-subsets/"
-generated: "2026-12-05"
 ---
 
 # 2597. 美丽子集的数目

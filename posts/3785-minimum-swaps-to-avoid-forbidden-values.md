@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-swaps-to-avoid-forbidden-values/"
-generated: "2026-12-05"
 ---
 
 # 3785. 避免禁用值的最小交换次数

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-smallest-beautiful-string/"
-generated: "2026-12-05"
 ---
 
 # 2663. 字典序最小的美丽字符串

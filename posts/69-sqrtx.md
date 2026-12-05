@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数学", "二分查找", "牛顿迭代法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sqrtx/"
-generated: "2026-12-05"
 ---
 
 # 69. x 的平方根 

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/dKk3P7/"
-generated: "2026-12-05"
 ---
 
 # LCR 032. 有效的字母异位词

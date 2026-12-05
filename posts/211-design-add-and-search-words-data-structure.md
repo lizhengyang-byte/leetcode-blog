@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["深度优先搜索", "设计", "字典树", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-add-and-search-words-data-structure/"
-generated: "2026-12-05"
 ---
 
 # 211. 添加与搜索单词 - 数据结构设计

@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/uUsW3B/"
-generated: "2026-12-05"
 ---
 
 # LCR 080. 组合

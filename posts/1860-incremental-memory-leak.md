@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/incremental-memory-leak/"
-generated: "2026-12-05"
 ---
 
 # 1860. 增长的内存泄露

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/account-balance-after-rounded-purchase/"
-generated: "2026-12-05"
 ---
 
 # 2806. 取整购买后的账户余额

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/string-without-aaa-or-bbb/"
-generated: "2026-12-05"
 ---
 
 # 984. 不含 AAA 或 BBB 的字符串

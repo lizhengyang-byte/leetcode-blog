@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["记忆化", "数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/length-of-longest-v-shaped-diagonal-segment/"
-generated: "2026-12-05"
 ---
 
 # 3459. 最长 V 形对角线段的长度

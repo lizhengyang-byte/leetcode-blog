@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "回溯", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/letter-tile-possibilities/"
-generated: "2026-12-05"
 ---
 
 # 1079. 活字印刷

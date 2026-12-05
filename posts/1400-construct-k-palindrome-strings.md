@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/construct-k-palindrome-strings/"
-generated: "2026-12-05"
 ---
 
 # 1400. 构造 K 个回文字符串

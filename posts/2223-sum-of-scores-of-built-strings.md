@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["字符串", "二分查找", "String Matching", "后缀数组", "哈希函数", "滚动哈希", "KMP 算法", "扩展 KMP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-scores-of-built-strings/"
-generated: "2026-12-05"
 ---
 
 # 2223. 构造字符串的总得分和

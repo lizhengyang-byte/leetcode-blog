@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数组", "二分查找", "前缀和", "排序", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/frequency-of-the-most-frequent-element/"
-generated: "2026-12-05"
 ---
 
 # 1838. 最高频元素的频数

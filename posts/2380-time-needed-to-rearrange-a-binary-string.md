@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/time-needed-to-rearrange-a-binary-string/"
-generated: "2026-12-05"
 ---
 
 # 2380. 二进制字符串重新安排顺序需要的时间

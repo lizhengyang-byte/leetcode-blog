@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/abbreviating-the-product-of-a-range/"
-generated: "2026-12-05"
 ---
 
 # 2117. 一个区间内所有数乘积的缩写

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "最长上升子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/increasing-triplet-subsequence/"
-generated: "2026-12-05"
 ---
 
 # 334. 递增的三元子序列

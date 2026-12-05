@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-product-of-two-integers-with-no-common-bits/"
-generated: "2026-12-05"
 ---
 
 # 3670. 没有公共位的整数最大乘积

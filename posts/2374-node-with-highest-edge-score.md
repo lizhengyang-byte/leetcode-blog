@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/node-with-highest-edge-score/"
-generated: "2026-12-05"
 ---
 
 # 2374. 边积分最高的节点

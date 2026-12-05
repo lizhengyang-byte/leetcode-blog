@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "递归", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/decode-string/"
-generated: "2026-12-05"
 ---
 
 # 394. 字符串解码

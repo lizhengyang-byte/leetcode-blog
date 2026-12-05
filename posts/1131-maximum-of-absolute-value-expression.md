@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-of-absolute-value-expression/"
-generated: "2026-12-05"
 ---
 
 # 1131. 绝对值表达式的最大值

@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-absolute-difference-between-elements-with-constraint/"
-generated: "2026-12-05"
 ---
 
 # 2817. 限制条件下元素之间的最小绝对差

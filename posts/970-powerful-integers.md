@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/powerful-integers/"
-generated: "2026-12-05"
 ---
 
 # 970. 强整数

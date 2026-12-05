@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "队列", "数组", "双指针", "二分查找", "排序", "Monotonic Queue"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-tasks-you-can-assign/"
-generated: "2026-12-05"
 ---
 
 # 2071. 你可以安排的最多任务数目

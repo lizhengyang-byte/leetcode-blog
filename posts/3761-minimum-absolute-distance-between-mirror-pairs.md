@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-absolute-distance-between-mirror-pairs/"
-generated: "2026-12-05"
 ---
 
 # 3761. 镜像对之间最小绝对距离

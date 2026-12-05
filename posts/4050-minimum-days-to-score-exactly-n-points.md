@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-days-to-score-exactly-n-points/"
-generated: "2026-12-05"
 ---
 
 # 4050. 得到恰好 N 分的最少天数

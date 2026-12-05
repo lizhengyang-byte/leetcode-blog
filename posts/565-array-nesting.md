@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["深度优先搜索", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/array-nesting/"
-generated: "2026-12-05"
 ---
 
 # 565. 数组嵌套

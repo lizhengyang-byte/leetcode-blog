@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["位运算", "数学", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/gray-code/"
-generated: "2026-12-05"
 ---
 
 # 89. 格雷编码

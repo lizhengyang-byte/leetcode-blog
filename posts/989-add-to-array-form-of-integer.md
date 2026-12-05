@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/add-to-array-form-of-integer/"
-generated: "2026-12-05"
 ---
 
 # 989. 数组形式的整数加法

@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "前缀和", "排序", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-frequency-of-an-element-after-performing-operations-i/"
-generated: "2026-12-05"
 ---
 
 # 3346. 执行操作后元素的最高频率 I

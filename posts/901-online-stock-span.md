@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "设计", "数据流", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/online-stock-span/"
-generated: "2026-12-05"
 ---
 
 # 901. 股票价格跨度

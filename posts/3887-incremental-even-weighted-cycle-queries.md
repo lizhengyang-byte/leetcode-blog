@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/incremental-even-weighted-cycle-queries/"
-generated: "2026-12-05"
 ---
 
 # 3887. 增量偶权环查询

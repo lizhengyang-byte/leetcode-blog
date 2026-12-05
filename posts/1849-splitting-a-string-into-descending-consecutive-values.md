@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "回溯", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/splitting-a-string-into-descending-consecutive-values/"
-generated: "2026-12-05"
 ---
 
 # 1849. 将字符串拆分为递减的连续值

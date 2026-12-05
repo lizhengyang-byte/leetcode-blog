@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/triangle/"
-generated: "2026-12-05"
 ---
 
 # 120. 三角形最小路径和

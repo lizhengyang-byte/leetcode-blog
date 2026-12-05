@@ -7,7 +7,6 @@ category: "图论"
 tags: ["广度优先搜索", "图", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-distance-after-road-addition-queries-i/"
-generated: "2026-12-05"
 ---
 
 # 3243. 新增道路查询后的最短距离 I

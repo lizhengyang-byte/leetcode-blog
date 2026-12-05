@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["字典树", "数组", "字符串", "String Matching", "哈希函数", "滚动哈希"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-prefix-and-suffix-pairs-i/"
-generated: "2026-12-05"
 ---
 
 # 3042. 统计前后缀下标对 I

@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/set-intersection-size-at-least-two/"
-generated: "2026-12-05"
 ---
 
 # 757. 设置交集大小至少为2

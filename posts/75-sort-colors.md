@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "双指针", "冒泡排序", "排序", "快速排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sort-colors/"
-generated: "2026-12-05"
 ---
 
 # 75. 颜色分类

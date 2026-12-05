@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-operations-to-obtain-zero/"
-generated: "2026-12-05"
 ---
 
 # 2169. 得到 0 的操作数

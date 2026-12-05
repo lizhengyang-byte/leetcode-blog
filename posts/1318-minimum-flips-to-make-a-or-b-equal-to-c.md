@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-flips-to-make-a-or-b-equal-to-c/"
-generated: "2026-12-05"
 ---
 
 # 1318. 或运算的最小翻转次数

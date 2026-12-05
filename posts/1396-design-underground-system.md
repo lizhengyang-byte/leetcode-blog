@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["设计", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-underground-system/"
-generated: "2026-12-05"
 ---
 
 # 1396. 设计地铁系统

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-to-stay-in-the-same-place-after-some-steps/"
-generated: "2026-12-05"
 ---
 
 # 1269. 停在原地的方案数

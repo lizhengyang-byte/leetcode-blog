@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "String Matching", "哈希函数", "滚动哈希"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-subarrays-that-match-a-pattern-i/"
-generated: "2026-12-05"
 ---
 
 # 3034. 匹配模式数组的子数组数目 I

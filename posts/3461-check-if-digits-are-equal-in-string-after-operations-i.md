@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串", "组合数学", "数论", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-digits-are-equal-in-string-after-operations-i/"
-generated: "2026-12-05"
 ---
 
 # 3461. 判断操作后字符串中的数字是否相等 I

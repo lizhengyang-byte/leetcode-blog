@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "排序", "扫描线", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-interval-to-include-each-query/"
-generated: "2026-12-05"
 ---
 
 # 1851. 包含每个查询的最小区间

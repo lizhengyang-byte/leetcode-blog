@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数组", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/text-justification/"
-generated: "2026-12-05"
 ---
 
 # 68. 文本左右对齐

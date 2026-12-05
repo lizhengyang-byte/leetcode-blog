@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-chairs-in-a-waiting-room/"
-generated: "2026-12-05"
 ---
 
 # 3168. 候诊室中的最少椅子数

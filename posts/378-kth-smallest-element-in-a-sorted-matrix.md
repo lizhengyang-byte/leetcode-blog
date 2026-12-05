@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "矩阵", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kth-smallest-element-in-a-sorted-matrix/"
-generated: "2026-12-05"
 ---
 
 # 378. 有序矩阵中第 K 小的元素

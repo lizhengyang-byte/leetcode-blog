@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/most-beautiful-item-for-each-query/"
-generated: "2026-12-05"
 ---
 
 # 2070. 每一个查询的最大美丽值

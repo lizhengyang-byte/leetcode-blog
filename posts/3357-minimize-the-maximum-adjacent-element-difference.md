@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-the-maximum-adjacent-element-difference/"
-generated: "2026-12-05"
 ---
 
 # 3357. 最小化相邻元素的最大差值

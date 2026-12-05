@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "二分查找", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/split-array-largest-sum/"
-generated: "2026-12-05"
 ---
 
 # 410. 分割数组的最大值

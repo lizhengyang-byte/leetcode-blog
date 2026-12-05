@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "脑筋急转弯", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-equalize-array/"
-generated: "2026-12-05"
 ---
 
 # 3674. 数组元素相等的最小操作次数

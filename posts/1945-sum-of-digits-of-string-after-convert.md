@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-digits-of-string-after-convert/"
-generated: "2026-12-05"
 ---
 
 # 1945. 字符串转化后的各位数字之和

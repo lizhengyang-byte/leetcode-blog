@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-number-of-subsequences-in-a-string/"
-generated: "2026-12-05"
 ---
 
 # 2207. 字符串中最多数目的子序列

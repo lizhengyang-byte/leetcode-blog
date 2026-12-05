@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["树", "深度优先搜索", "广度优先搜索", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/employee-importance/"
-generated: "2026-12-05"
 ---
 
 # 690. 员工的重要性

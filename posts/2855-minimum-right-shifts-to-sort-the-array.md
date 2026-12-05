@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-right-shifts-to-sort-the-array/"
-generated: "2026-12-05"
 ---
 
 # 2855. 使数组成为递增数组的最少右移次数

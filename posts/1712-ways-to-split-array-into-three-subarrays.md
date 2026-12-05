@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "双指针", "二分查找", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/ways-to-split-array-into-three-subarrays/"
-generated: "2026-12-05"
 ---
 
 # 1712. 将数组分成三个子数组的方案数

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/strong-password-checker/"
-generated: "2026-12-05"
 ---
 
 # 420. 强密码检验器

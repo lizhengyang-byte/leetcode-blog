@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-zigzag-arrays-ii/"
-generated: "2026-12-05"
 ---
 
 # 3700. 锯齿形数组的总数 II

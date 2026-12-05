@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "字符串", "动态规划", "组合数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-number-of-balanced-permutations/"
-generated: "2026-12-05"
 ---
 
 # 3343. 统计平衡排列的数目

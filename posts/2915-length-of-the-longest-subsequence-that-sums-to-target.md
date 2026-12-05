@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "背包问题", "0-1 背包"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/length-of-the-longest-subsequence-that-sums-to-target/"
-generated: "2026-12-05"
 ---
 
 # 2915. 和为目标值的最长子序列的长度

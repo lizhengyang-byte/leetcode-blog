@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "数学", "动态规划", "回溯", "位掩码", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-score-after-n-operations/"
-generated: "2026-12-05"
 ---
 
 # 1799. N 次操作后的最大分数和

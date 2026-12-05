@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["位运算", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/next-special-palindrome-number/"
-generated: "2026-12-05"
 ---
 
 # 3646. 下一个特殊回文数

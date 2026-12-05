@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "广度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/binary-tree-level-order-traversal/"
-generated: "2026-12-05"
 ---
 
 # 102. 二叉树的层序遍历

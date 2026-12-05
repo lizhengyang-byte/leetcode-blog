@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "分治", "快速选择", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kth-largest-element-in-an-array/"
-generated: "2026-12-05"
 ---
 
 # 215. 数组中的第K个最大元素

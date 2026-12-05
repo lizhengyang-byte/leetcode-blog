@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-words-found-in-sentences/"
-generated: "2026-12-05"
 ---
 
 # 2114. 句子中的最多单词数

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "深度优先搜索", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-absolute-file-path/"
-generated: "2026-12-05"
 ---
 
 # 388. 文件的最长绝对路径

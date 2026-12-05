@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-child-who-has-the-ball-after-k-seconds/"
-generated: "2026-12-05"
 ---
 
 # 3178. 找出 K 秒后拿着球的孩子

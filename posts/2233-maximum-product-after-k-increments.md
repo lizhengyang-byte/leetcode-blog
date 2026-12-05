@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-product-after-k-increments/"
-generated: "2026-12-05"
 ---
 
 # 2233. K 次增加后的最大乘积

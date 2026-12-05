@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/split-a-string-into-the-max-number-of-unique-substrings/"
-generated: "2026-12-05"
 ---
 
 # 1593. 拆分字符串使唯一子字符串的数目最大

@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/product-price-at-a-given-date/"
-generated: "2026-12-05"
 ---
 
 # 1164. 指定日期的产品价格

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-element-after-replacement-with-digit-sum/"
-generated: "2026-12-05"
 ---
 
 # 3300. 替换为数位和以后的最小元素

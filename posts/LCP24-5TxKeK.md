@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["数组", "数学", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/5TxKeK/"
-generated: "2026-12-05"
 ---
 
 # LCP 24. 数字游戏

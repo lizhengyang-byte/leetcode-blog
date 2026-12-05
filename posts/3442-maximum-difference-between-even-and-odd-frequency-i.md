@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-difference-between-even-and-odd-frequency-i/"
-generated: "2026-12-05"
 ---
 
 # 3442. 奇偶频次间的最大差值 I

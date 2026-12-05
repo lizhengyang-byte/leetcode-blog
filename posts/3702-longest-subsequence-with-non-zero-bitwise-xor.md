@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-subsequence-with-non-zero-bitwise-xor/"
-generated: "2026-12-05"
 ---
 
 # 3702. 按位异或非零的最长子序列

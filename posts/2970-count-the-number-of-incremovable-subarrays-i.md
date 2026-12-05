@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "双指针", "二分查找", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-the-number-of-incremovable-subarrays-i/"
-generated: "2026-12-05"
 ---
 
 # 2970. 统计移除递增子数组的数目 I

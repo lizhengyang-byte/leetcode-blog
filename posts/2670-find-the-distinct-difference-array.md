@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-distinct-difference-array/"
-generated: "2026-12-05"
 ---
 
 # 2670. 找出不同元素数目差数组

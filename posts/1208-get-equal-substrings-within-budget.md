@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["字符串", "二分查找", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/get-equal-substrings-within-budget/"
-generated: "2026-12-05"
 ---
 
 # 1208. 尽可能使字符串相等

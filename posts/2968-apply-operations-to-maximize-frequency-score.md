@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "前缀和", "排序", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/apply-operations-to-maximize-frequency-score/"
-generated: "2026-12-05"
 ---
 
 # 2968. 执行操作使频率分数最大

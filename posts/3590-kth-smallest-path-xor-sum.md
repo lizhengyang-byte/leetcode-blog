@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "数组", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kth-smallest-path-xor-sum/"
-generated: "2026-12-05"
 ---
 
 # 3590. 第 K 小的路径异或和

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/champagne-tower/"
-generated: "2026-12-05"
 ---
 
 # 799. 香槟塔

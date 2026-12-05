@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "计数", "枚举", "矩阵", "数论", "素性测试", "筛法", "素数筛法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/most-frequent-prime/"
-generated: "2026-12-05"
 ---
 
 # 3044. 出现频率最高的质数

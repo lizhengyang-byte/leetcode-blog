@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["位运算", "线段树", "数组", "二分查找", "Sparse Table"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-a-value-of-a-mysterious-function-closest-to-target/"
-generated: "2026-12-05"
 ---
 
 # 1521. 找到最接近目标值的函数值

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-array-elements-zero/"
-generated: "2026-12-05"
 ---
 
 # 3495. 使数组元素都变为零的最少操作次数

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/array-of-doubled-pairs/"
-generated: "2026-12-05"
 ---
 
 # 954. 二倍数对数组

@@ -7,7 +7,6 @@ category: "图论"
 tags: ["贪心", "并查集", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-alternating-sum-using-swaps/"
-generated: "2026-12-05"
 ---
 
 # 3695. 交换元素后的最大交替和

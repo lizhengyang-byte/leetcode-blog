@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-maximum-achievable-number/"
-generated: "2026-12-05"
 ---
 
 # 2769. 找出最大的可达成数字

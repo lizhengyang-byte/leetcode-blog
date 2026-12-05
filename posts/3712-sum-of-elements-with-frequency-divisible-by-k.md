@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-elements-with-frequency-divisible-by-k/"
-generated: "2026-12-05"
 ---
 
 # 3712. 出现次数能被 K 整除的元素总和

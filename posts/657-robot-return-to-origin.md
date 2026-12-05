@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/robot-return-to-origin/"
-generated: "2026-12-05"
 ---
 
 # 657. 机器人能否返回原点

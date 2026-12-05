@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/max-sum-of-a-pair-with-equal-sum-of-digits/"
-generated: "2026-12-05"
 ---
 
 # 2342. 数位和相等数对的最大和

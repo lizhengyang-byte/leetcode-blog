@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/arithmetic-subarrays/"
-generated: "2026-12-05"
 ---
 
 # 1630. 等差子数组

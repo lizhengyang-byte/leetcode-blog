@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树", "并查集", "Binary Search Tree", "记忆化", "数组", "数学", "分治", "动态规划", "二叉树", "组合数学", "费马小定理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-to-reorder-array-to-get-same-bst/"
-generated: "2026-12-05"
 ---
 
 # 1569. 将子数组重新排列得到同一个二叉搜索树的方案数

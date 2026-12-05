@@ -7,7 +7,6 @@ category: "链表与指针"
 tags: ["链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shan-chu-lian-biao-de-jie-dian-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 136. 删除链表的节点

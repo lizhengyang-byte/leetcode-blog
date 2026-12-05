@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-all-characters-have-equal-number-of-occurrences/"
-generated: "2026-12-05"
 ---
 
 # 1941. 检查是否所有字符出现次数相同

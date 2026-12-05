@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/employees-with-missing-information/"
-generated: "2026-12-05"
 ---
 
 # 1965. 丢失信息的雇员

@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["贪心", "数学", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-score-from-removing-stones/"
-generated: "2026-12-05"
 ---
 
 # 1753. 移除石子的最大得分

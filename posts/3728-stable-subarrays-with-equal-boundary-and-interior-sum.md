@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/stable-subarrays-with-equal-boundary-and-interior-sum/"
-generated: "2026-12-05"
 ---
 
 # 3728. 边界与内部和相等的稳定子数组

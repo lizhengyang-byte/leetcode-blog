@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "数组", "矩阵", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-path-with-alternating-directions-iii/"
-generated: "2026-12-05"
 ---
 
 # 4003. 交替方向的最小路径代价 III

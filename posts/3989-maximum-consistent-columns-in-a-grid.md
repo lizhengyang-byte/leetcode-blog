@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-consistent-columns-in-a-grid/"
-generated: "2026-12-05"
 ---
 
 # 3989. 网格中保持一致的最大列数

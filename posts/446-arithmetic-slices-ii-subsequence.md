@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/arithmetic-slices-ii-subsequence/"
-generated: "2026-12-05"
 ---
 
 # 446. 等差数列划分 II - 子序列

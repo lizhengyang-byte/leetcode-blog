@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-area-of-square-hole-in-grid/"
-generated: "2026-12-05"
 ---
 
 # 2943. 最大化网格图中正方形空洞的面积

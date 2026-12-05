@@ -7,7 +7,6 @@ category: "数学"
 tags: ["递归", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/powx-n/"
-generated: "2026-12-05"
 ---
 
 # 50. Pow(x, n)

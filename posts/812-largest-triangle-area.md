@@ -7,7 +7,6 @@ category: "数学"
 tags: ["几何", "数组", "数学", "多边形"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-triangle-area/"
-generated: "2026-12-05"
 ---
 
 # 812. 最大三角形面积

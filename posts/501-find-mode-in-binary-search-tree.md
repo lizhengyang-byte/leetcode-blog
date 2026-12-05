@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "Binary Search Tree", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-mode-in-binary-search-tree/"
-generated: "2026-12-05"
 ---
 
 # 501. 二叉搜索树中的众数

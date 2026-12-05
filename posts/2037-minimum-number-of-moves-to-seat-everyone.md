@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "Counting Sort", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-moves-to-seat-everyone/"
-generated: "2026-12-05"
 ---
 
 # 2037. 使每位学生都有座位的最少移动次数

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "二分查找", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-removals-to-make-mountain-array/"
-generated: "2026-12-05"
 ---
 
 # 1671. 得到山形数组的最少删除次数

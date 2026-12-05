@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["哈希表", "字符串", "分治", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-substring-with-at-least-k-repeating-characters/"
-generated: "2026-12-05"
 ---
 
 # 395. 至少有 K 个重复字符的最长子串

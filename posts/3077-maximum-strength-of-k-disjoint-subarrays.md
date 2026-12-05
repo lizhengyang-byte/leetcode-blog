@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-strength-of-k-disjoint-subarrays/"
-generated: "2026-12-05"
 ---
 
 # 3077. K 个不相交子数组的最大能量值

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/excel-sheet-column-title/"
-generated: "2026-12-05"
 ---
 
 # 168. Excel 表列名称

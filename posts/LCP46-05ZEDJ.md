@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/05ZEDJ/"
-generated: "2026-12-05"
 ---
 
 # LCP 46. 志愿者调配

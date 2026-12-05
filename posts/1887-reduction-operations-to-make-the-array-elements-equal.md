@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reduction-operations-to-make-the-array-elements-equal/"
-generated: "2026-12-05"
 ---
 
 # 1887. 使数组元素相等的减少操作次数

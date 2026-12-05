@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "数学", "字符串", "数论", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-beautiful-substrings-ii/"
-generated: "2026-12-05"
 ---
 
 # 2949. 统计美丽子字符串 II

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树状数组", "线段树", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-number-of-teams/"
-generated: "2026-12-05"
 ---
 
 # 1395. 统计作战单位数

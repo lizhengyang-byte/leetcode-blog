@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["线段树", "数组", "枚举", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-subarrays-after-removing-one-conflicting-pair/"
-generated: "2026-12-05"
 ---
 
 # 3480. 删除一个冲突对后最大子数组数目

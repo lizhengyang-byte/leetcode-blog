@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "数学", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-largest-group/"
-generated: "2026-12-05"
 ---
 
 # 1399. 统计最大组的数目

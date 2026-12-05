@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "动态规划", "组合数学", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-sets-of-k-non-overlapping-line-segments/"
-generated: "2026-12-05"
 ---
 
 # 1621. 大小为 K 的不重叠线段的数目

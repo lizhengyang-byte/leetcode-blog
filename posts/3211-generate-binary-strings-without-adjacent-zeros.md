@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["位运算", "字符串", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/generate-binary-strings-without-adjacent-zeros/"
-generated: "2026-12-05"
 ---
 
 # 3211. 生成不含相邻零的二进制字符串

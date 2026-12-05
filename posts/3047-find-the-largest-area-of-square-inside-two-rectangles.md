@@ -7,7 +7,6 @@ category: "数学"
 tags: ["几何", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-largest-area-of-square-inside-two-rectangles/"
-generated: "2026-12-05"
 ---
 
 # 3047. 求交集区域内的最大正方形面积

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "数学", "字符串", "数论", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-largest-prime-substrings/"
-generated: "2026-12-05"
 ---
 
 # 3556. 最大质数子字符串之和

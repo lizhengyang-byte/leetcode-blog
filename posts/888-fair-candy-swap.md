@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "哈希表", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/fair-candy-swap/"
-generated: "2026-12-05"
 ---
 
 # 888. 公平的糖果交换

@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-smallest-letter-greater-than-target/"
-generated: "2026-12-05"
 ---
 
 # 744. 寻找比目标字母大的最小字母

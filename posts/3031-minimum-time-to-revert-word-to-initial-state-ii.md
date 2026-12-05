@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["字符串", "String Matching", "哈希函数", "滚动哈希"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-to-revert-word-to-initial-state-ii/"
-generated: "2026-12-05"
 ---
 
 # 3031. 将单词恢复初始状态所需的最短时间 II

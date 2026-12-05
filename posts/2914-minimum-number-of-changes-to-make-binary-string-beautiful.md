@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-changes-to-make-binary-string-beautiful/"
-generated: "2026-12-05"
 ---
 
 # 2914. 使二进制字符串变美丽的最少修改次数

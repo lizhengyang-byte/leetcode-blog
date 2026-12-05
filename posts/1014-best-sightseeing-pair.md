@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/best-sightseeing-pair/"
-generated: "2026-12-05"
 ---
 
 # 1014. 最佳观光组合

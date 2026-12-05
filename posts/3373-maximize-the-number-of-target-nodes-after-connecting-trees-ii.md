@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-the-number-of-target-nodes-after-connecting-trees-ii/"
-generated: "2026-12-05"
 ---
 
 # 3373. 连接两棵树后最大目标节点数目 II

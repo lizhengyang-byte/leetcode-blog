@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["树", "深度优先搜索", "数组", "哈希表", "数学", "计数", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-perfect-square-ancestors/"
-generated: "2026-12-05"
 ---
 
 # 3715. 完全平方数的祖先个数总和

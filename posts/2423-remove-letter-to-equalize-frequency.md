@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-letter-to-equalize-frequency/"
-generated: "2026-12-05"
 ---
 
 # 2423. 删除字符使频率相同

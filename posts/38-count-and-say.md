@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-and-say/"
-generated: "2026-12-05"
 ---
 
 # 38. 外观数列

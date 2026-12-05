@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-average-subarray-i/"
-generated: "2026-12-05"
 ---
 
 # 643. 子数组最大平均数 I

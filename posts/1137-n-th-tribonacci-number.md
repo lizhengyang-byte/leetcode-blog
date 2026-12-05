@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["记忆化", "数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/n-th-tribonacci-number/"
-generated: "2026-12-05"
 ---
 
 # 1137. 第 N 个泰波那契数

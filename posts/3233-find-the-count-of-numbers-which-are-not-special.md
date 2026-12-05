@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-count-of-numbers-which-are-not-special/"
-generated: "2026-12-05"
 ---
 
 # 3233. 统计不是特殊数字的数字数量

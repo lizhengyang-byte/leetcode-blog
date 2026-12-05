@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["深度优先搜索", "广度优先搜索", "数学", "最大公约数", "欧几里得算法", "扩展欧几里得算法", "裴蜀定理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/water-and-jug-problem/"
-generated: "2026-12-05"
 ---
 
 # 365. 水壶问题

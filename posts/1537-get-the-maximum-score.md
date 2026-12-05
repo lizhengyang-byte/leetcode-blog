@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "双指针", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/get-the-maximum-score/"
-generated: "2026-12-05"
 ---
 
 # 1537. 最大得分

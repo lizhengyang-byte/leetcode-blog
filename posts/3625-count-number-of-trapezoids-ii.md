@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["几何", "数组", "哈希表", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-number-of-trapezoids-ii/"
-generated: "2026-12-05"
 ---
 
 # 3625. 统计梯形的数目 II

@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-trailing-zeros-in-a-cornered-path/"
-generated: "2026-12-05"
 ---
 
 # 2245. 转角路径的乘积中最多能有几个尾随零

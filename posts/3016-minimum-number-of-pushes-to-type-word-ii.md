@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "哈希表", "字符串", "计数", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-pushes-to-type-word-ii/"
-generated: "2026-12-05"
 ---
 
 # 3016. 输入单词需要的最少按键次数 II

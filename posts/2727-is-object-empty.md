@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/is-object-empty/"
-generated: "2026-12-05"
 ---
 
 # 2727. 判断对象是否为空

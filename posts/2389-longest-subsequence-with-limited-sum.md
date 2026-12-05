@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数组", "二分查找", "前缀和", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-subsequence-with-limited-sum/"
-generated: "2026-12-05"
 ---
 
 # 2389. 和有限的最长子序列

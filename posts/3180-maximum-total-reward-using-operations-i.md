@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-total-reward-using-operations-i/"
-generated: "2026-12-05"
 ---
 
 # 3180. 执行操作可获得的最大总奖励 I

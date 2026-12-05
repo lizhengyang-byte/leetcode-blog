@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "筛法", "质因数分解"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/four-divisors/"
-generated: "2026-12-05"
 ---
 
 # 1390. 四因数

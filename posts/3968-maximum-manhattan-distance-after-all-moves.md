@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-manhattan-distance-after-all-moves/"
-generated: "2026-12-05"
 ---
 
 # 3968. 移动后的最大曼哈顿距离

@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/transpose-matrix/"
-generated: "2026-12-05"
 ---
 
 # 867. 转置矩阵

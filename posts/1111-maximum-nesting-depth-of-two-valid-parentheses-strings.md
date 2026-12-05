@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "字符串", "括号序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/"
-generated: "2026-12-05"
 ---
 
 # 1111. 有效括号的嵌套深度

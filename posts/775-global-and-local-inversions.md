@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/global-and-local-inversions/"
-generated: "2026-12-05"
 ---
 
 # 775. 全局倒置与局部倒置

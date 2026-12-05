@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "计数", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/distant-barcodes/"
-generated: "2026-12-05"
 ---
 
 # 1054. 距离相等的条形码

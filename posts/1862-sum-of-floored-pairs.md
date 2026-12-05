@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "数学", "二分查找", "计数", "枚举", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-floored-pairs/"
-generated: "2026-12-05"
 ---
 
 # 1862. 向下取整数对和

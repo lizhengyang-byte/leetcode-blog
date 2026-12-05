@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数组", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-xor-for-each-query/"
-generated: "2026-12-05"
 ---
 
 # 1829. 每个查询的最大异或值

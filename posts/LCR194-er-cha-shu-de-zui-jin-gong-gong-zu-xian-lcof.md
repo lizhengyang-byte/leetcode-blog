@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/er-cha-shu-de-zui-jin-gong-gong-zu-xian-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 194. 二叉树的最近公共祖先

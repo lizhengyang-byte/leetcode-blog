@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "双指针", "二分查找", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-merge-sorted-lists/"
-generated: "2026-12-05"
 ---
 
 # 3801. 合并有序列表的最小成本

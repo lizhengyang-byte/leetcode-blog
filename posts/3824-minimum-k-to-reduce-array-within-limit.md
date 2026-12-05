@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-k-to-reduce-array-within-limit/"
-generated: "2026-12-05"
 ---
 
 # 3824. 减小数组使其满足条件的最小 K 值

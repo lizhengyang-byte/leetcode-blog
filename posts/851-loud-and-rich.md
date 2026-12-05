@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "图", "拓扑排序", "数组", "有向无环图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/loud-and-rich/"
-generated: "2026-12-05"
 ---
 
 # 851. 喧闹和富有

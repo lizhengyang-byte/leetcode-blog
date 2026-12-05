@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/big-countries/"
-generated: "2026-12-05"
 ---
 
 # 595. 大的国家

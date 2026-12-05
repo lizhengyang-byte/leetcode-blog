@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数学", "双指针", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/he-wei-sde-lian-xu-zheng-shu-xu-lie-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 180. 文件组合

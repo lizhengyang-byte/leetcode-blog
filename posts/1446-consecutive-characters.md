@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/consecutive-characters/"
-generated: "2026-12-05"
 ---
 
 # 1446. 连续字符

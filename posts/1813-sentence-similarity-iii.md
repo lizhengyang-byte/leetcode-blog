@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数组", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sentence-similarity-iii/"
-generated: "2026-12-05"
 ---
 
 # 1813. 句子相似性 III

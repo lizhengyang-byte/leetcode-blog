@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "双指针", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/the-k-strongest-values-in-an-array/"
-generated: "2026-12-05"
 ---
 
 # 1471. 数组中的 k 个最强值

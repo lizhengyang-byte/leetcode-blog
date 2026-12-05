@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/percentage-of-users-attended-a-contest/"
-generated: "2026-12-05"
 ---
 
 # 1633. 各赛事的用户注册率

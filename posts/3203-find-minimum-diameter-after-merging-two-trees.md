@@ -7,7 +7,6 @@ category: "图论"
 tags: ["树", "深度优先搜索", "广度优先搜索", "图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-minimum-diameter-after-merging-two-trees/"
-generated: "2026-12-05"
 ---
 
 # 3203. 合并两棵树后的最小直径

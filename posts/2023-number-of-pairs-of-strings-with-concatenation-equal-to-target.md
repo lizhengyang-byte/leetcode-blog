@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-pairs-of-strings-with-concatenation-equal-to-target/"
-generated: "2026-12-05"
 ---
 
 # 2023. 连接后等于目标字符串的字符串对

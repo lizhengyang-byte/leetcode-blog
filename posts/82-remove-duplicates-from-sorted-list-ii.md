@@ -7,7 +7,6 @@ category: "链表与指针"
 tags: ["链表", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-duplicates-from-sorted-list-ii/"
-generated: "2026-12-05"
 ---
 
 # 82. 删除排序链表中的重复元素 II

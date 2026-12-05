@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "前缀和", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-sum-obtained-of-any-permutation/"
-generated: "2026-12-05"
 ---
 
 # 1589. 所有排列中的最大和

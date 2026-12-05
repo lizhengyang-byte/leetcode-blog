@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "双指针", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/he-wei-sde-liang-ge-shu-zi-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 179. 查找总价格为目标值的两个商品

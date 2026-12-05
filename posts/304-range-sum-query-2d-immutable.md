@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["设计", "数组", "矩阵", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/range-sum-query-2d-immutable/"
-generated: "2026-12-05"
 ---
 
 # 304. 二维区域和检索 - 矩阵不可变

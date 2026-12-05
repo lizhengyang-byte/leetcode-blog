@@ -7,7 +7,6 @@ category: "数学"
 tags: ["几何", "数学", "Rejection Sampling", "随机化"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/generate-random-point-in-a-circle/"
-generated: "2026-12-05"
 ---
 
 # 478. 在圆内随机生成点

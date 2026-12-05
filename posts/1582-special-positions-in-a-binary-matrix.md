@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/special-positions-in-a-binary-matrix/"
-generated: "2026-12-05"
 ---
 
 # 1582. 二进制矩阵中的特殊位置

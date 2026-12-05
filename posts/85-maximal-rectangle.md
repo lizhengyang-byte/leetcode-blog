@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["栈", "数组", "动态规划", "矩阵", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximal-rectangle/"
-generated: "2026-12-05"
 ---
 
 # 85. 最大矩形

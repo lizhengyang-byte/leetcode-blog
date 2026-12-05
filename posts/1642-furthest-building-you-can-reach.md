@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/furthest-building-you-can-reach/"
-generated: "2026-12-05"
 ---
 
 # 1642. 可以到达的最远建筑

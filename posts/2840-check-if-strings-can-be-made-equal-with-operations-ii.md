@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-strings-can-be-made-equal-with-operations-ii/"
-generated: "2026-12-05"
 ---
 
 # 2840. 判断通过操作能否让字符串相等 II

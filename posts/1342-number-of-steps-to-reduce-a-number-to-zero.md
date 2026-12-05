@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-steps-to-reduce-a-number-to-zero/"
-generated: "2026-12-05"
 ---
 
 # 1342. 将数字变成 0 的操作次数

@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/weighted-sum-of-a-tree/"
-generated: "2026-12-05"
 ---
 
 # 4015. 树的加权和

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/convert-to-base-2/"
-generated: "2026-12-05"
 ---
 
 # 1017. 负二进制转换

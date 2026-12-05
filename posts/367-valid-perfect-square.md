@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数学", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/valid-perfect-square/"
-generated: "2026-12-05"
 ---
 
 # 367. 有效的完全平方数

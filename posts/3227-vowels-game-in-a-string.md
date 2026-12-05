@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["脑筋急转弯", "数学", "字符串", "博弈论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/vowels-game-in-a-string/"
-generated: "2026-12-05"
 ---
 
 # 3227. 字符串元音游戏

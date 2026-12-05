@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/clumsy-factorial/"
-generated: "2026-12-05"
 ---
 
 # 1006. 笨阶乘

@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["链表", "双指针", "分治", "排序", "归并排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sort-list/"
-generated: "2026-12-05"
 ---
 
 # 148. 排序链表

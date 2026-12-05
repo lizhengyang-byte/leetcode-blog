@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "动态规划", "组合数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-strings-which-can-be-rearranged-to-contain-substring/"
-generated: "2026-12-05"
 ---
 
 # 2930. 重新排列后包含指定子字符串的字符串数目

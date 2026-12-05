@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["字典树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/k-th-smallest-in-lexicographical-order/"
-generated: "2026-12-05"
 ---
 
 # 440. 字典序的第K小数字

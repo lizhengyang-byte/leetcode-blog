@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-it-is-possible-to-split-array/"
-generated: "2026-12-05"
 ---
 
 # 2811. 判断是否能拆分数组

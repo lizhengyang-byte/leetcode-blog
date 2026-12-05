@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["栈", "贪心", "哈希表", "字符串", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-minimum-string-after-removing-stars/"
-generated: "2026-12-05"
 ---
 
 # 3170. 删除星号以后字典序最小的字符串

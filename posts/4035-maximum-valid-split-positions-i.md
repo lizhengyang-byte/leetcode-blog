@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "数学", "枚举", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-valid-split-positions-i/"
-generated: "2026-12-05"
 ---
 
 # 4035. 最多有效分割位置 I

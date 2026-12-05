@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/sales-analysis-iii/"
-generated: "2026-12-05"
 ---
 
 # 1084. 销售分析 III

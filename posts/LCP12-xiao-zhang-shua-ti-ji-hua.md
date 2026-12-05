@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/xiao-zhang-shua-ti-ji-hua/"
-generated: "2026-12-05"
 ---
 
 # LCP 12. 小张刷题计划

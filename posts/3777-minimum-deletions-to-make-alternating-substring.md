@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["线段树", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-deletions-to-make-alternating-substring/"
-generated: "2026-12-05"
 ---
 
 # 3777. 使子字符串变交替的最少删除次数

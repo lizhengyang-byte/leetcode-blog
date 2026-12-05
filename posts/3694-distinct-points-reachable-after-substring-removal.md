@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["哈希表", "字符串", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/distinct-points-reachable-after-substring-removal/"
-generated: "2026-12-05"
 ---
 
 # 3694. 删除子字符串后不同的终点

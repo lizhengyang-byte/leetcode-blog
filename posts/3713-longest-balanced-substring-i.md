@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-balanced-substring-i/"
-generated: "2026-12-05"
 ---
 
 # 3713. 最长的平衡子串 I

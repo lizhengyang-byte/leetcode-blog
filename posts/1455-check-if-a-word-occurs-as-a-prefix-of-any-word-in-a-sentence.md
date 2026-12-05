@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["双指针", "字符串", "String Matching"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/"
-generated: "2026-12-05"
 ---
 
 # 1455. 检查单词是否为句中其他单词的前缀

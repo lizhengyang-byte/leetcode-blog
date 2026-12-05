@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/determine-the-minimum-sum-of-a-k-avoiding-array/"
-generated: "2026-12-05"
 ---
 
 # 2829. k-avoiding 数组的最小总和

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "组合数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-valid-sequences/"
-generated: "2026-12-05"
 ---
 
 # 4002. 统计有效序列数目

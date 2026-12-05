@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "动态规划", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/pizza-with-3n-slices/"
-generated: "2026-12-05"
 ---
 
 # 1388. 3n 块披萨

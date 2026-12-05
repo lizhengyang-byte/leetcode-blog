@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["贪心", "数组", "哈希表", "排序", "滑动窗口", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-range-covering-elements-from-k-lists/"
-generated: "2026-12-05"
 ---
 
 # 632. 最小区间

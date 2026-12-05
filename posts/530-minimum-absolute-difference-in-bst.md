@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索", "Binary Search Tree", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-absolute-difference-in-bst/"
-generated: "2026-12-05"
 ---
 
 # 530. 二叉搜索树的最小绝对差

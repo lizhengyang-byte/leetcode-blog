@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "数学", "动态规划", "位掩码", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-increments-for-target-multiples-in-an-array/"
-generated: "2026-12-05"
 ---
 
 # 3444. 使数组包含目标值倍数的最少增量

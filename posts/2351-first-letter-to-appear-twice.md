@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["位运算", "哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/first-letter-to-appear-twice/"
-generated: "2026-12-05"
 ---
 
 # 2351. 第一个出现两次的字母

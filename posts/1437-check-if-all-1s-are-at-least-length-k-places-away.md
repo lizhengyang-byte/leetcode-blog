@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-all-1s-are-at-least-length-k-places-away/"
-generated: "2026-12-05"
 ---
 
 # 1437. 是否所有 1 都至少相隔 k 个元素

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "计数", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-any-element-has-prime-frequency/"
-generated: "2026-12-05"
 ---
 
 # 3591. 检查元素频次是否为质数

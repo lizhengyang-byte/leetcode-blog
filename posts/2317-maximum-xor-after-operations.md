@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-xor-after-operations/"
-generated: "2026-12-05"
 ---
 
 # 2317. 操作后的最大异或和

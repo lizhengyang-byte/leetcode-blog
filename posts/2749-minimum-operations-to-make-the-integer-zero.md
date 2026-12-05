@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["位运算", "脑筋急转弯", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-the-integer-zero/"
-generated: "2026-12-05"
 ---
 
 # 2749. 得到整数零需要执行的最少操作数

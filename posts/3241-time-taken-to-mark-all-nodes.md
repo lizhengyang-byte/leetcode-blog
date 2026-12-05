@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "图", "动态规划", "树形 DP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/time-taken-to-mark-all-nodes/"
-generated: "2026-12-05"
 ---
 
 # 3241. 标记所有节点需要的时间

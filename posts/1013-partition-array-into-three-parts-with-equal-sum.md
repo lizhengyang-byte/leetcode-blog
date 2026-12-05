@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/partition-array-into-three-parts-with-equal-sum/"
-generated: "2026-12-05"
 ---
 
 # 1013. 将数组分成和相等的三个部分

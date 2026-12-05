@@ -7,7 +7,6 @@ category: "图论"
 tags: ["广度优先搜索", "并查集", "数组", "哈希表", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-reverse-operations/"
-generated: "2026-12-05"
 ---
 
 # 2612. 最少翻转操作数

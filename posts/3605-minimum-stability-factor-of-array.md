@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "线段树", "数组", "数学", "二分查找", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-stability-factor-of-array/"
-generated: "2026-12-05"
 ---
 
 # 3605. 数组的最小稳定性因子

@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-equal-sum-of-two-arrays-after-replacing-zeros/"
-generated: "2026-12-05"
 ---
 
 # 2918. 数组的最小相等和

@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "数学", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-and-minimum-sums-of-at-most-size-k-subarrays/"
-generated: "2026-12-05"
 ---
 
 # 3430. 最多 K 个元素的子数组的最值之和

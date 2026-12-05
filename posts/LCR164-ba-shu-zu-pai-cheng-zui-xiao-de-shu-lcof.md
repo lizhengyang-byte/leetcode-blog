@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/ba-shu-zu-pai-cheng-zui-xiao-de-shu-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 164. 破解闯关密码

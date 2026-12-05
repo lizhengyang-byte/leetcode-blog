@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["设计", "数组", "计数", "迭代器"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/rle-iterator/"
-generated: "2026-12-05"
 ---
 
 # 900. RLE 迭代器

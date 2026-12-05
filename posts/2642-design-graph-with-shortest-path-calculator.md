@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "设计", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-graph-with-shortest-path-calculator/"
-generated: "2026-12-05"
 ---
 
 # 2642. 设计可以求最短路径的图类

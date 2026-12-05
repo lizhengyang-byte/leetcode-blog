@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "并查集", "图", "图的着色", "二分图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/possible-bipartition/"
-generated: "2026-12-05"
 ---
 
 # 886. 可能的二分法

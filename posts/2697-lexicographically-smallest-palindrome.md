@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-smallest-palindrome/"
-generated: "2026-12-05"
 ---
 
 # 2697. 字典序最小回文串

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-closest-person/"
-generated: "2026-12-05"
 ---
 
 # 3516. 找到最近的人

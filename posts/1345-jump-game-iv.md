@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["广度优先搜索", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/jump-game-iv/"
-generated: "2026-12-05"
 ---
 
 # 1345. 跳跃游戏 IV

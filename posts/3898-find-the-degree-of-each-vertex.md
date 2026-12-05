@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-degree-of-each-vertex/"
-generated: "2026-12-05"
 ---
 
 # 3898. 统计每个顶点的度

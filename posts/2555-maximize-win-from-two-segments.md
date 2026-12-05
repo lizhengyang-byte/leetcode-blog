@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-win-from-two-segments/"
-generated: "2026-12-05"
 ---
 
 # 2555. 两个线段获得的最多奖品

@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "哈希表", "二分查找", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-operations-to-make-array-continuous/"
-generated: "2026-12-05"
 ---
 
 # 2009. 使数组连续的最少操作数

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-residue-prefixes/"
-generated: "2026-12-05"
 ---
 
 # 3803. 统计残差前缀

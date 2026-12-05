@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["深度优先搜索", "广度优先搜索", "记忆化", "数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kplEvH/"
-generated: "2026-12-05"
 ---
 
 # LCP 45. 自行车炫技赛场

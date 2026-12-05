@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-one-string-swap-can-make-strings-equal/"
-generated: "2026-12-05"
 ---
 
 # 1790. 仅执行一次字符串交换能否使两个字符串相等

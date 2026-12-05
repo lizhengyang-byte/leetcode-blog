@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "哈希表", "数学", "字符串", "组合数学", "排序", "费马小定理"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-k-subsequences-of-a-string-with-maximum-beauty/"
-generated: "2026-12-05"
 ---
 
 # 2842. 统计一个字符串的 k 子序列美丽值最大的数目

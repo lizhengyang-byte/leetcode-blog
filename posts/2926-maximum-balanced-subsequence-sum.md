@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树状数组", "线段树", "数组", "二分查找", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-balanced-subsequence-sum/"
-generated: "2026-12-05"
 ---
 
 # 2926. 平衡子序列的最大和

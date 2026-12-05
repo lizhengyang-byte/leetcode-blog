@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/nearest-available-drone/"
-generated: "2026-12-05"
 ---
 
 # 4024. 最近的可用无人机

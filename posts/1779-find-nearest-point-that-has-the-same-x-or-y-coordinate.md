@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-nearest-point-that-has-the-same-x-or-y-coordinate/"
-generated: "2026-12-05"
 ---
 
 # 1779. 找到最近的有相同 X 或 Y 坐标的点

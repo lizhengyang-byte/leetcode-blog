@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["深度优先搜索", "广度优先搜索", "字符串", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-smallest-string-after-applying-operations/"
-generated: "2026-12-05"
 ---
 
 # 1625. 执行操作后字典序最小的字符串

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["设计", "数组", "数学", "随机化"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shuffle-an-array/"
-generated: "2026-12-05"
 ---
 
 # 384. 打乱数组

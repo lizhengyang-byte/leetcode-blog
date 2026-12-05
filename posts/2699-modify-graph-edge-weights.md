@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/modify-graph-edge-weights/"
-generated: "2026-12-05"
 ---
 
 # 2699. 修改图中的边权

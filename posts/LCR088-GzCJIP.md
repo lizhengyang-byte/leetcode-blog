@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/GzCJIP/"
-generated: "2026-12-05"
 ---
 
 # LCR 088. 使用最小花费爬楼梯

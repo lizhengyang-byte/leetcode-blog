@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-element-sum-of-a-complete-subset-of-indices/"
-generated: "2026-12-05"
 ---
 
 # 2862. 完全子集的最大元素和

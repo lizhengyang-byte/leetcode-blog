@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/detect-pattern-of-length-m-repeated-k-or-more-times/"
-generated: "2026-12-05"
 ---
 
 # 1566. 重复至少 K 次且长度为 M 的模式

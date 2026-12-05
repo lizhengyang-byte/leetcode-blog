@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["位运算", "数学", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/circular-permutation-in-binary-representation/"
-generated: "2026-12-05"
 ---
 
 # 1238. 循环码排列

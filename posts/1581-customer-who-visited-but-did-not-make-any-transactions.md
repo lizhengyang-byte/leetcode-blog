@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/customer-who-visited-but-did-not-make-any-transactions/"
-generated: "2026-12-05"
 ---
 
 # 1581. 进店却未进行过交易的顾客

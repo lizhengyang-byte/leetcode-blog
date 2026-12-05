@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "数组", "矩阵", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-minimum-time-to-reach-last-room-ii/"
-generated: "2026-12-05"
 ---
 
 # 3342. 到达最后一个房间的最少时间 II

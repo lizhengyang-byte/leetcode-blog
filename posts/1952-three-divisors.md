@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数学", "枚举", "数论", "筛法", "质因数分解"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/three-divisors/"
-generated: "2026-12-05"
 ---
 
 # 1952. 三除数

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["Minimax", "数组", "数学", "字符串", "博弈论", "交互"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/guess-the-word/"
-generated: "2026-12-05"
 ---
 
 # 843. 猜猜这个单词

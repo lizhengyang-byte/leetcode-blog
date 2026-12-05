@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["设计", "数组", "哈希表", "字符串", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-spreadsheet/"
-generated: "2026-12-05"
 ---
 
 # 3484. 设计电子表格

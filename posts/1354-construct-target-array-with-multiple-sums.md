@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/construct-target-array-with-multiple-sums/"
-generated: "2026-12-05"
 ---
 
 # 1354. 多次求和构造目标数组

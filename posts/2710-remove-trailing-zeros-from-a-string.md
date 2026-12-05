@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-trailing-zeros-from-a-string/"
-generated: "2026-12-05"
 ---
 
 # 2710. 移除字符串中的尾随零

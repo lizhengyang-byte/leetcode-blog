@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "哈希表", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/delete-and-earn/"
-generated: "2026-12-05"
 ---
 
 # 740. 删除并获得点数

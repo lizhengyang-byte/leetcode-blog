@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["设计", "字典树", "数组", "字符串", "数据流", "AC 自动机"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/stream-of-characters/"
-generated: "2026-12-05"
 ---
 
 # 1032. 字符流

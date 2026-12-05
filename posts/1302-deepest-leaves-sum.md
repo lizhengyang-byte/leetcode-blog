@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/deepest-leaves-sum/"
-generated: "2026-12-05"
 ---
 
 # 1302. 层数最深叶子节点的和

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "数学", "字符串", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-a-special-number/"
-generated: "2026-12-05"
 ---
 
 # 2844. 生成特殊数字的最少操作

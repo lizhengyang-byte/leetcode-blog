@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["贪心", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reconstruct-a-2-row-binary-matrix/"
-generated: "2026-12-05"
 ---
 
 # 1253. 重构 2 行二进制矩阵

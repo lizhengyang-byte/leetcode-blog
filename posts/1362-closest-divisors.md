@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "质因数分解"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/closest-divisors/"
-generated: "2026-12-05"
 ---
 
 # 1362. 最接近的因数

@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "设计", "队列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/implement-stack-using-queues/"
-generated: "2026-12-05"
 ---
 
 # 225. 用队列实现栈

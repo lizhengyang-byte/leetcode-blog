@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-indices-of-stable-mountains/"
-generated: "2026-12-05"
 ---
 
 # 3285. 找到稳定山的下标

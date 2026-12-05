@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["队列", "动态规划", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-people-aware-of-a-secret/"
-generated: "2026-12-05"
 ---
 
 # 2327. 知道秘密的人数

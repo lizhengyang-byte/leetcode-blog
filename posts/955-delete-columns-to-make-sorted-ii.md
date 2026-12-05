@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/delete-columns-to-make-sorted-ii/"
-generated: "2026-12-05"
 ---
 
 # 955. 删列造序 II

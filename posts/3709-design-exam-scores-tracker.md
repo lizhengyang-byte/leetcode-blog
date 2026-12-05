@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["设计", "数组", "二分查找", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-exam-scores-tracker/"
-generated: "2026-12-05"
 ---
 
 # 3709. 设计考试分数记录器

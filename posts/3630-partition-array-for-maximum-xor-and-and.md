@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["贪心", "位运算", "数组", "数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/partition-array-for-maximum-xor-and-and/"
-generated: "2026-12-05"
 ---
 
 # 3630. 划分数组得到最大异或运算和与运算之和

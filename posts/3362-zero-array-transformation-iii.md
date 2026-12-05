@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "双指针", "前缀和", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/zero-array-transformation-iii/"
-generated: "2026-12-05"
 ---
 
 # 3362. 零数组变换 III

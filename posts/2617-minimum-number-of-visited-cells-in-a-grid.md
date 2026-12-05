@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["栈", "广度优先搜索", "并查集", "数组", "动态规划", "矩阵", "单调栈", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-visited-cells-in-a-grid/"
-generated: "2026-12-05"
 ---
 
 # 2617. 网格图中最少访问的格子数

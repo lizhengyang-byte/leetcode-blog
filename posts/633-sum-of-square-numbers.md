@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数学", "双指针", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-square-numbers/"
-generated: "2026-12-05"
 ---
 
 # 633. 平方数之和

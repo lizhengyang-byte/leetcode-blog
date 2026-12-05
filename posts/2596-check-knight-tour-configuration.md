@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["深度优先搜索", "广度优先搜索", "数组", "矩阵", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-knight-tour-configuration/"
-generated: "2026-12-05"
 ---
 
 # 2596. 检查骑士巡视方案

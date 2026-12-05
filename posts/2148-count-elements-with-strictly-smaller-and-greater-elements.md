@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "计数", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-elements-with-strictly-smaller-and-greater-elements/"
-generated: "2026-12-05"
 ---
 
 # 2148. 元素计数

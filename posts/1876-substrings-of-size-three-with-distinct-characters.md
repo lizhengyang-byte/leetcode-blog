@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["哈希表", "字符串", "计数", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/substrings-of-size-three-with-distinct-characters/"
-generated: "2026-12-05"
 ---
 
 # 1876. 长度为三且各字符不同的子字符串

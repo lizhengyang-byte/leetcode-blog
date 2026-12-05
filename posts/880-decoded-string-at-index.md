@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/decoded-string-at-index/"
-generated: "2026-12-05"
 ---
 
 # 880. 索引处的解码字符串

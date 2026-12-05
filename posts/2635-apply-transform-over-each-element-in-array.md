@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/apply-transform-over-each-element-in-array/"
-generated: "2026-12-05"
 ---
 
 # 2635. 转换数组中的每个元素

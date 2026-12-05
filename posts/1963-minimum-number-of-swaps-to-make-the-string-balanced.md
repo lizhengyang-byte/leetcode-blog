@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "贪心", "双指针", "字符串", "括号序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-swaps-to-make-the-string-balanced/"
-generated: "2026-12-05"
 ---
 
 # 1963. 使字符串平衡的最小交换次数

@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["设计", "有序集合", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/exam-room/"
-generated: "2026-12-05"
 ---
 
 # 855. 考场就座

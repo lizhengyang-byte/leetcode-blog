@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-amount-of-damage-dealt-to-bob/"
-generated: "2026-12-05"
 ---
 
 # 3273. 对 Bob 造成的最少伤害

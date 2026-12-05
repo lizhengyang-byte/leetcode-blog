@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "计数", "String Matching", "滑动窗口", "哈希函数", "滚动哈希"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-valid-suffix-sorts-ii/"
-generated: "2026-12-05"
 ---
 
 # 4109. 统计有效后缀排序的数量 II

@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-rectangles-that-can-form-the-largest-square/"
-generated: "2026-12-05"
 ---
 
 # 1725. 可以形成最大正方形的矩形数目

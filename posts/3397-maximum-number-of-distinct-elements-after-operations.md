@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-distinct-elements-after-operations/"
-generated: "2026-12-05"
 ---
 
 # 3397. 执行操作后不同元素的最大数量

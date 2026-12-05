@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/can-make-arithmetic-progression-from-sequence/"
-generated: "2026-12-05"
 ---
 
 # 1502. 判断能否形成等差数列

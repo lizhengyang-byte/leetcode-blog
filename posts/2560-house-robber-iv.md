@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "二分查找", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/house-robber-iv/"
-generated: "2026-12-05"
 ---
 
 # 2560. 打家劫舍 IV

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["设计", "队列", "哈希表", "数据流"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-ride-sharing-system/"
-generated: "2026-12-05"
 ---
 
 # 3829. 设计共享出行系统

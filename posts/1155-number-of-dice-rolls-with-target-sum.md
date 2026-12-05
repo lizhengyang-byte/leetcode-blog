@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-dice-rolls-with-target-sum/"
-generated: "2026-12-05"
 ---
 
 # 1155. 掷骰子等于目标和的方法数

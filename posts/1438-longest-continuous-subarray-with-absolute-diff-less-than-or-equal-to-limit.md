@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["队列", "数组", "有序集合", "滑动窗口", "Monotonic Queue", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/"
-generated: "2026-12-05"
 ---
 
 # 1438. 绝对差不超过限制的最长连续子数组

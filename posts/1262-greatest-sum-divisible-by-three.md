@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/greatest-sum-divisible-by-three/"
-generated: "2026-12-05"
 ---
 
 # 1262. 可被三整除的最大和

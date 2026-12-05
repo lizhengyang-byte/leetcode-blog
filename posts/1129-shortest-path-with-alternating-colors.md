@@ -7,7 +7,6 @@ category: "图论"
 tags: ["广度优先搜索", "图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-path-with-alternating-colors/"
-generated: "2026-12-05"
 ---
 
 # 1129. 颜色交替的最短路径

@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "分治", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/er-wei-shu-zu-zhong-de-cha-zhao-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 121. 寻找目标值 - 二维数组

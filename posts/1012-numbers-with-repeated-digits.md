@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/numbers-with-repeated-digits/"
-generated: "2026-12-05"
 ---
 
 # 1012. 至少有 1 位重复的数字

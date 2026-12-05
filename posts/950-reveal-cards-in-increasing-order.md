@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["队列", "数组", "排序", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reveal-cards-in-increasing-order/"
-generated: "2026-12-05"
 ---
 
 # 950. 按递增顺序显示卡牌

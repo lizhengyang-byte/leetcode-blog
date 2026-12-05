@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "链表", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/add-two-numbers-ii/"
-generated: "2026-12-05"
 ---
 
 # 445. 两数相加 II

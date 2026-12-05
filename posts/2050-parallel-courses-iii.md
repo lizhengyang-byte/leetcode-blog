@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["图", "拓扑排序", "数组", "动态规划", "有向无环图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/parallel-courses-iii/"
-generated: "2026-12-05"
 ---
 
 # 2050. 并行课程 III

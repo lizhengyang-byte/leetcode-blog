@@ -7,7 +7,6 @@ category: "设计"
 tags: ["多线程"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/the-dining-philosophers/"
-generated: "2026-12-05"
 ---
 
 # 1226. 哲学家进餐

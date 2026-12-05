@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-array-sum-using-divisible-replacements/"
-generated: "2026-12-05"
 ---
 
 # 3927. 可整除替换后的数组最小元素和

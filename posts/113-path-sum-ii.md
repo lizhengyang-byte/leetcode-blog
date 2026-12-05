@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "回溯", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/path-sum-ii/"
-generated: "2026-12-05"
 ---
 
 # 113. 路径总和 II

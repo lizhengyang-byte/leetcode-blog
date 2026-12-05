@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["数组", "模拟", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-exceed-threshold-value-ii/"
-generated: "2026-12-05"
 ---
 
 # 3066. 超过阈值的最少操作数 II

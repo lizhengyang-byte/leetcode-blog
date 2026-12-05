@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["贪心", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reach-end-of-array-with-max-score/"
-generated: "2026-12-05"
 ---
 
 # 3282. 到达数组末尾的最大得分

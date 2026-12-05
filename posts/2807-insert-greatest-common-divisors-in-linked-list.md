@@ -7,7 +7,6 @@ category: "数学"
 tags: ["链表", "数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/insert-greatest-common-divisors-in-linked-list/"
-generated: "2026-12-05"
 ---
 
 # 2807. 在链表中插入最大公约数

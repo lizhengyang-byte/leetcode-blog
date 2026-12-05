@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-zeros-in-decimal-representation/"
-generated: "2026-12-05"
 ---
 
 # 3726. 移除十进制表示中的所有零

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/evaluate-the-bracket-pairs-of-a-string/"
-generated: "2026-12-05"
 ---
 
 # 1807. 替换字符串中的括号内容

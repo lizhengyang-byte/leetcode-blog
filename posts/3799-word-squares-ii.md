@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数组", "字符串", "回溯", "枚举", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/word-squares-ii/"
-generated: "2026-12-05"
 ---
 
 # 3799. 单词方块 II

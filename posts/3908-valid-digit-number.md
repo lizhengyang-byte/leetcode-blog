@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/valid-digit-number/"
-generated: "2026-12-05"
 ---
 
 # 3908. 有效数字整数

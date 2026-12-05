@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["位运算", "数组", "哈希表", "字符串", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-words-obtained-after-adding-a-letter/"
-generated: "2026-12-05"
 ---
 
 # 2135. 统计追加字母可以获得的单词数

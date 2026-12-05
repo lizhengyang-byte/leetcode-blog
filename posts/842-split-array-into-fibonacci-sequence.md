@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/split-array-into-fibonacci-sequence/"
-generated: "2026-12-05"
 ---
 
 # 842. 将数组拆分成斐波那契序列

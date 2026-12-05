@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数组", "二分查找", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-sum-of-squared-difference/"
-generated: "2026-12-05"
 ---
 
 # 2333. 最小差值平方和

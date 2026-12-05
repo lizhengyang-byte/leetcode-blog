@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-set-cooking-time/"
-generated: "2026-12-05"
 ---
 
 # 2162. 设置时间的最少代价

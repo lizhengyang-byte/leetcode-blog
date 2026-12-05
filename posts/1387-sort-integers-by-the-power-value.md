@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["记忆化", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sort-integers-by-the-power-value/"
-generated: "2026-12-05"
 ---
 
 # 1387. 将整数按权重排序

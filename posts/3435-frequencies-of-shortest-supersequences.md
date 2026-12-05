@@ -7,7 +7,6 @@ category: "图论"
 tags: ["位运算", "图", "拓扑排序", "数组", "字符串", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/frequencies-of-shortest-supersequences/"
-generated: "2026-12-05"
 ---
 
 # 3435. 最短公共超序列的字母出现频率

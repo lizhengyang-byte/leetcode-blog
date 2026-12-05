@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-bus-seat-booking-system/"
-generated: "2026-12-05"
 ---
 
 # 4080. 设计公交车座位预订系统

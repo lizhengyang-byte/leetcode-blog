@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/taking-maximum-energy-from-the-mystic-dungeon/"
-generated: "2026-12-05"
 ---
 
 # 3147. 从魔法师身上吸取的最大能量

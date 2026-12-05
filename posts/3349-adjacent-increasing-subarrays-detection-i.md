@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/adjacent-increasing-subarrays-detection-i/"
-generated: "2026-12-05"
 ---
 
 # 3349. 检测相邻递增子数组 I

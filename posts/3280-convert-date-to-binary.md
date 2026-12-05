@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/convert-date-to-binary/"
-generated: "2026-12-05"
 ---
 
 # 3280. 将日期转换为二进制表示

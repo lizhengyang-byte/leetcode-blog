@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-mismatched-segments-between-two-strings/"
-generated: "2026-12-05"
 ---
 
 # 4106. 找出两个字符串的不匹配片段

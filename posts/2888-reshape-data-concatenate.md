@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/reshape-data-concatenate/"
-generated: "2026-12-05"
 ---
 
 # 2888. 重塑数据：连结

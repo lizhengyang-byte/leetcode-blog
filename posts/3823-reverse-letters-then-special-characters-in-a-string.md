@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["双指针", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reverse-letters-then-special-characters-in-a-string/"
-generated: "2026-12-05"
 ---
 
 # 3823. 反转一个字符串里的字母后反转特殊字符

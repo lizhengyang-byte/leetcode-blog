@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["栈", "树", "深度优先搜索", "Binary Search Tree", "链表", "二叉树", "双向链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/er-cha-sou-suo-shu-yu-shuang-xiang-lian-biao-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 155. 将二叉搜索树转化为排序的双向链表

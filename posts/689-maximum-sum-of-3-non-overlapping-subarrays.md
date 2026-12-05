@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-sum-of-3-non-overlapping-subarrays/"
-generated: "2026-12-05"
 ---
 
 # 689. 三个无重叠子数组的最大和

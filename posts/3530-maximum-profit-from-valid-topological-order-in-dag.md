@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "图", "拓扑排序", "数组", "动态规划", "位掩码"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-profit-from-valid-topological-order-in-dag/"
-generated: "2026-12-05"
 ---
 
 # 3530. 有向无环图中合法拓扑排序的最大利润

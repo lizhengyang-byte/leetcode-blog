@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/eliminate-maximum-number-of-monsters/"
-generated: "2026-12-05"
 ---
 
 # 1921. 消灭怪物的最大数量

@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数学", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-value-at-a-given-index-in-a-bounded-array/"
-generated: "2026-12-05"
 ---
 
 # 1802. 有界数组中指定下标处的最大值

@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "分治", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/xor-after-range-multiplication-queries-ii/"
-generated: "2026-12-05"
 ---
 
 # 3655. 区间乘法查询后的异或 II

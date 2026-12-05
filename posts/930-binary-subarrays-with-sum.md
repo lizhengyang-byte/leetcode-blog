@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/binary-subarrays-with-sum/"
-generated: "2026-12-05"
 ---
 
 # 930. 和相同的二元子数组

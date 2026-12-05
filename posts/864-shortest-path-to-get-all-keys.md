@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["位运算", "广度优先搜索", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-path-to-get-all-keys/"
-generated: "2026-12-05"
 ---
 
 # 864. 获取所有钥匙的最短路径

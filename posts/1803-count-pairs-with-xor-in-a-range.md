@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["位运算", "字典树", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-pairs-with-xor-in-a-range/"
-generated: "2026-12-05"
 ---
 
 # 1803. 统计异或值在范围内的数对有多少

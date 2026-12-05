@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["队列", "数组", "滑动窗口", "Monotonic Queue", "堆", "区间最值查询"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sliding-window-maximum/"
-generated: "2026-12-05"
 ---
 
 # 239. 滑动窗口最大值

@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "计数", "排序", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-harmonious-subsequence/"
-generated: "2026-12-05"
 ---
 
 # 594. 最长和谐子序列

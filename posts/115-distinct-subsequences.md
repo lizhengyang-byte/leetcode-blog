@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/distinct-subsequences/"
-generated: "2026-12-05"
 ---
 
 # 115. 不同的子序列

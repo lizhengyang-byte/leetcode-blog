@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "双指针", "二分查找", "前缀和", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/range-sum-of-sorted-subarray-sums/"
-generated: "2026-12-05"
 ---
 
 # 1508. 子数组和排序后的区间和

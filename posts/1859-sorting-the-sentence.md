@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "冒泡排序", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sorting-the-sentence/"
-generated: "2026-12-05"
 ---
 
 # 1859. 将句子排序

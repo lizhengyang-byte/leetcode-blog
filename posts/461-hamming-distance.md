@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/hamming-distance/"
-generated: "2026-12-05"
 ---
 
 # 461. 汉明距离

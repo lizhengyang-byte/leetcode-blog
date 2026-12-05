@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "贪心", "数组", "数学", "数论", "排序", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/apply-operations-to-maximize-score/"
-generated: "2026-12-05"
 ---
 
 # 2818. 操作使得分最大

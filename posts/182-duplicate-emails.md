@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/duplicate-emails/"
-generated: "2026-12-05"
 ---
 
 # 182. 查找重复的电子邮箱

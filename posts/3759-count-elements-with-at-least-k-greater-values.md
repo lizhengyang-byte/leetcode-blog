@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "分治", "快速选择", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-elements-with-at-least-k-greater-values/"
-generated: "2026-12-05"
 ---
 
 # 3759. 统计合格元素的数目

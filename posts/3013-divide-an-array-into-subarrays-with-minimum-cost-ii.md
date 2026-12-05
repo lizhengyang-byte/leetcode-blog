@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "滑动窗口", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/divide-an-array-into-subarrays-with-minimum-cost-ii/"
-generated: "2026-12-05"
 ---
 
 # 3013. 将数组分成最小总代价的子数组 II

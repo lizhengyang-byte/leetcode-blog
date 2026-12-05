@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["贪心", "线段树", "数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-total-subarray-value-ii/"
-generated: "2026-12-05"
 ---
 
 # 3691. 最大子数组总值 II

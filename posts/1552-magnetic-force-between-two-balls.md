@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/magnetic-force-between-two-balls/"
-generated: "2026-12-05"
 ---
 
 # 1552. 两球之间的磁力

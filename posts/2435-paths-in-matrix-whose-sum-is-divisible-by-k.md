@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/paths-in-matrix-whose-sum-is-divisible-by-k/"
-generated: "2026-12-05"
 ---
 
 # 2435. 矩阵中和能被 K 整除的路径

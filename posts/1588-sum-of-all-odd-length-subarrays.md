@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-all-odd-length-subarrays/"
-generated: "2026-12-05"
 ---
 
 # 1588. 所有奇数长度子数组的和

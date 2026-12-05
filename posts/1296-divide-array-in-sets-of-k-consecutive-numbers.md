@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/divide-array-in-sets-of-k-consecutive-numbers/"
-generated: "2026-12-05"
 ---
 
 # 1296. 划分数组为连续数字的集合

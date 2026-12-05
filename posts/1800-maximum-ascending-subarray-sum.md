@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-ascending-subarray-sum/"
-generated: "2026-12-05"
 ---
 
 # 1800. 最大升序子数组和

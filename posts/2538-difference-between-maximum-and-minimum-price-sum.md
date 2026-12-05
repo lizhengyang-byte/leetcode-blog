@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "数组", "动态规划", "树形 DP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/difference-between-maximum-and-minimum-price-sum/"
-generated: "2026-12-05"
 ---
 
 # 2538. 最大价值和与最小价值和的差值

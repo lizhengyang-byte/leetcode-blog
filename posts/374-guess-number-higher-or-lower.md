@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["二分查找", "交互"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/guess-number-higher-or-lower/"
-generated: "2026-12-05"
 ---
 
 # 374. 猜数字大小

@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-swaps-to-group-all-1s-together-ii/"
-generated: "2026-12-05"
 ---
 
 # 2134. 最少交换次数来组合所有的 1 II

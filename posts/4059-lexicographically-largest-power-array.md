@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-largest-power-array/"
-generated: "2026-12-05"
 ---
 
 # 4059. 字典序最大的答案数组

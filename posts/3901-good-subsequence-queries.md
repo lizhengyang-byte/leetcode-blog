@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["线段树", "数组", "数学", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/good-subsequence-queries/"
-generated: "2026-12-05"
 ---
 
 # 3901. 好子序列查询

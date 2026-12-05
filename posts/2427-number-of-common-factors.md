@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数学", "枚举", "最大公约数", "数论", "欧几里得算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-common-factors/"
-generated: "2026-12-05"
 ---
 
 # 2427. 公因子的数目

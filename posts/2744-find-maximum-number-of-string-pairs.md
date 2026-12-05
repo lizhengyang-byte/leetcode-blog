@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-maximum-number-of-string-pairs/"
-generated: "2026-12-05"
 ---
 
 # 2744. 最大字符串配对数目

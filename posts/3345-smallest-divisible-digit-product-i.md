@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数学", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-divisible-digit-product-i/"
-generated: "2026-12-05"
 ---
 
 # 3345. 最小可整除数位乘积 I

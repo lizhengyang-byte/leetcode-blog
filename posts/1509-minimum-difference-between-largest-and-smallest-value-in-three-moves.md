@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-difference-between-largest-and-smallest-value-in-three-moves/"
-generated: "2026-12-05"
 ---
 
 # 1509. 三次操作后最大值与最小值的最小差

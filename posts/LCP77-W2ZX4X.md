@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/W2ZX4X/"
-generated: "2026-12-05"
 ---
 
 # LCP 77. 符文储备

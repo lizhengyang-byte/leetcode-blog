@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/the-latest-login-in-2020/"
-generated: "2026-12-05"
 ---
 
 # 1890. 2020年最后一次登录

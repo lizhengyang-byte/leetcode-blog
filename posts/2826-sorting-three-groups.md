@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "二分查找", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sorting-three-groups/"
-generated: "2026-12-05"
 ---
 
 # 2826. 将三个组排序

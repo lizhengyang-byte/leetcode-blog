@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索", "设计", "Binary Search Tree", "字符串", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/serialize-and-deserialize-bst/"
-generated: "2026-12-05"
 ---
 
 # 449. 序列化和反序列化二叉搜索树

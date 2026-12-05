@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-sum-of-at-most-k-distinct-elements/"
-generated: "2026-12-05"
 ---
 
 # 3684. 至多 K 个不同元素的最大和

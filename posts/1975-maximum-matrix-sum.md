@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["贪心", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-matrix-sum/"
-generated: "2026-12-05"
 ---
 
 # 1975. 最大方阵和

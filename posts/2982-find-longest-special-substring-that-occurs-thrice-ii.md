@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["哈希表", "字符串", "二分查找", "计数", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-longest-special-substring-that-occurs-thrice-ii/"
-generated: "2026-12-05"
 ---
 
 # 2982. 找出出现至少三次的最长特殊子字符串 II

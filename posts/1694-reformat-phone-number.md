@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/reformat-phone-number/"
-generated: "2026-12-05"
 ---
 
 # 1694. 重新格式化电话号码

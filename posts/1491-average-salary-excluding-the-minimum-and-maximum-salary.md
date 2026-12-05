@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/average-salary-excluding-the-minimum-and-maximum-salary/"
-generated: "2026-12-05"
 ---
 
 # 1491. 去掉最低工资和最高工资后的工资平均值

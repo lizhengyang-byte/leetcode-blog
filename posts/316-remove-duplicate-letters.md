@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "贪心", "字符串", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-duplicate-letters/"
-generated: "2026-12-05"
 ---
 
 # 316. 去除重复字母

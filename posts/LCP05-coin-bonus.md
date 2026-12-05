@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树状数组", "线段树", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/coin-bonus/"
-generated: "2026-12-05"
 ---
 
 # LCP 05. 发 LeetCoin

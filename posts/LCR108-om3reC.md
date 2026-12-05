@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["广度优先搜索", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/om3reC/"
-generated: "2026-12-05"
 ---
 
 # LCR 108. 单词接龙

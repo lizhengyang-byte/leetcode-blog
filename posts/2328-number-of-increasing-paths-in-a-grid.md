@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["深度优先搜索", "广度优先搜索", "图", "拓扑排序", "记忆化", "数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-increasing-paths-in-a-grid/"
-generated: "2026-12-05"
 ---
 
 # 2328. 网格图中递增路径的数目

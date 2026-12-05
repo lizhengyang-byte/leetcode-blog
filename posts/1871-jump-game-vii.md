@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/jump-game-vii/"
-generated: "2026-12-05"
 ---
 
 # 1871. 跳跃游戏 VII

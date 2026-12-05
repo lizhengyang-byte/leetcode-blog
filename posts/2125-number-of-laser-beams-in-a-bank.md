@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数组", "数学", "字符串", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-laser-beams-in-a-bank/"
-generated: "2026-12-05"
 ---
 
 # 2125. 银行中的激光束数量

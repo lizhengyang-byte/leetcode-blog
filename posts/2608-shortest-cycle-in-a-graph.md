@@ -7,7 +7,6 @@ category: "图论"
 tags: ["广度优先搜索", "图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-cycle-in-a-graph/"
-generated: "2026-12-05"
 ---
 
 # 2608. 图中的最短环

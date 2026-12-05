@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-total-cost-to-make-arrays-unequal/"
-generated: "2026-12-05"
 ---
 
 # 2499. 让数组不相等的最小总代价

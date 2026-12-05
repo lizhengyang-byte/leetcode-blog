@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/ju-qing-hong-fa-shi-jian/"
-generated: "2026-12-05"
 ---
 
 # LCP 08. 剧情触发时间

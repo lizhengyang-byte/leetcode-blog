@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["记忆化", "数组", "哈希表", "二分查找", "动态规划", "矩阵", "有序集合", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-strictly-increasing-cells-in-a-matrix/"
-generated: "2026-12-05"
 ---
 
 # 2713. 矩阵中严格递增的单元格数

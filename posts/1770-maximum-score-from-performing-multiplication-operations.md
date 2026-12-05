@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-score-from-performing-multiplication-operations/"
-generated: "2026-12-05"
 ---
 
 # 1770. 执行乘法运算的最大分数

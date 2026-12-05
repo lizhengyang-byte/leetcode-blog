@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-word-equals-summation-of-two-words/"
-generated: "2026-12-05"
 ---
 
 # 1880. 检查某单词是否等于两单词之和

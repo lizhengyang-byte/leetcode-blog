@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/mirror-distance-of-an-integer/"
-generated: "2026-12-05"
 ---
 
 # 3783. 整数的镜像距离

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-write-the-letter-y-on-a-grid/"
-generated: "2026-12-05"
 ---
 
 # 3071. 在矩阵上写出字母 Y 所需的最少操作次数

@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "并查集", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-hamming-distance-after-swap-operations/"
-generated: "2026-12-05"
 ---
 
 # 1722. 执行交换操作后的最小汉明距离

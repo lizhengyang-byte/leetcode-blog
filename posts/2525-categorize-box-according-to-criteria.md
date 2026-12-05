@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/categorize-box-according-to-criteria/"
-generated: "2026-12-05"
 ---
 
 # 2525. 根据规则将箱子分类

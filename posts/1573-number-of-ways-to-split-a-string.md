@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-to-split-a-string/"
-generated: "2026-12-05"
 ---
 
 # 1573. 分割字符串的方案数

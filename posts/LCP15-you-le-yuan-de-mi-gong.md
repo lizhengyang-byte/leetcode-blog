@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "几何", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/you-le-yuan-de-mi-gong/"
-generated: "2026-12-05"
 ---
 
 # LCP 15. 游乐园的迷宫

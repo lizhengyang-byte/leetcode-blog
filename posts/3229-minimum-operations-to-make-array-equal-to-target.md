@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["栈", "贪心", "数组", "动态规划", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-array-equal-to-target/"
-generated: "2026-12-05"
 ---
 
 # 3229. 使数组等于目标数组所需的最少操作次数

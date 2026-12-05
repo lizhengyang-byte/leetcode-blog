@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["线段树", "数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-inversion-count-in-subarrays-of-fixed-length/"
-generated: "2026-12-05"
 ---
 
 # 3768. 固定长度子数组中的最小逆序对数目

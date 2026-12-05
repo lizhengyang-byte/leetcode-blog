@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["树", "Binary Search Tree", "数组", "分治", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/convert-sorted-array-to-binary-search-tree/"
-generated: "2026-12-05"
 ---
 
 # 108. 将有序数组转换为二叉搜索树

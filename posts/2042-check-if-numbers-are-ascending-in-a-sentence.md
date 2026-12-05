@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-numbers-are-ascending-in-a-sentence/"
-generated: "2026-12-05"
 ---
 
 # 2042. 检查句子中的数字是否递增

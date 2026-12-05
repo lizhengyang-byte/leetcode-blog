@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["栈", "数组", "双指针", "二分查找", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-subarray-to-be-removed-to-make-array-sorted/"
-generated: "2026-12-05"
 ---
 
 # 1574. 删除最短的子数组使剩余数组有序

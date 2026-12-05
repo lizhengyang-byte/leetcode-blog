@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "数组", "双指针", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-for-cutting-cake-i/"
-generated: "2026-12-05"
 ---
 
 # 3218. 切蛋糕的最小总开销 I

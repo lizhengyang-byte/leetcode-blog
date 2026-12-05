@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数组", "数学", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-product-of-three-elements-after-one-replacement/"
-generated: "2026-12-05"
 ---
 
 # 3732. 一次替换后的三元素最大乘积

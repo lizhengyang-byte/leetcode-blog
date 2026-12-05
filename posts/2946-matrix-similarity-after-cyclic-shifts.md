@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "矩阵", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/matrix-similarity-after-cyclic-shifts/"
-generated: "2026-12-05"
 ---
 
 # 2946. 循环移位后的矩阵相似检查

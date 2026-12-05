@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树", "深度优先搜索", "数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-subgraph-score-in-a-tree/"
-generated: "2026-12-05"
 ---
 
 # 3772. 树中子图的最大得分

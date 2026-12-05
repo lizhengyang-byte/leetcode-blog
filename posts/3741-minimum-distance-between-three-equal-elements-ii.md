@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-distance-between-three-equal-elements-ii/"
-generated: "2026-12-05"
 ---
 
 # 3741. 三个相等元素之间的最小距离 II

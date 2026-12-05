@@ -7,7 +7,6 @@ category: "图论"
 tags: ["深度优先搜索", "广度优先搜索", "图", "几何", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/detonate-the-maximum-bombs/"
-generated: "2026-12-05"
 ---
 
 # 2101. 引爆最多的炸弹

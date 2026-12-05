@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "数组", "双指针", "String Matching", "KMP 算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/form-array-by-concatenating-subarrays-of-another-array/"
-generated: "2026-12-05"
 ---
 
 # 1764. 通过连接另一个数组的子数组得到一个数组

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["哈希表", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-unique-characters-of-all-substrings-of-a-given-string/"
-generated: "2026-12-05"
 ---
 
 # 828. 统计子串中的唯一字符

@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "MySQL"
 source: "https://leetcode.cn/problems/average-time-of-process-per-machine/"
-generated: "2026-12-05"
 ---
 
 # 1661. 每台机器的进程平均运行时间

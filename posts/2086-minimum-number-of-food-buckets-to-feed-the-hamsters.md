@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/"
-generated: "2026-12-05"
 ---
 
 # 2086. 喂食仓鼠的最小食物桶数

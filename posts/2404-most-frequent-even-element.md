@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/most-frequent-even-element/"
-generated: "2026-12-05"
 ---
 
 # 2404. 出现最频繁的偶数元素

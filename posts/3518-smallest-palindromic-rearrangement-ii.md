@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "数学", "字符串", "组合数学", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-palindromic-rearrangement-ii/"
-generated: "2026-12-05"
 ---
 
 # 3518. 最小回文排列 II

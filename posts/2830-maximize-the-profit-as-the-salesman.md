@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "哈希表", "二分查找", "动态规划", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-the-profit-as-the-salesman/"
-generated: "2026-12-05"
 ---
 
 # 2830. 销售利润最大化

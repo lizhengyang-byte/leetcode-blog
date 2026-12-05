@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "哈希表", "数学", "动态规划", "位掩码", "计数", "数论", "筛法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/the-number-of-good-subsets/"
-generated: "2026-12-05"
 ---
 
 # 1994. 好子集的数目

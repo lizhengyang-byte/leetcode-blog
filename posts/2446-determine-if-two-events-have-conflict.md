@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/determine-if-two-events-have-conflict/"
-generated: "2026-12-05"
 ---
 
 # 2446. 判断两个事件是否存在冲突

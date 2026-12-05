@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/clear-digits/"
-generated: "2026-12-05"
 ---
 
 # 3174. 清除数字

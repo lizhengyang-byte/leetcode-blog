@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "动态规划", "位掩码"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-sufficient-team/"
-generated: "2026-12-05"
 ---
 
 # 1125. 最小的必要团队

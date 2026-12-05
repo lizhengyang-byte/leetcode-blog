@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["树", "动态规划", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/hSRGyL/"
-generated: "2026-12-05"
 ---
 
 # LCP 26. 导航装置

@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "桶排序", "有序集合", "排序", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/contains-duplicate-iii/"
-generated: "2026-12-05"
 ---
 
 # 220. 存在重复元素 III

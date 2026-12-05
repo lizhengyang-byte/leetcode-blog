@@ -7,7 +7,6 @@ category: "数学"
 tags: ["几何", "数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/queries-on-number-of-points-inside-a-circle/"
-generated: "2026-12-05"
 ---
 
 # 1828. 统计一个圆中点的数目

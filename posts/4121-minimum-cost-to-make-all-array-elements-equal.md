@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-make-all-array-elements-equal/"
-generated: "2026-12-05"
 ---
 
 # 4121. 使数组中所有元素相等的最小成本

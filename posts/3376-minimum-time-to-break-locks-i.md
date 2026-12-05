@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "广度优先搜索", "数组", "动态规划", "回溯", "位掩码"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-to-break-locks-i/"
-generated: "2026-12-05"
 ---
 
 # 3376. 破解锁的最少时间 I

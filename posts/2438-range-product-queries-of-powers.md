@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数组", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/range-product-queries-of-powers/"
-generated: "2026-12-05"
 ---
 
 # 2438. 二的幂数组中查询范围内的乘积

@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-all-k-distant-indices-in-an-array/"
-generated: "2026-12-05"
 ---
 
 # 2200. 找出数组中的所有 K 近邻下标

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-acquire-required-items/"
-generated: "2026-12-05"
 ---
 
 # 3789. 采购的最小花费

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-values-with-equally-spaced-occurrences-ii/"
-generated: "2026-12-05"
 ---
 
 # 4049. 统计等间距出现整数数目 II

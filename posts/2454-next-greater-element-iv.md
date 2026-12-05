@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["栈", "数组", "二分查找", "排序", "单调栈", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/next-greater-element-iv/"
-generated: "2026-12-05"
 ---
 
 # 2454. 下一个更大元素 IV

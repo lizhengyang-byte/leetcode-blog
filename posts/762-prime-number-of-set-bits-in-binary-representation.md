@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数学", "素性测试"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/prime-number-of-set-bits-in-binary-representation/"
-generated: "2026-12-05"
 ---
 
 # 762. 二进制表示中质数个计算置位

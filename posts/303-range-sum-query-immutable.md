@@ -7,7 +7,6 @@ category: "设计"
 tags: ["设计", "数组", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/range-sum-query-immutable/"
-generated: "2026-12-05"
 ---
 
 # 303. 区域和检索 - 数组不可变

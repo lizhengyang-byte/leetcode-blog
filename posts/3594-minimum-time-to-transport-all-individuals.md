@@ -7,7 +7,6 @@ category: "图论"
 tags: ["位运算", "图", "数组", "位掩码", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-to-transport-all-individuals/"
-generated: "2026-12-05"
 ---
 
 # 3594. 所有人渡河所需的最短时间

@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-time-to-reach-destination-in-directed-graph/"
-generated: "2026-12-05"
 ---
 
 # 3604. 有向图中到达终点的最少时间

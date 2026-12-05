@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "数学", "最大公约数", "数论", "素性测试", "筛法", "素数筛法", "质因数分解", "欧几里得算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/distinct-prime-factors-of-product-of-array/"
-generated: "2026-12-05"
 ---
 
 # 2521. 数组乘积中的不同质因数数目

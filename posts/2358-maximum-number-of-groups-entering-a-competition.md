@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数组", "数学", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-groups-entering-a-competition/"
-generated: "2026-12-05"
 ---
 
 # 2358. 分组的最大数量

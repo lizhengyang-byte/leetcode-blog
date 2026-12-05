@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximal-network-rank/"
-generated: "2026-12-05"
 ---
 
 # 1615. 最大网络秩

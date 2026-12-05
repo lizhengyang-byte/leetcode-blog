@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-sum-of-distinct-subarrays-with-length-k/"
-generated: "2026-12-05"
 ---
 
 # 2461. 长度为 K 子数组中的最大和

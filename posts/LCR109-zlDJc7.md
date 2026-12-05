@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["广度优先搜索", "数组", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/zlDJc7/"
-generated: "2026-12-05"
 ---
 
 # LCR 109. 打开转盘锁

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "脑筋急转弯", "数组", "数学", "博弈论", "零和博弈", "无偏博弈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/chalkboard-xor-game/"
-generated: "2026-12-05"
 ---
 
 # 810. 黑板异或游戏

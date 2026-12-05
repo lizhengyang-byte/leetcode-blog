@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "双指针", "枚举", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/recover-the-original-array/"
-generated: "2026-12-05"
 ---
 
 # 2122. 还原原数组

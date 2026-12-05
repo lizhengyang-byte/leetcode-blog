@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["贪心", "数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimized-maximum-of-products-distributed-to-any-store/"
-generated: "2026-12-05"
 ---
 
 # 2064. 分配给商店的最多商品的最小值

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "矩阵", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-path-intersection-sum-in-a-grid/"
-generated: "2026-12-05"
 ---
 
 # 3938. 矩阵中最大共享路径和

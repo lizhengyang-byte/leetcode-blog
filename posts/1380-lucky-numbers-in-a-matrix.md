@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lucky-numbers-in-a-matrix/"
-generated: "2026-12-05"
 ---
 
 # 1380. 矩阵中的幸运数

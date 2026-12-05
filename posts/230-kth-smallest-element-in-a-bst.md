@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "Binary Search Tree", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/kth-smallest-element-in-a-bst/"
-generated: "2026-12-05"
 ---
 
 # 230. 二叉搜索树中第 K 小的元素

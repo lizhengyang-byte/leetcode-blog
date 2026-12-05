@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串", "数论", "String Matching"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/repeated-string-match-ii/"
-generated: "2026-12-05"
 ---
 
 # 4105. 重复字符串匹配 II

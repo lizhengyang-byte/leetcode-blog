@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-peaks/"
-generated: "2026-12-05"
 ---
 
 # 2951. 找出峰值

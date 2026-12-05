@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "哈希表", "字符串", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-points-inside-the-square/"
-generated: "2026-12-05"
 ---
 
 # 3143. 正方形中的最多点数

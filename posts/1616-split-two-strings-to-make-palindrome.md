@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/split-two-strings-to-make-palindrome/"
-generated: "2026-12-05"
 ---
 
 # 1616. 分割两个字符串得到回文串

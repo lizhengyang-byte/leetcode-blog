@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "广度优先搜索"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/n-ary-tree-level-order-traversal/"
-generated: "2026-12-05"
 ---
 
 # 429. N 叉树的层序遍历

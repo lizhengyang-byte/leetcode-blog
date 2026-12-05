@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "拓扑排序", "数组", "有向无环图", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/strange-printer-ii/"
-generated: "2026-12-05"
 ---
 
 # 1591. 奇怪的打印机 II

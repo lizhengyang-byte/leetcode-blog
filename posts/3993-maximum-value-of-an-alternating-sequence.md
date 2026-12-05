@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-value-of-an-alternating-sequence/"
-generated: "2026-12-05"
 ---
 
 # 3993. 交替数列的最大元素

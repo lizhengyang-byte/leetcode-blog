@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-median-of-array-equal-to-k/"
-generated: "2026-12-05"
 ---
 
 # 3107. 使数组中位数等于 K 的最少操作数

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["图", "拓扑排序", "记忆化", "Minimax", "数组", "数学", "动态规划", "博弈论", "矩阵", "零和博弈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/cat-and-mouse-ii/"
-generated: "2026-12-05"
 ---
 
 # 1728. 猫和老鼠 II

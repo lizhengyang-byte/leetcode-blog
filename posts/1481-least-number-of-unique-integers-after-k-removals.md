@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "计数", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/least-number-of-unique-integers-after-k-removals/"
-generated: "2026-12-05"
 ---
 
 # 1481. 不同整数的最少数目

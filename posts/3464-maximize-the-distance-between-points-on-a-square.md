@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["几何", "数组", "数学", "二分查找", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximize-the-distance-between-points-on-a-square/"
-generated: "2026-12-05"
 ---
 
 # 3464. 正方形上的点之间的最大距离

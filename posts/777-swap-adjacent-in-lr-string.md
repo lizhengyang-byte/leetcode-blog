@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/swap-adjacent-in-lr-string/"
-generated: "2026-12-05"
 ---
 
 # 777. 在 LR 字符串中交换相邻字符

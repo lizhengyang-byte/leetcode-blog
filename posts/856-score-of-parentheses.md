@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "字符串", "括号序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/score-of-parentheses/"
-generated: "2026-12-05"
 ---
 
 # 856. 括号的分数

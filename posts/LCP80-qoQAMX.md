@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/qoQAMX/"
-generated: "2026-12-05"
 ---
 
 # LCP 80. 生物进化录

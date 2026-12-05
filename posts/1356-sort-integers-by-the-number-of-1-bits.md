@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数组", "计数", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sort-integers-by-the-number-of-1-bits/"
-generated: "2026-12-05"
 ---
 
 # 1356. 根据数字二进制下 1 的数目排序

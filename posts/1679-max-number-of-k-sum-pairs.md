@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "双指针", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/max-number-of-k-sum-pairs/"
-generated: "2026-12-05"
 ---
 
 # 1679. K 和数对的最大数目

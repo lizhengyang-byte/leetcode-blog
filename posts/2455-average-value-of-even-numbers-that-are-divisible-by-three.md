@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/average-value-of-even-numbers-that-are-divisible-by-three/"
-generated: "2026-12-05"
 ---
 
 # 2455. 可被三整除的偶数的平均值

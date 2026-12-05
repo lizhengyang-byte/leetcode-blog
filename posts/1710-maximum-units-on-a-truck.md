@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-units-on-a-truck/"
-generated: "2026-12-05"
 ---
 
 # 1710. 卡车上的最大单元数

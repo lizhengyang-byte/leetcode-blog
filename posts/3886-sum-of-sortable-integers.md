@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "数学", "枚举", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-sortable-integers/"
-generated: "2026-12-05"
 ---
 
 # 3886. 可排序整数求和

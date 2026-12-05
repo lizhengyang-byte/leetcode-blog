@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "前缀和", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-all-array-elements-equal/"
-generated: "2026-12-05"
 ---
 
 # 2602. 使数组元素全部相等的最少操作次数

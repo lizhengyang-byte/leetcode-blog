@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "背包问题", "完全背包"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/form-largest-integer-with-digits-that-add-up-to-target/"
-generated: "2026-12-05"
 ---
 
 # 1449. 数位成本和为目标值的最大数字

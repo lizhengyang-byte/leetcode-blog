@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "双指针", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/squares-of-a-sorted-array/"
-generated: "2026-12-05"
 ---
 
 # 977. 有序数组的平方

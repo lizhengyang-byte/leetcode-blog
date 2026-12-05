@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/valid-elements-in-an-array/"
-generated: "2026-12-05"
 ---
 
 # 3912. 数组中的有效元素

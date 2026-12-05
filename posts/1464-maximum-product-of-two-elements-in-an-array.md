@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["数组", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-product-of-two-elements-in-an-array/"
-generated: "2026-12-05"
 ---
 
 # 1464. 数组中两元素的最大乘积

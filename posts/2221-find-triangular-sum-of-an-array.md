@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "组合数学", "数论", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-triangular-sum-of-an-array/"
-generated: "2026-12-05"
 ---
 
 # 2221. 数组的三角和

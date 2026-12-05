@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/total-score-of-dungeon-runs/"
-generated: "2026-12-05"
 ---
 
 # 3771. 探索地牢的得分

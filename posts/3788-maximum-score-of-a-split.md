@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-score-of-a-split/"
-generated: "2026-12-05"
 ---
 
 # 3788. 分割的最大得分

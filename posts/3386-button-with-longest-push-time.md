@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/button-with-longest-push-time/"
-generated: "2026-12-05"
 ---
 
 # 3386. 按下时间最长的按钮

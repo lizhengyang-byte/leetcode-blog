@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["位运算", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/apply-bitwise-operations-to-make-strings-equal/"
-generated: "2026-12-05"
 ---
 
 # 2546. 执行逐位运算使字符串相等

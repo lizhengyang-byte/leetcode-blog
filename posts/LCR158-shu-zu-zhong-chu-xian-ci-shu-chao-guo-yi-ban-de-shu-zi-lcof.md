@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "哈希表", "分治", "计数", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shu-zu-zhong-chu-xian-ci-shu-chao-guo-yi-ban-de-shu-zi-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 158. 库存管理 II

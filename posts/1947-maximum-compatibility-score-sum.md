@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "动态规划", "回溯", "位掩码", "匈牙利算法", "二分图", "图的匹配", "最小费用流", "SSP 算法", "完美匹配", "网络流"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-compatibility-score-sum/"
-generated: "2026-12-05"
 ---
 
 # 1947. 最大兼容性评分和

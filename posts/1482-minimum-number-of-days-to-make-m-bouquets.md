@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-days-to-make-m-bouquets/"
-generated: "2026-12-05"
 ---
 
 # 1482. 制作 m 束花所需的最少天数

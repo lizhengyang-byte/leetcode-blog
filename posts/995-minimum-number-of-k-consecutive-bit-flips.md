@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["位运算", "队列", "数组", "前缀和", "滑动窗口", "Brute-Force Search"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-k-consecutive-bit-flips/"
-generated: "2026-12-05"
 ---
 
 # 995. K 连续位的最小翻转次数

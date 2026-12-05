@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "动态规划", "回溯", "位掩码", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-moves-to-spread-stones-over-grid/"
-generated: "2026-12-05"
 ---
 
 # 2850. 将石头分散到网格图的最少移动次数

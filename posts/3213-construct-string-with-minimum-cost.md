@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "字符串", "动态规划", "后缀数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/construct-string-with-minimum-cost/"
-generated: "2026-12-05"
 ---
 
 # 3213. 最小代价构造字符串

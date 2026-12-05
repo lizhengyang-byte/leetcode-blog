@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-operations-to-reinitialize-a-permutation/"
-generated: "2026-12-05"
 ---
 
 # 1806. 还原排列的最少操作步数

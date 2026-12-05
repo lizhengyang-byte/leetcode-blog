@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "数学", "动态规划", "最大公约数", "数论", "欧几里得算法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-number-of-subsequences-with-equal-gcd/"
-generated: "2026-12-05"
 ---
 
 # 3336. 最大公约数相等的子序列数量

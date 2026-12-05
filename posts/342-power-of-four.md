@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "递归", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/power-of-four/"
-generated: "2026-12-05"
 ---
 
 # 342. 4的幂

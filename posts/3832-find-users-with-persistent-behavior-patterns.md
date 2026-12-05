@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "MySQL"
 source: "https://leetcode.cn/problems/find-users-with-persistent-behavior-patterns/"
-generated: "2026-12-05"
 ---
 
 # 3832. 查找具有持续行为模式的用户

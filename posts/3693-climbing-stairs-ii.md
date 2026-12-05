@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/climbing-stairs-ii/"
-generated: "2026-12-05"
 ---
 
 # 3693. 爬楼梯 II

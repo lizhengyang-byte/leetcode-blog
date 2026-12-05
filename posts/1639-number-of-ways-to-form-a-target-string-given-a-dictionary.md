@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-ways-to-form-a-target-string-given-a-dictionary/"
-generated: "2026-12-05"
 ---
 
 # 1639. 通过给定词典构造目标字符串的方案数

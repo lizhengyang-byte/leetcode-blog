@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "回溯", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/path-with-maximum-gold/"
-generated: "2026-12-05"
 ---
 
 # 1219. 黄金矿工

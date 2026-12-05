@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-consistent-subarrays-ii/"
-generated: "2026-12-05"
 ---
 
 # 4114. 统计一致子数组数目 II

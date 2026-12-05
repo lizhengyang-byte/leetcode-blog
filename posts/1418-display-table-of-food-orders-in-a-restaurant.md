@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "字符串", "有序集合", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/display-table-of-food-orders-in-a-restaurant/"
-generated: "2026-12-05"
 ---
 
 # 1418. 点菜展示表

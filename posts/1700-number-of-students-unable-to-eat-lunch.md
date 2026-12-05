@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "队列", "数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-students-unable-to-eat-lunch/"
-generated: "2026-12-05"
 ---
 
 # 1700. 无法吃午餐的学生数量

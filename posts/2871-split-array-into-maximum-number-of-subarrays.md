@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/split-array-into-maximum-number-of-subarrays/"
-generated: "2026-12-05"
 ---
 
 # 2871. 将数组分割成最多数目的子数组

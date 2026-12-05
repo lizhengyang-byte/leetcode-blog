@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "动态规划", "位掩码", "矩阵", "最小割", "二分图", "最大流", "图的匹配", "最大匹配", "Edmonds–Karp 算法", "Dinic 算法", "MPM 算法", "Push-Relabel 算法", "网络流"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-students-taking-exam/"
-generated: "2026-12-05"
 ---
 
 # 1349. 参加考试的最大学生数

@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "矩阵", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-spending-after-buying-items/"
-generated: "2026-12-05"
 ---
 
 # 2931. 购买物品的最大开销

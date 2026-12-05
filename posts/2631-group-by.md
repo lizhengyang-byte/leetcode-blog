@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/group-by/"
-generated: "2026-12-05"
 ---
 
 # 2631. 分组

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "矩阵", "数论"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/prime-in-diagonal/"
-generated: "2026-12-05"
 ---
 
 # 2614. 对角线上的质数

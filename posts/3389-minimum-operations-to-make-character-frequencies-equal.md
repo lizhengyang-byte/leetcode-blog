@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["哈希表", "字符串", "动态规划", "计数", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-character-frequencies-equal/"
-generated: "2026-12-05"
 ---
 
 # 3389. 使字符频率相等的最少操作次数

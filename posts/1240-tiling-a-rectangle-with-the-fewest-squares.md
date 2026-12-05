@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/tiling-a-rectangle-with-the-fewest-squares/"
-generated: "2026-12-05"
 ---
 
 # 1240. 铺瓷砖

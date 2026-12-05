@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-distances/"
-generated: "2026-12-05"
 ---
 
 # 2615. 等值距离和

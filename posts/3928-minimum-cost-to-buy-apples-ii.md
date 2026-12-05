@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "数组", "最短路", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-cost-to-buy-apples-ii/"
-generated: "2026-12-05"
 ---
 
 # 3928. 购买苹果的最低成本 II

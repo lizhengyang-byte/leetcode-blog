@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/create-hello-world-function/"
-generated: "2026-12-05"
 ---
 
 # 2667. 创建 Hello World 函数

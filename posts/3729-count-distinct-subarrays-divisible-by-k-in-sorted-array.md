@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-distinct-subarrays-divisible-by-k-in-sorted-array/"
-generated: "2026-12-05"
 ---
 
 # 3729. 统计有序数组中可被 K 整除的子数组数量

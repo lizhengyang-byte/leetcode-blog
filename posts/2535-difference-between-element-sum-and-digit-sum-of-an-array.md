@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/difference-between-element-sum-and-digit-sum-of-an-array/"
-generated: "2026-12-05"
 ---
 
 # 2535. 数组元素和与数字和的绝对差

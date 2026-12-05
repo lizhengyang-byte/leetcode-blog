@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["双指针", "字符串", "Lyndon 分解"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/last-substring-in-lexicographical-order/"
-generated: "2026-12-05"
 ---
 
 # 1163. 按字典序排在最后的子串

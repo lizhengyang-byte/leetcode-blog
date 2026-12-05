@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-subarray-sum-with-length-divisible-by-k/"
-generated: "2026-12-05"
 ---
 
 # 3381. 长度可被 K 整除的子数组的最大元素和

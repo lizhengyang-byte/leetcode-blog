@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/IDBivT/"
-generated: "2026-12-05"
 ---
 
 # LCR 085. 括号生成

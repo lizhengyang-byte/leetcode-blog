@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-operations-to-move-ones-to-the-end/"
-generated: "2026-12-05"
 ---
 
 # 3228. 将 1 移动到末尾的最大操作次数

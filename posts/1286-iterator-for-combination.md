@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["设计", "字符串", "回溯", "迭代器"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/iterator-for-combination/"
-generated: "2026-12-05"
 ---
 
 # 1286. 字母组合迭代器

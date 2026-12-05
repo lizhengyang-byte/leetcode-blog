@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["递归", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/zheng-ze-biao-da-shi-pi-pei-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 137. 模糊搜索验证

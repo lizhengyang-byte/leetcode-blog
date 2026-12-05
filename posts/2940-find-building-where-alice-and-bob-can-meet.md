@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["栈", "树状数组", "线段树", "数组", "二分查找", "单调栈", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-building-where-alice-and-bob-can-meet/"
-generated: "2026-12-05"
 ---
 
 # 2940. 找到 Alice 和 Bob 可以相遇的建筑

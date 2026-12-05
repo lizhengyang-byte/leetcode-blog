@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["树状数组", "线段树", "数组", "分治", "有序集合", "排序", "扫描线", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/the-skyline-problem/"
-generated: "2026-12-05"
 ---
 
 # 218. 天际线问题

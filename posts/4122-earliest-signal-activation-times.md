@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/earliest-signal-activation-times/"
-generated: "2026-12-05"
 ---
 
 # 4122. 信号激活的最早时刻

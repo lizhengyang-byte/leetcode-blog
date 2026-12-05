@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["贪心", "数组", "矩阵", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/stamping-the-grid/"
-generated: "2026-12-05"
 ---
 
 # 2132. 用邮票贴满网格图

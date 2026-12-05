@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/monthly-transactions-i/"
-generated: "2026-12-05"
 ---
 
 # 1193. 每月交易 I

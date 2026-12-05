@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["树状数组", "线段树", "数组", "二分查找", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-subarrays-with-distant-sums/"
-generated: "2026-12-05"
 ---
 
 # 4051. 统计遥远子数组的数目

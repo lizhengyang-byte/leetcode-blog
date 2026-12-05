@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-visible-people-in-a-queue/"
-generated: "2026-12-05"
 ---
 
 # 1944. 队列中可以看到的人数

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["队列", "哈希表", "字符串", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/first-unique-character-in-a-string/"
-generated: "2026-12-05"
 ---
 
 # 387. 字符串中的第一个唯一字符

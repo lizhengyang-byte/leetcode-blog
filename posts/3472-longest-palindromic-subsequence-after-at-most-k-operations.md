@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-palindromic-subsequence-after-at-most-k-operations/"
-generated: "2026-12-05"
 ---
 
 # 3472. 至多 K 次操作后的最长回文子序列

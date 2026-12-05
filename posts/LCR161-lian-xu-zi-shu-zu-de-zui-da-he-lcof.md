@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "分治", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lian-xu-zi-shu-zu-de-zui-da-he-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 161. 连续天数的最高销售额

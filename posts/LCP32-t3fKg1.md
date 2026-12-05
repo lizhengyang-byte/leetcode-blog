@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/t3fKg1/"
-generated: "2026-12-05"
 ---
 
 # LCP 32. 批量处理任务

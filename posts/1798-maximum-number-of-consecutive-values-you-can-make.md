@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["贪心", "数组", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-consecutive-values-you-can-make/"
-generated: "2026-12-05"
 ---
 
 # 1798. 你能构造出连续值的最大数目

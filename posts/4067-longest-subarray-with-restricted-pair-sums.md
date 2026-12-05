@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-subarray-with-restricted-pair-sums/"
-generated: "2026-12-05"
 ---
 
 # 4067. 数对和受限的最长子数组

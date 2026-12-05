@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数组", "数学", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-range-ii/"
-generated: "2026-12-05"
 ---
 
 # 910. 最小差值 II

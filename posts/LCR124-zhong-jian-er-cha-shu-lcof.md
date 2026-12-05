@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["树", "数组", "哈希表", "分治", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/zhong-jian-er-cha-shu-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 124. 推理二叉树

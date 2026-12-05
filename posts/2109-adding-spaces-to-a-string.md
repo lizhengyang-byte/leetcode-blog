@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数组", "双指针", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/adding-spaces-to-a-string/"
-generated: "2026-12-05"
 ---
 
 # 2109. 向字符串添加空格

@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "广度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/cong-shang-dao-xia-da-yin-er-cha-shu-ii-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 150. 彩灯装饰记录 II

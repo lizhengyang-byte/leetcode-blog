@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-every-element-palindromic/"
-generated: "2026-12-05"
 ---
 
 # 4053. 使每个元素变为回文数的最少操作次数

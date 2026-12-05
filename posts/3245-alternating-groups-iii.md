@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树状数组", "数组", "有序集合"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/alternating-groups-iii/"
-generated: "2026-12-05"
 ---
 
 # 3245. 交替组 III

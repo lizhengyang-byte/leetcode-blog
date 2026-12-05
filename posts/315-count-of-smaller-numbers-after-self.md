@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["树状数组", "线段树", "数组", "二分查找", "分治", "有序集合", "树堆", "归并排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-of-smaller-numbers-after-self/"
-generated: "2026-12-05"
 ---
 
 # 315. 计算右侧小于当前元素的个数

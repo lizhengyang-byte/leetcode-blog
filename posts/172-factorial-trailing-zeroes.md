@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/factorial-trailing-zeroes/"
-generated: "2026-12-05"
 ---
 
 # 172. 阶乘后的零

@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["贪心", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/max-increase-to-keep-city-skyline/"
-generated: "2026-12-05"
 ---
 
 # 807. 保持城市天际线

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["栈", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/make-the-string-great/"
-generated: "2026-12-05"
 ---
 
 # 1544. 整理字符串

@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/alternating-groups-i/"
-generated: "2026-12-05"
 ---
 
 # 3206. 交替组 I

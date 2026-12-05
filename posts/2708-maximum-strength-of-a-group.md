@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["贪心", "位运算", "数组", "动态规划", "回溯", "枚举", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-strength-of-a-group/"
-generated: "2026-12-05"
 ---
 
 # 2708. 一个小组的最大实力值

@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "数组", "回溯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-path-quality-of-a-graph/"
-generated: "2026-12-05"
 ---
 
 # 2065. 最大化一张图中的路径价值

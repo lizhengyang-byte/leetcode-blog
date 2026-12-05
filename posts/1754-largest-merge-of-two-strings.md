@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-merge-of-two-strings/"
-generated: "2026-12-05"
 ---
 
 # 1754. 构造字典序最大的合并字符串

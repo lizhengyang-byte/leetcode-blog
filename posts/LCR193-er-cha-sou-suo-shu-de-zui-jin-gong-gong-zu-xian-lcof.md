@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "Binary Search Tree", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/er-cha-sou-suo-shu-de-zui-jin-gong-gong-zu-xian-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 193. 二叉搜索树的最近公共祖先

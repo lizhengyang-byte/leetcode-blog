@@ -7,7 +7,6 @@ category: "图论"
 tags: ["并查集", "图"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-max-number-of-edges-to-keep-graph-fully-traversable/"
-generated: "2026-12-05"
 ---
 
 # 1579. 保证图可完全遍历

@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "设计", "数组", "链表", "数据流", "双向链表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-browser-history/"
-generated: "2026-12-05"
 ---
 
 # 1472. 设计浏览器历史记录

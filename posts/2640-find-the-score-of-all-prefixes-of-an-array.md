@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-score-of-all-prefixes-of-an-array/"
-generated: "2026-12-05"
 ---
 
 # 2640. 一个数组所有前缀的分数

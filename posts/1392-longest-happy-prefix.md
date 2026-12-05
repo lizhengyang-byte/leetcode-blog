@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["字符串", "String Matching", "哈希函数", "滚动哈希", "KMP 算法", "扩展 KMP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-happy-prefix/"
-generated: "2026-12-05"
 ---
 
 # 1392. 最长快乐前缀

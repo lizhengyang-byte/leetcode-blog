@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "贪心", "数组", "单调栈"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-most-competitive-subsequence/"
-generated: "2026-12-05"
 ---
 
 # 1673. 找出最具竞争力的子序列

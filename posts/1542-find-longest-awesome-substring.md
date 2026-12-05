@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["位运算", "哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-longest-awesome-substring/"
-generated: "2026-12-05"
 ---
 
 # 1542. 找出最长的超赞子字符串

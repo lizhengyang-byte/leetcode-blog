@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "动态规划", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-paths-with-the-given-xor-value/"
-generated: "2026-12-05"
 ---
 
 # 3393. 统计异或值为给定值的路径数目

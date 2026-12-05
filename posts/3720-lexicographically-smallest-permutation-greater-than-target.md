@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "哈希表", "字符串", "计数", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/lexicographically-smallest-permutation-greater-than-target/"
-generated: "2026-12-05"
 ---
 
 # 3720. 大于目标字符串的最小字典序排列

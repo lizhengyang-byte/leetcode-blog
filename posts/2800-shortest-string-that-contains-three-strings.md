@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-string-that-contains-three-strings/"
-generated: "2026-12-05"
 ---
 
 # 2800. 包含三个字符串的最短字符串

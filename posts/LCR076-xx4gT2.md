@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "分治", "快速选择", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/xx4gT2/"
-generated: "2026-12-05"
 ---
 
 # LCR 076. 数组中的第 K 个最大元素

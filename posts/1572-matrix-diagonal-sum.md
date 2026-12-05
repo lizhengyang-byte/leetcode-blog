@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/matrix-diagonal-sum/"
-generated: "2026-12-05"
 ---
 
 # 1572. 矩阵对角线元素的和

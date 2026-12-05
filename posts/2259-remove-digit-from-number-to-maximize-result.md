@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-digit-from-number-to-maximize-result/"
-generated: "2026-12-05"
 ---
 
 # 2259. 移除指定数字得到的最大结果

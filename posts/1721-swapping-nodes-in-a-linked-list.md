@@ -7,7 +7,6 @@ category: "链表与指针"
 tags: ["链表", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/swapping-nodes-in-a-linked-list/"
-generated: "2026-12-05"
 ---
 
 # 1721. 交换链表中的节点

@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["贪心", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-operations-to-make-columns-strictly-increasing/"
-generated: "2026-12-05"
 ---
 
 # 3402. 使每一列严格递增的最少操作次数

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/NUPfPr/"
-generated: "2026-12-05"
 ---
 
 # LCR 101. 分割等和子集

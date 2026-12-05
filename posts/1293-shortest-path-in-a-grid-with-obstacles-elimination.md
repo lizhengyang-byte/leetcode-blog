@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["广度优先搜索", "数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-path-in-a-grid-with-obstacles-elimination/"
-generated: "2026-12-05"
 ---
 
 # 1293. 网格中的最短路径

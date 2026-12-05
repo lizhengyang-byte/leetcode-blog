@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "双指针", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-distinct-averages/"
-generated: "2026-12-05"
 ---
 
 # 2465. 不同的平均值数目

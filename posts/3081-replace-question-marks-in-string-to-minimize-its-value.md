@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "哈希表", "字符串", "计数", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/replace-question-marks-in-string-to-minimize-its-value/"
-generated: "2026-12-05"
 ---
 
 # 3081. 替换字符串中的问号使分数最小

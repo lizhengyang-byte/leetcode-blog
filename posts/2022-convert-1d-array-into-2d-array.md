@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/convert-1d-array-into-2d-array/"
-generated: "2026-12-05"
 ---
 
 # 2022. 将一维数组转变成二维数组

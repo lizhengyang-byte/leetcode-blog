@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "树", "深度优先搜索", "记忆化", "数组", "动态规划", "树形 DP"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-points-after-collecting-coins-from-all-nodes/"
-generated: "2026-12-05"
 ---
 
 # 2920. 收集所有金币可获得的最大积分

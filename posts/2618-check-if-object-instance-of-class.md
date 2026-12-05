@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "JavaScript"
 source: "https://leetcode.cn/problems/check-if-object-instance-of-class/"
-generated: "2026-12-05"
 ---
 
 # 2618. 检查是否是类的对象实例

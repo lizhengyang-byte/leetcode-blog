@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/element-appearing-more-than-25-in-sorted-array/"
-generated: "2026-12-05"
 ---
 
 # 1287. 有序数组中出现次数超过25%的元素

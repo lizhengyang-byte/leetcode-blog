@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/detect-capital/"
-generated: "2026-12-05"
 ---
 
 # 520. 检测大写字母

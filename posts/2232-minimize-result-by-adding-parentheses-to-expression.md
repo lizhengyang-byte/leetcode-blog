@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimize-result-by-adding-parentheses-to-expression/"
-generated: "2026-12-05"
 ---
 
 # 2232. 向表达式添加括号后的最小结果

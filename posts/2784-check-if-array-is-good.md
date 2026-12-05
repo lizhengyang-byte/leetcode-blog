@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-array-is-good/"
-generated: "2026-12-05"
 ---
 
 # 2784. 检查数组是否是好的

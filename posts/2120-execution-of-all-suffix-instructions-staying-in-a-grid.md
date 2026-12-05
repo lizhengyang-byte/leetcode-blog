@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/execution-of-all-suffix-instructions-staying-in-a-grid/"
-generated: "2026-12-05"
 ---
 
 # 2120. 执行所有后缀指令

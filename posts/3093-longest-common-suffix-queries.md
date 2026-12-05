@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["字典树", "数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-common-suffix-queries/"
-generated: "2026-12-05"
 ---
 
 # 3093. 最长公共后缀查询

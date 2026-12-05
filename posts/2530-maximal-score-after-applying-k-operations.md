@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximal-score-after-applying-k-operations/"
-generated: "2026-12-05"
 ---
 
 # 2530. 执行 K 次操作后的最大分数

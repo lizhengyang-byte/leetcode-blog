@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "字符串", "分治", "快速选择", "基数排序", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/query-kth-smallest-trimmed-number/"
-generated: "2026-12-05"
 ---
 
 # 2343. 裁剪数字后查询第 K 小的数字

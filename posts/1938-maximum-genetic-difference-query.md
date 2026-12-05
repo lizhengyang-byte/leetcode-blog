@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["位运算", "深度优先搜索", "字典树", "数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-genetic-difference-query/"
-generated: "2026-12-05"
 ---
 
 # 1938. 查询最大基因差

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-number-of-ways-to-place-houses/"
-generated: "2026-12-05"
 ---
 
 # 2320. 统计放置房子的方式数

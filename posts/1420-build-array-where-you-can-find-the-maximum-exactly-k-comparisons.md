@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["动态规划", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/build-array-where-you-can-find-the-maximum-exactly-k-comparisons/"
-generated: "2026-12-05"
 ---
 
 # 1420. 生成数组

@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-minimum-area-to-cover-all-ones-i/"
-generated: "2026-12-05"
 ---
 
 # 3195. 包含所有 1 的最小矩形面积 I

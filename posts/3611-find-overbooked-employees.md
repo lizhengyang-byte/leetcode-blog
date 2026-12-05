@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-overbooked-employees/"
-generated: "2026-12-05"
 ---
 
 # 3611. 查找超预订员工

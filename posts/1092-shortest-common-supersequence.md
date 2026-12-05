@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["字符串", "动态规划", "最长公共子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shortest-common-supersequence/"
-generated: "2026-12-05"
 ---
 
 # 1092. 最短公共超序列

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "二分查找", "动态规划", "排序", "最长上升子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/make-array-strictly-increasing/"
-generated: "2026-12-05"
 ---
 
 # 1187. 使数组严格递增

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["贪心", "数组", "数学", "多边形", "排序", "快速排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-perimeter-triangle/"
-generated: "2026-12-05"
 ---
 
 # 976. 三角形的最大周长

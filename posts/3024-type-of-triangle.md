@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "多边形", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/type-of-triangle/"
-generated: "2026-12-05"
 ---
 
 # 3024. 三角形类型

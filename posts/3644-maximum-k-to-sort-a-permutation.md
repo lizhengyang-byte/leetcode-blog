@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-k-to-sort-a-permutation/"
-generated: "2026-12-05"
 ---
 
 # 3644. 排序排列

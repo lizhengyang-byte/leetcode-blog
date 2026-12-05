@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["位运算", "数组", "哈希表", "动态规划", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/make-the-xor-of-all-segments-equal-to-zero/"
-generated: "2026-12-05"
 ---
 
 # 1787. 使所有区间的异或结果为零

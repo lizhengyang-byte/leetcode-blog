@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/remove-duplicates-from-sorted-array/"
-generated: "2026-12-05"
 ---
 
 # 26. 删除有序数组中的重复项

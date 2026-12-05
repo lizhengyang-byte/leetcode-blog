@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "排序", "快速排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/merge-intervals/"
-generated: "2026-12-05"
 ---
 
 # 56. 合并区间

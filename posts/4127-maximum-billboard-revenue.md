@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-billboard-revenue/"
-generated: "2026-12-05"
 ---
 
 # 4127. 最大广告牌收益

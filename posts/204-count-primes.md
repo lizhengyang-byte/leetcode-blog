@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["数组", "数学", "枚举", "数论", "素性测试", "筛法", "素数筛法"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-primes/"
-generated: "2026-12-05"
 ---
 
 # 204. 计数质数

@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-prefix-removal-to-make-array-strictly-increasing/"
-generated: "2026-12-05"
 ---
 
 # 3818. 移除前缀使数组严格递增

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/smallest-absent-positive-greater-than-average/"
-generated: "2026-12-05"
 ---
 
 # 3678. 大于平均值的最小未出现正整数

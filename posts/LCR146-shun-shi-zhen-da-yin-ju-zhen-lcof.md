@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shun-shi-zhen-da-yin-ju-zhen-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 146. 螺旋遍历二维数组

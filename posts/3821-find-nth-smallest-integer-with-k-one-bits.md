@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数学", "组合数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-nth-smallest-integer-with-k-one-bits/"
-generated: "2026-12-05"
 ---
 
 # 3821. 二进制中恰好K个1的第N小整数

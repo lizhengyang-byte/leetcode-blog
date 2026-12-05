@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划", "最长公共子序列"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/uncrossed-lines/"
-generated: "2026-12-05"
 ---
 
 # 1035. 不相交的线

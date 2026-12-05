@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-unequal-adjacent-groups-subsequence-ii/"
-generated: "2026-12-05"
 ---
 
 # 2901. 最长相邻不相等子序列 II

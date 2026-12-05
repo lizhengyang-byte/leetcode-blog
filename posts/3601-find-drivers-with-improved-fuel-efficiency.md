@@ -7,7 +7,6 @@ category: "数据库"
 tags: ["数据库"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-drivers-with-improved-fuel-efficiency/"
-generated: "2026-12-05"
 ---
 
 # 3601. 寻找燃油效率提升的驾驶员

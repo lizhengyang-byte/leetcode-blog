@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["链表", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/merge-nodes-in-between-zeros/"
-generated: "2026-12-05"
 ---
 
 # 2181. 合并零之间的节点

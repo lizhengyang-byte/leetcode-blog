@@ -7,7 +7,6 @@ category: "排序与选择"
 tags: ["数组", "双指针", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-average-of-smallest-and-largest-elements/"
-generated: "2026-12-05"
 ---
 
 # 3194. 最小元素和最大元素的最小平均值

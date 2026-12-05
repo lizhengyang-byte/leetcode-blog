@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-perfect-pairs/"
-generated: "2026-12-05"
 ---
 
 # 3649. 完美对的数目

@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-penalty-for-a-shop/"
-generated: "2026-12-05"
 ---
 
 # 2483. 商店的最少代价

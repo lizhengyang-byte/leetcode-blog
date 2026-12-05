@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["贪心", "数组", "前缀和", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-adjacent-swaps-for-k-consecutive-ones/"
-generated: "2026-12-05"
 ---
 
 # 1703. 得到连续 K 个 1 的最少相邻交换次数

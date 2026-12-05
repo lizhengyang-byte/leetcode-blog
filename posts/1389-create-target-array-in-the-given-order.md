@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/create-target-array-in-the-given-order/"
-generated: "2026-12-05"
 ---
 
 # 1389. 按既定顺序创建目标数组

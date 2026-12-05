@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "动态规划", "滑动窗口", "概率统计"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/new-21-game/"
-generated: "2026-12-05"
 ---
 
 # 837. 新 21 点

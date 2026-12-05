@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/form-smallest-number-from-two-digit-arrays/"
-generated: "2026-12-05"
 ---
 
 # 2605. 从两个数字数组里生成最小数字

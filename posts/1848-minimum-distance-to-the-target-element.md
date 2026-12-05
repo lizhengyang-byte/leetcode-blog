@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-distance-to-the-target-element/"
-generated: "2026-12-05"
 ---
 
 # 1848. 到目标元素的最小距离

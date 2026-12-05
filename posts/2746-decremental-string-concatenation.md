@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "字符串", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/decremental-string-concatenation/"
-generated: "2026-12-05"
 ---
 
 # 2746. 字符串连接删减字母

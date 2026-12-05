@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "哈希表", "分治", "桶排序", "计数", "快速选择", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/top-k-frequent-elements/"
-generated: "2026-12-05"
 ---
 
 # 347. 前 K 个高频元素

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "数组", "双指针", "矩阵", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/flipping-an-image/"
-generated: "2026-12-05"
 ---
 
 # 832. 翻转图像

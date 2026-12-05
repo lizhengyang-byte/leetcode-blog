@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-average-pass-ratio/"
-generated: "2026-12-05"
 ---
 
 # 1792. 最大平均通过率

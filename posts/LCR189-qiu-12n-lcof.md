@@ -7,7 +7,6 @@ category: "数学"
 tags: ["位运算", "递归", "脑筋急转弯"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/qiu-12n-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 189. 设计机械累加器

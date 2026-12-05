@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-no-zero-pairs-that-sum-to-n/"
-generated: "2026-12-05"
 ---
 
 # 3704. 统计和为 N 的无零数对

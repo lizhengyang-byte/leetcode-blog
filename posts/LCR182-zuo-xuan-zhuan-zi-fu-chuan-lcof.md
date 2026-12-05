@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数学", "双指针", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/zuo-xuan-zhuan-zi-fu-chuan-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 182. 动态口令

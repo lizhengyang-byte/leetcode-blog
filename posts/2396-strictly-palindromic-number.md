@@ -7,7 +7,6 @@ category: "数学"
 tags: ["脑筋急转弯", "数学", "双指针"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/strictly-palindromic-number/"
-generated: "2026-12-05"
 ---
 
 # 2396. 严格回文的数字

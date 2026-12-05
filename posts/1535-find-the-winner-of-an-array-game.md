@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-winner-of-an-array-game/"
-generated: "2026-12-05"
 ---
 
 # 1535. 找出数组游戏的赢家

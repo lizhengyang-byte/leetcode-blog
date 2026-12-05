@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-difference-between-increasing-elements/"
-generated: "2026-12-05"
 ---
 
 # 2016. 增量元素之间的最大差值

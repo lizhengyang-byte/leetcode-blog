@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/WHnhjV/"
-generated: "2026-12-05"
 ---
 
 # LCP 50. 宝石补给

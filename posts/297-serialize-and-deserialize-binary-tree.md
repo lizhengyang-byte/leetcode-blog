@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索", "设计", "字符串", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/serialize-and-deserialize-binary-tree/"
-generated: "2026-12-05"
 ---
 
 # 297. 二叉树的序列化与反序列化

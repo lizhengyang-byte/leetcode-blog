@@ -7,7 +7,6 @@ category: "图论"
 tags: ["图", "拓扑排序", "数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/ur2n8P/"
-generated: "2026-12-05"
 ---
 
 # LCR 115. 序列重建

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-every-row-and-column-contains-all-numbers/"
-generated: "2026-12-05"
 ---
 
 # 2133. 检查是否每一行每一列都包含全部整数

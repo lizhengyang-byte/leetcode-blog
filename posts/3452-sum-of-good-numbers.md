@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-good-numbers/"
-generated: "2026-12-05"
 ---
 
 # 3452. 好数字之和

@@ -7,7 +7,6 @@ category: "矩阵与网格"
 tags: ["数组", "矩阵", "前缀和"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/largest-magic-square/"
-generated: "2026-12-05"
 ---
 
 # 1895. 最大的幻方

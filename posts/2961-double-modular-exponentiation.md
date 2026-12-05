@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "模拟"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/double-modular-exponentiation/"
-generated: "2026-12-05"
 ---
 
 # 2961. 双模幂运算

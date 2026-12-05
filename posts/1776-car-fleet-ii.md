@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["栈", "数组", "数学", "单调栈", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/car-fleet-ii/"
-generated: "2026-12-05"
 ---
 
 # 1776. 车队 II

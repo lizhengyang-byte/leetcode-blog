@@ -7,7 +7,6 @@ category: "数组与序列"
 tags: ["数组"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-students-doing-homework-at-a-given-time/"
-generated: "2026-12-05"
 ---
 
 # 1450. 在既定时间做作业的学生人数

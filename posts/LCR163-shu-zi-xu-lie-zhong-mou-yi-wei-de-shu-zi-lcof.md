@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数学", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/shu-zi-xu-lie-zhong-mou-yi-wei-de-shu-zi-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 163. 找到第 k 位数字

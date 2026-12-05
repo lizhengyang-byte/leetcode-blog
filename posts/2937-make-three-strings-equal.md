@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/make-three-strings-equal/"
-generated: "2026-12-05"
 ---
 
 # 2937. 使三个字符串相等

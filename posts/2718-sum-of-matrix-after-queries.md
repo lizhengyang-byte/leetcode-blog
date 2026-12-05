@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["数组", "哈希表"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/sum-of-matrix-after-queries/"
-generated: "2026-12-05"
 ---
 
 # 2718. 查询后矩阵的和

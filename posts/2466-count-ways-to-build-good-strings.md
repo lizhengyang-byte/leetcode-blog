@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-ways-to-build-good-strings/"
-generated: "2026-12-05"
 ---
 
 # 2466. 统计构造好字符串的方案数

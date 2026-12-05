@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["记忆化", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-number-of-days-to-eat-n-oranges/"
-generated: "2026-12-05"
 ---
 
 # 1553. 吃掉 N 个橘子的最少天数

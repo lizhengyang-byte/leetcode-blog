@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "哈希表", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-sum-of-almost-unique-subarray/"
-generated: "2026-12-05"
 ---
 
 # 2841. 几乎唯一子数组的最大和

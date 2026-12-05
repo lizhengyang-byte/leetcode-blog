@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["设计", "数组", "哈希表", "有序集合", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/design-movie-rental-system/"
-generated: "2026-12-05"
 ---
 
 # 1912. 设计电影租借系统

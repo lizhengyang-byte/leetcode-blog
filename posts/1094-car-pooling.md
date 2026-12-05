@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["数组", "前缀和", "排序", "模拟", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/car-pooling/"
-generated: "2026-12-05"
 ---
 
 # 1094. 拼车

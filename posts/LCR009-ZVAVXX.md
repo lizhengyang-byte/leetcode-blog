@@ -7,7 +7,6 @@ category: "滑动窗口"
 tags: ["数组", "滑动窗口"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/ZVAVXX/"
-generated: "2026-12-05"
 ---
 
 # LCR 009. 乘积小于 K 的子数组

@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/check-if-the-sentence-is-pangram/"
-generated: "2026-12-05"
 ---
 
 # 1832. 判断句子是否为全字母句

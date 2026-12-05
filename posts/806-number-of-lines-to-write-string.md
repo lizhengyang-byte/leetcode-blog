@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["数组", "字符串"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/number-of-lines-to-write-string/"
-generated: "2026-12-05"
 ---
 
 # 806. 写字符串需要的行数

@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数组", "动态规划"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-swaps-to-make-sequences-increasing/"
-generated: "2026-12-05"
 ---
 
 # 801. 使序列递增的最小交换次数

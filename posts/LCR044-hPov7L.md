@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "深度优先搜索", "广度优先搜索", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/hPov7L/"
-generated: "2026-12-05"
 ---
 
 # LCR 044. 在每个树行中找最大值

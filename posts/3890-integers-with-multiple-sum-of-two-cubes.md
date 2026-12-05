@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["哈希表", "计数", "枚举", "排序"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/integers-with-multiple-sum-of-two-cubes/"
-generated: "2026-12-05"
 ---
 
 # 3890. 可由多种立方和构造的整数

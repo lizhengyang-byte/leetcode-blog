@@ -7,7 +7,6 @@ category: "字符串"
 tags: ["贪心", "字符串", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/longest-happy-string/"
-generated: "2026-12-05"
 ---
 
 # 1405. 最长快乐字符串

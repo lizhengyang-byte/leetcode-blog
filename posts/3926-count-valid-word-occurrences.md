@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-valid-word-occurrences/"
-generated: "2026-12-05"
 ---
 
 # 3926. 有效单词计数

@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/escape-the-ghosts/"
-generated: "2026-12-05"
 ---
 
 # 789. 逃脱阻碍者

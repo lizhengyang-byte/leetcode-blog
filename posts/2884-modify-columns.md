@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/modify-columns/"
-generated: "2026-12-05"
 ---
 
 # 2884. 修改列

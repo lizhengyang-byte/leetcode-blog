@@ -7,7 +7,6 @@ category: "堆与有序集合"
 tags: ["贪心", "数组", "排序", "堆"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/maximum-number-of-items-from-sale-ii/"
-generated: "2026-12-05"
 ---
 
 # 3947. 购买最多物品数目 II

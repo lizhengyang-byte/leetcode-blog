@@ -7,7 +7,6 @@ category: "回溯与搜索"
 tags: ["位运算", "枚举"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/count-monobit-integers/"
-generated: "2026-12-05"
 ---
 
 # 3827. 统计单比特整数

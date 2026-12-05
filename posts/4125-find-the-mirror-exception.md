@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/find-the-mirror-exception/"
-generated: "2026-12-05"
 ---
 
 # 4125. 找出镜像例外

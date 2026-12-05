@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/0Zeoeg/"
-generated: "2026-12-05"
 ---
 
 # LCP 73. 探险营地

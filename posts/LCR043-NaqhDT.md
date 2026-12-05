@@ -7,7 +7,6 @@ category: "树与递归"
 tags: ["树", "广度优先搜索", "设计", "二叉树"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/NaqhDT/"
-generated: "2026-12-05"
 ---
 
 # LCR 043. 完全二叉树插入器

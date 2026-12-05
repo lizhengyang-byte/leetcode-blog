@@ -7,7 +7,6 @@ category: "综合算法"
 tags: []
 language: "Python 3"
 source: "https://leetcode.cn/problems/binary-digit-score/"
-generated: "2026-12-05"
 ---
 
 # 4092. 二进制位得分

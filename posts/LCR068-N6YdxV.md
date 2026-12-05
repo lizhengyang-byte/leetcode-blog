@@ -7,7 +7,6 @@ category: "二分查找"
 tags: ["数组", "二分查找"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/N6YdxV/"
-generated: "2026-12-05"
 ---
 
 # LCR 068. 搜索插入位置

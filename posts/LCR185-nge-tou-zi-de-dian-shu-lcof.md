@@ -7,7 +7,6 @@ category: "动态规划"
 tags: ["数学", "动态规划", "概率统计"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/nge-tou-zi-de-dian-shu-lcof/"
-generated: "2026-12-05"
 ---
 
 # LCR 185. 统计结果概率

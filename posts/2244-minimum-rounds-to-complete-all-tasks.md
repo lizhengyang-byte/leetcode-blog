@@ -7,7 +7,6 @@ category: "哈希表"
 tags: ["贪心", "数组", "哈希表", "计数"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/minimum-rounds-to-complete-all-tasks/"
-generated: "2026-12-05"
 ---
 
 # 2244. 完成所有任务需要的最少轮数

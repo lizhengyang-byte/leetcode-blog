@@ -7,7 +7,6 @@ category: "数学"
 tags: ["数组", "数学", "组合数学", "矩阵"]
 language: "Python 3"
 source: "https://leetcode.cn/problems/create-grid-with-exactly-k-paths-i/"
-generated: "2026-12-05"
 ---
 
 # 3988. 创建一个恰好有 K 条路径的网格图 I
