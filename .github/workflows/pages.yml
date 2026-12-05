@@ -23,7 +23,7 @@ jobs:
       - name: Apply pending refinements
         run: |
           if [ -f refinements.patch ]; then
-            git apply refinements.patch
+            patch -p1 --fuzz=3 < refinements.patch
             echo "refinements applied"
           fi
       - name: Install dependencies
